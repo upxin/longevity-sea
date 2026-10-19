@@ -4,7 +4,9 @@
     "series": "九州缥缈录",
     "title": "九州缥缈录 1 · 蛮荒",
     "author": "江南",
-    "source": "九州缥缈录1/九州缥缈录（全6册）江南.epub",
+    "source": "九州缥缈录 1 · 蛮荒/九州缥缈录 1 · 蛮荒.txt",
+    "originalSource": "九州缥缈录1/九州缥缈录（全6册）江南.epub",
+    "sourceKind": "extracted",
     "chapters": [
       {
         "title": "一",
@@ -248,7 +250,9 @@
     "series": "九州缥缈录",
     "title": "九州缥缈录 2 · 苍云古齿",
     "author": "江南",
-    "source": "九州缥缈录1/九州缥缈录（全6册）江南.epub",
+    "source": "九州缥缈录 2 · 苍云古齿/九州缥缈录 2 · 苍云古齿.txt",
+    "originalSource": "九州缥缈录1/九州缥缈录（全6册）江南.epub",
+    "sourceKind": "extracted",
     "chapters": [
       {
         "title": "一",
@@ -462,7 +466,9 @@
     "series": "九州缥缈录",
     "title": "九州缥缈录 3 · 天下名将",
     "author": "江南",
-    "source": "九州缥缈录1/九州缥缈录（全6册）江南.epub",
+    "source": "九州缥缈录 3 · 天下名将/九州缥缈录 3 · 天下名将.txt",
+    "originalSource": "九州缥缈录1/九州缥缈录（全6册）江南.epub",
+    "sourceKind": "extracted",
     "chapters": [
       {
         "title": "一",
@@ -656,7 +662,9 @@
     "series": "九州缥缈录",
     "title": "九州缥缈录 4 · 辰月之征",
     "author": "江南",
-    "source": "九州缥缈录1/九州缥缈录（全6册）江南.epub",
+    "source": "九州缥缈录 4 · 辰月之征/九州缥缈录 4 · 辰月之征.txt",
+    "originalSource": "九州缥缈录1/九州缥缈录（全6册）江南.epub",
+    "sourceKind": "extracted",
     "chapters": [
       {
         "title": "一",
@@ -900,7 +908,9 @@
     "series": "九州缥缈录",
     "title": "九州缥缈录 5 · 一生之盟",
     "author": "江南",
-    "source": "九州缥缈录1/九州缥缈录（全6册）江南.epub",
+    "source": "九州缥缈录 5 · 一生之盟/九州缥缈录 5 · 一生之盟.txt",
+    "originalSource": "九州缥缈录1/九州缥缈录（全6册）江南.epub",
+    "sourceKind": "extracted",
     "chapters": [
       {
         "title": "一",
@@ -1164,7 +1174,9 @@
     "series": "九州缥缈录",
     "title": "九州缥缈录 6 · 豹魂",
     "author": "江南",
-    "source": "九州缥缈录1/九州缥缈录（全6册）江南.epub",
+    "source": "九州缥缈录 6 · 豹魂/九州缥缈录 6 · 豹魂.txt",
+    "originalSource": "九州缥缈录1/九州缥缈录（全6册）江南.epub",
+    "sourceKind": "extracted",
     "chapters": [
       {
         "title": "一",
@@ -1278,8 +1290,10 @@
     "series": "龙族",
     "title": "龙族Ⅰ·火之晨曦",
     "author": "江南",
-    "source": "龙族/龙族旧版全套 共七册（不含龙5）.epub",
+    "source": "龙族Ⅰ·火之晨曦/龙族Ⅰ·火之晨曦.txt",
     "start": 2,
+    "originalSource": "龙族/龙族旧版全套 共七册（不含龙5）.epub",
+    "sourceKind": "extracted",
     "chapters": [
       {
         "title": "版权信息",
@@ -1363,8 +1377,10 @@
     "series": "龙族",
     "title": "龙族Ⅱ·悼亡者之瞳",
     "author": "江南",
-    "source": "龙族/龙族旧版全套 共七册（不含龙5）.epub",
+    "source": "龙族Ⅱ·悼亡者之瞳/龙族Ⅱ·悼亡者之瞳.txt",
     "start": 2,
+    "originalSource": "龙族/龙族旧版全套 共七册（不含龙5）.epub",
+    "sourceKind": "extracted",
     "chapters": [
       {
         "title": "版权信息",
@@ -1498,8 +1514,10 @@
     "series": "龙族",
     "title": "龙族Ⅲ·黑月之潮（上）",
     "author": "江南",
-    "source": "龙族/龙族旧版全套 共七册（不含龙5）.epub",
+    "source": "龙族Ⅲ·黑月之潮（上）/龙族Ⅲ·黑月之潮（上）.txt",
     "start": 2,
+    "originalSource": "龙族/龙族旧版全套 共七册（不含龙5）.epub",
+    "sourceKind": "extracted",
     "chapters": [
       {
         "title": "版权信息",
@@ -1648,8 +1666,10 @@
     "series": "龙族",
     "title": "龙族Ⅲ·黑月之潮（中）",
     "author": "江南",
-    "source": "龙族/龙族旧版全套 共七册（不含龙5）.epub",
+    "source": "龙族Ⅲ·黑月之潮（中）/龙族Ⅲ·黑月之潮（中）.txt",
     "start": 2,
+    "originalSource": "龙族/龙族旧版全套 共七册（不含龙5）.epub",
+    "sourceKind": "extracted",
     "chapters": [
       {
         "title": "版权信息",
@@ -1733,8 +1753,10 @@
     "series": "龙族",
     "title": "龙族Ⅲ·黑月之潮（下）",
     "author": "江南",
-    "source": "龙族/龙族旧版全套 共七册（不含龙5）.epub",
+    "source": "龙族Ⅲ·黑月之潮（下）/龙族Ⅲ·黑月之潮（下）.txt",
     "start": 2,
+    "originalSource": "龙族/龙族旧版全套 共七册（不含龙5）.epub",
+    "sourceKind": "extracted",
     "chapters": [
       {
         "title": "版权信息",
@@ -1883,8 +1905,10 @@
     "series": "龙族",
     "title": "龙族 IV ·奥丁之渊",
     "author": "江南",
-    "source": "龙族/龙族旧版全套 共七册（不含龙5）.epub",
+    "source": "龙族 IV ·奥丁之渊/龙族 IV ·奥丁之渊.txt",
     "start": 0,
+    "originalSource": "龙族/龙族旧版全套 共七册（不含龙5）.epub",
+    "sourceKind": "extracted",
     "chapters": [
       {
         "title": "序言",
@@ -1983,8 +2007,10 @@
     "series": "龙族",
     "title": "龙族前传·哀悼之翼",
     "author": "江南",
-    "source": "龙族/龙族旧版全套 共七册（不含龙5）.epub",
+    "source": "龙族前传·哀悼之翼/龙族前传·哀悼之翼.txt",
     "start": 0,
+    "originalSource": "龙族/龙族旧版全套 共七册（不含龙5）.epub",
+    "sourceKind": "extracted",
     "chapters": [
       {
         "title": "第一章 下午茶",
@@ -2038,7 +2064,9 @@
     "series": "龙族",
     "title": "龙族Ⅴ · 悼亡者的归来",
     "author": "江南",
-    "source": "龙族/龙族V·悼亡者的归来（龙5）.txt",
+    "source": "龙族Ⅴ · 悼亡者的归来/龙族Ⅴ · 悼亡者的归来.txt",
+    "originalSource": "龙族/龙族V·悼亡者的归来（龙5）.txt",
+    "sourceKind": "extracted",
     "chapters": [
       {
         "title": "第1章 序言",
@@ -3209,6 +3237,7706 @@
         "title": "第235章 致各位亲爱的读者",
         "section": "",
         "characters": 765
+      }
+    ]
+  },
+  {
+    "id": "novel-9720b145e6a4",
+    "series": "诡秘之主",
+    "title": "诡秘之主",
+    "author": "爱潜水的乌贼",
+    "source": "诡秘之主/诡秘之主.txt",
+    "chapters": [
+      {
+        "title": "第一章 绯红",
+        "section": "第一部 小丑",
+        "characters": 2141
+      },
+      {
+        "title": "第二章 情况",
+        "section": "第一部 小丑",
+        "characters": 2781
+      },
+      {
+        "title": "第三章 梅丽莎",
+        "section": "第一部 小丑",
+        "characters": 2736
+      },
+      {
+        "title": "第四章 占卜",
+        "section": "第一部 小丑",
+        "characters": 3329
+      },
+      {
+        "title": "第五章 仪式",
+        "section": "第一部 小丑",
+        "characters": 2773
+      },
+      {
+        "title": "第六章 非凡者",
+        "section": "第一部 小丑",
+        "characters": 2901
+      },
+      {
+        "title": "第七章 代号",
+        "section": "第一部 小丑",
+        "characters": 2783
+      },
+      {
+        "title": "第八章 新的时代",
+        "section": "第一部 小丑",
+        "characters": 3815
+      },
+      {
+        "title": "第九章 笔记",
+        "section": "第一部 小丑",
+        "characters": 3337
+      },
+      {
+        "title": "第十章 常态",
+        "section": "第一部 小丑",
+        "characters": 2665
+      },
+      {
+        "title": "第十一章 真正的厨艺",
+        "section": "第一部 小丑",
+        "characters": 2638
+      },
+      {
+        "title": "第十二章 再次上门",
+        "section": "第一部 小丑",
+        "characters": 2389
+      },
+      {
+        "title": "第十三章 值夜者",
+        "section": "第一部 小丑",
+        "characters": 2611
+      },
+      {
+        "title": "第十四章 通灵者",
+        "section": "第一部 小丑",
+        "characters": 3242
+      },
+      {
+        "title": "第十五章 邀请",
+        "section": "第一部 小丑",
+        "characters": 2366
+      },
+      {
+        "title": "第十六章 狗拿耗子",
+        "section": "第一部 小丑",
+        "characters": 3776
+      },
+      {
+        "title": "第十七章 特殊行动部",
+        "section": "第一部 小丑",
+        "characters": 2893
+      },
+      {
+        "title": "第十八章 起源和原因",
+        "section": "第一部 小丑",
+        "characters": 2872
+      },
+      {
+        "title": "第十九章 封印物",
+        "section": "第一部 小丑",
+        "characters": 2987
+      },
+      {
+        "title": "第二十章 健忘的邓恩",
+        "section": "第一部 小丑",
+        "characters": 3468
+      },
+      {
+        "title": "第二十一章 他乡遇故知",
+        "section": "第一部 小丑",
+        "characters": 2727
+      },
+      {
+        "title": "第二十二章 序列起始",
+        "section": "第一部 小丑",
+        "characters": 2431
+      },
+      {
+        "title": "第二十三章 副手武器",
+        "section": "第一部 小丑",
+        "characters": 2817
+      },
+      {
+        "title": "第二十四章 节俭持家",
+        "section": "第一部 小丑",
+        "characters": 2892
+      },
+      {
+        "title": "第二十五章 教堂",
+        "section": "第一部 小丑",
+        "characters": 3008
+      },
+      {
+        "title": "第二十六章 练习",
+        "section": "第一部 小丑",
+        "characters": 3035
+      },
+      {
+        "title": "第二十七章 兄妹三人的晚餐",
+        "section": "第一部 小丑",
+        "characters": 2654
+      },
+      {
+        "title": "第二十八章 密修会",
+        "section": "第一部 小丑",
+        "characters": 2571
+      },
+      {
+        "title": "第二十九章 “职业”和住房都是严肃的事情",
+        "section": "第一部 小丑",
+        "characters": 2881
+      },
+      {
+        "title": "第三十章 新的开始",
+        "section": "第一部 小丑",
+        "characters": 3144
+      },
+      {
+        "title": "第三十一章 魔药",
+        "section": "第一部 小丑",
+        "characters": 3314
+      },
+      {
+        "title": "第三十二章 灵视",
+        "section": "第一部 小丑",
+        "characters": 3631
+      },
+      {
+        "title": "第三十三章 “开关”",
+        "section": "第一部 小丑",
+        "characters": 2687
+      },
+      {
+        "title": "第三十四章 预付的报酬",
+        "section": "第一部 小丑",
+        "characters": 2608
+      },
+      {
+        "title": "第三十五章 交流消息",
+        "section": "第一部 小丑",
+        "characters": 2656
+      },
+      {
+        "title": "第三十六章 一个简单的问题",
+        "section": "第一部 小丑",
+        "characters": 2768
+      },
+      {
+        "title": "第三十七章 俱乐部",
+        "section": "第一部 小丑",
+        "characters": 2475
+      },
+      {
+        "title": "第三十八章 业余爱好者",
+        "section": "第一部 小丑",
+        "characters": 2592
+      },
+      {
+        "title": "第三十九章 有趣的技巧",
+        "section": "第一部 小丑",
+        "characters": 2672
+      },
+      {
+        "title": "第四十章 神秘学课程",
+        "section": "第一部 小丑",
+        "characters": 2791
+      },
+      {
+        "title": "第四十一章 奥黛丽和她的苏茜",
+        "section": "第一部 小丑",
+        "characters": 2802
+      },
+      {
+        "title": "第四十二章 管家刻利",
+        "section": "第一部 小丑",
+        "characters": 2860
+      },
+      {
+        "title": "第四十三章 寻人",
+        "section": "第一部 小丑",
+        "characters": 2800
+      },
+      {
+        "title": "第四十四章 宿命",
+        "section": "第一部 小丑",
+        "characters": 3098
+      },
+      {
+        "title": "第四十五章 重返",
+        "section": "第一部 小丑",
+        "characters": 2557
+      },
+      {
+        "title": "第四十六章 画像",
+        "section": "第一部 小丑",
+        "characters": 2918
+      },
+      {
+        "title": "第四十七章 缺钱的老尼尔",
+        "section": "第一部 小丑",
+        "characters": 3017
+      },
+      {
+        "title": "第四十八章 海纳斯·凡森特",
+        "section": "第一部 小丑",
+        "characters": 2835
+      },
+      {
+        "title": "第四十九章 占卜术",
+        "section": "第一部 小丑",
+        "characters": 2564
+      },
+      {
+        "title": "第五十章 老尼尔的还钱办法",
+        "section": "第一部 小丑",
+        "characters": 2712
+      },
+      {
+        "title": "第五十一章 接地气的仪式魔法",
+        "section": "第一部 小丑",
+        "characters": 2771
+      },
+      {
+        "title": "第五十二章 观众",
+        "section": "第一部 小丑",
+        "characters": 2747
+      },
+      {
+        "title": "第五十三章 倾听者",
+        "section": "第一部 小丑",
+        "characters": 2489
+      },
+      {
+        "title": "第五十四章 第一位求卜者",
+        "section": "第一部 小丑",
+        "characters": 2620
+      },
+      {
+        "title": "第五十五章 启示",
+        "section": "第一部 小丑",
+        "characters": 2685
+      },
+      {
+        "title": "第五十六章 海上大逃杀",
+        "section": "第一部 小丑",
+        "characters": 2673
+      },
+      {
+        "title": "第五十七章 梳理和总结",
+        "section": "第一部 小丑",
+        "characters": 2609
+      },
+      {
+        "title": "第五十八章 一个思路",
+        "section": "第一部 小丑",
+        "characters": 2675
+      },
+      {
+        "title": "第五十九章 罗塞尔的初始",
+        "section": "第一部 小丑",
+        "characters": 2802
+      },
+      {
+        "title": "第六十章 第二块“亵渎石板”",
+        "section": "第一部 小丑",
+        "characters": 2665
+      },
+      {
+        "title": "第六十一章 古怪的符号",
+        "section": "第一部 小丑",
+        "characters": 2712
+      },
+      {
+        "title": "第六十二章 “占卜家”的建议",
+        "section": "第一部 小丑",
+        "characters": 2765
+      },
+      {
+        "title": "第六十三章 解梦",
+        "section": "第一部 小丑",
+        "characters": 2669
+      },
+      {
+        "title": "第六十四章 教唆者",
+        "section": "第一部 小丑",
+        "characters": 2831
+      },
+      {
+        "title": "第六十五章 非凡者资料",
+        "section": "第一部 小丑",
+        "characters": 2667
+      },
+      {
+        "title": "第六十六章 魔女教派",
+        "section": "第一部 小丑",
+        "characters": 2811
+      },
+      {
+        "title": "第六十七章 “回应”",
+        "section": "第一部 小丑",
+        "characters": 2604
+      },
+      {
+        "title": "第六十八章 “怪物”",
+        "section": "第一部 小丑",
+        "characters": 2657
+      },
+      {
+        "title": "第六十九章 护身符",
+        "section": "第一部 小丑",
+        "characters": 2990
+      },
+      {
+        "title": "第七十章 “2-049”抵达",
+        "section": "第一部 小丑",
+        "characters": 2693
+      },
+      {
+        "title": "第七十一章 滞涩现象",
+        "section": "第一部 小丑",
+        "characters": 2688
+      },
+      {
+        "title": "第七十二章 追踪",
+        "section": "第一部 小丑",
+        "characters": 2732
+      },
+      {
+        "title": "第七十三章 初战",
+        "section": "第一部 小丑",
+        "characters": 2373
+      },
+      {
+        "title": "第七十四章 瑞尔·比伯",
+        "section": "第一部 小丑",
+        "characters": 2264
+      },
+      {
+        "title": "第七十五章 自救",
+        "section": "第一部 小丑",
+        "characters": 2928
+      },
+      {
+        "title": "第七十六章 善后",
+        "section": "第一部 小丑",
+        "characters": 2961
+      },
+      {
+        "title": "第七十七章 残留物",
+        "section": "第一部 小丑",
+        "characters": 2607
+      },
+      {
+        "title": "第七十八章 心理阴影",
+        "section": "第一部 小丑",
+        "characters": 3194
+      },
+      {
+        "title": "第七十九章 又一次的呢喃",
+        "section": "第一部 小丑",
+        "characters": 2698
+      },
+      {
+        "title": "第八十章 晚宴的邀请",
+        "section": "第一部 小丑",
+        "characters": 2640
+      },
+      {
+        "title": "第八十一章 久闻终见",
+        "section": "第一部 小丑",
+        "characters": 2681
+      },
+      {
+        "title": "第八十二章 草药店",
+        "section": "第一部 小丑",
+        "characters": 2825
+      },
+      {
+        "title": "第八十三章 雕刻",
+        "section": "第一部 小丑",
+        "characters": 2632
+      },
+      {
+        "title": "第八十四章 伊丽莎白",
+        "section": "第一部 小丑",
+        "characters": 2709
+      },
+      {
+        "title": "第八十五章 紧迫",
+        "section": "第一部 小丑",
+        "characters": 2618
+      },
+      {
+        "title": "第八十六章 祈求",
+        "section": "第一部 小丑",
+        "characters": 3078
+      },
+      {
+        "title": "第八十七章 叮嘱",
+        "section": "第一部 小丑",
+        "characters": 2584
+      },
+      {
+        "title": "第八十八章 汇报",
+        "section": "第一部 小丑",
+        "characters": 2863
+      },
+      {
+        "title": "第八十九章 简单任务",
+        "section": "第一部 小丑",
+        "characters": 2814
+      },
+      {
+        "title": "第九十章 所“见”",
+        "section": "第一部 小丑",
+        "characters": 3124
+      },
+      {
+        "title": "第九十一章 解决",
+        "section": "第一部 小丑",
+        "characters": 2780
+      },
+      {
+        "title": "第九十二章 “心理学专家”",
+        "section": "第一部 小丑",
+        "characters": 2546
+      },
+      {
+        "title": "第九十三章 新的日记",
+        "section": "第一部 小丑",
+        "characters": 2688
+      },
+      {
+        "title": "第九十四章 隐匿贤者",
+        "section": "第一部 小丑",
+        "characters": 2792
+      },
+      {
+        "title": "第九十五章 “祈求者”",
+        "section": "第一部 小丑",
+        "characters": 2616
+      },
+      {
+        "title": "第九十六章 戴莉的猜测",
+        "section": "第一部 小丑",
+        "characters": 2953
+      },
+      {
+        "title": "第九十七章 格斗老师",
+        "section": "第一部 小丑",
+        "characters": 2738
+      },
+      {
+        "title": "第九十八章 阿兹克先生",
+        "section": "第一部 小丑",
+        "characters": 3006
+      },
+      {
+        "title": "第九十九章 红烟囱",
+        "section": "第一部 小丑",
+        "characters": 2505
+      },
+      {
+        "title": "第一百章 解读象征",
+        "section": "第一部 小丑",
+        "characters": 2973
+      },
+      {
+        "title": "第一百零一章 意外的线索",
+        "section": "第一部 小丑",
+        "characters": 2950
+      },
+      {
+        "title": "第一百零二章 布料商人",
+        "section": "第一部 小丑",
+        "characters": 2353
+      },
+      {
+        "title": "第一百零三章 从心之人",
+        "section": "第一部 小丑",
+        "characters": 2714
+      },
+      {
+        "title": "第一百零四章 Z先生",
+        "section": "第一部 小丑",
+        "characters": 2616
+      },
+      {
+        "title": "第一百零五章 通灵",
+        "section": "第一部 小丑",
+        "characters": 3126
+      },
+      {
+        "title": "第一百零六章 画家克莱恩",
+        "section": "第一部 小丑",
+        "characters": 2903
+      },
+      {
+        "title": "第一百零七章 佛尔思",
+        "section": "第一部 小丑",
+        "characters": 2677
+      },
+      {
+        "title": "第一百零八章 深夜",
+        "section": "第一部 小丑",
+        "characters": 2684
+      },
+      {
+        "title": "第一百零九章 推理",
+        "section": "第一部 小丑",
+        "characters": 2628
+      },
+      {
+        "title": "第一百一十章 确认",
+        "section": "第一部 小丑",
+        "characters": 2668
+      },
+      {
+        "title": "第一百一十一章 错过",
+        "section": "第一部 小丑",
+        "characters": 2506
+      },
+      {
+        "title": "第一百一十二章 阿兹克的解释",
+        "section": "第一部 小丑",
+        "characters": 2820
+      },
+      {
+        "title": "第一百一十三章 请求",
+        "section": "第一部 小丑",
+        "characters": 2188
+      },
+      {
+        "title": "第一百一十四章 成员的标准",
+        "section": "第一部 小丑",
+        "characters": 2650
+      },
+      {
+        "title": "第一百一十五章 诈骗犯",
+        "section": "第一部 小丑",
+        "characters": 2935
+      },
+      {
+        "title": "第一百一十六章 兰尔乌斯的孩子",
+        "section": "第一部 小丑",
+        "characters": 2469
+      },
+      {
+        "title": "第一百一十七章 接触",
+        "section": "第一部 小丑",
+        "characters": 2711
+      },
+      {
+        "title": "第一百一十八章 八月",
+        "section": "第一部 小丑",
+        "characters": 2681
+      },
+      {
+        "title": "第一百一十九章 真正的下街",
+        "section": "第一部 小丑",
+        "characters": 3012
+      },
+      {
+        "title": "第一百二十章 济贫院",
+        "section": "第一部 小丑",
+        "characters": 2857
+      },
+      {
+        "title": "第一百二十一章 伦纳德的“猜测”",
+        "section": "第一部 小丑",
+        "characters": 2785
+      },
+      {
+        "title": "第一百二十二章 目标建筑",
+        "section": "第一部 小丑",
+        "characters": 2353
+      },
+      {
+        "title": "第一百二十三章 超凡战",
+        "section": "第一部 小丑",
+        "characters": 2347
+      },
+      {
+        "title": "第一百二十四章 收尾的工作",
+        "section": "第一部 小丑",
+        "characters": 2832
+      },
+      {
+        "title": "第一百二十五章 大胆的想法",
+        "section": "第一部 小丑",
+        "characters": 2738
+      },
+      {
+        "title": "第一百二十六章 占卜不是万能的",
+        "section": "第一部 小丑",
+        "characters": 2928
+      },
+      {
+        "title": "第一百二十七章 铺垫",
+        "section": "第一部 小丑",
+        "characters": 2729
+      },
+      {
+        "title": "第一百二十八章 贫穷的愚者",
+        "section": "第一部 小丑",
+        "characters": 2741
+      },
+      {
+        "title": "第一百二十九章 失控者",
+        "section": "第一部 小丑",
+        "characters": 2800
+      },
+      {
+        "title": "第一百三十章 贝克兰德的隐秘聚会",
+        "section": "第一部 小丑",
+        "characters": 2758
+      },
+      {
+        "title": "第一百三十一章 交易",
+        "section": "第一部 小丑",
+        "characters": 2720
+      },
+      {
+        "title": "第一百三十二章 再见“怪物”",
+        "section": "第一部 小丑",
+        "characters": 2862
+      },
+      {
+        "title": "第一百三十三章 烧钱的符咒",
+        "section": "第一部 小丑",
+        "characters": 2839
+      },
+      {
+        "title": "第一百三十四章 超过一分钟了",
+        "section": "第一部 小丑",
+        "characters": 2990
+      },
+      {
+        "title": "第一百三十五章 男爵的画像",
+        "section": "第一部 小丑",
+        "characters": 2774
+      },
+      {
+        "title": "第一百三十六章 为难的克莱恩",
+        "section": "第一部 小丑",
+        "characters": 2650
+      },
+      {
+        "title": "第一百三十七章 白银之城",
+        "section": "第一部 小丑",
+        "characters": 2652
+      },
+      {
+        "title": "第一百三十八章 “巨人”途径",
+        "section": "第一部 小丑",
+        "characters": 2677
+      },
+      {
+        "title": "第一百三十九章 研究“3-0782”",
+        "section": "第一部 小丑",
+        "characters": 2783
+      },
+      {
+        "title": "第一百四十章 作死能手",
+        "section": "第一部 小丑",
+        "characters": 2830
+      },
+      {
+        "title": "第一百四十一章 梦魇",
+        "section": "第一部 小丑",
+        "characters": 2763
+      },
+      {
+        "title": "第一百四十二章 联想",
+        "section": "第一部 小丑",
+        "characters": 2828
+      },
+      {
+        "title": "第一百四十三章 愚者牌同声翻译器",
+        "section": "第一部 小丑",
+        "characters": 2777
+      },
+      {
+        "title": "第一百四十四章 三方交易",
+        "section": "第一部 小丑",
+        "characters": 2735
+      },
+      {
+        "title": "第一百四十五章 合作的请求",
+        "section": "第一部 小丑",
+        "characters": 2692
+      },
+      {
+        "title": "第一百四十六章 蠕动的饥饿",
+        "section": "第一部 小丑",
+        "characters": 2728
+      },
+      {
+        "title": "第一百四十七章 深夜来访者",
+        "section": "第一部 小丑",
+        "characters": 2707
+      },
+      {
+        "title": "第一百四十八章 信使",
+        "section": "第一部 小丑",
+        "characters": 2693
+      },
+      {
+        "title": "第一百四十九章 露骨的铺垫",
+        "section": "第一部 小丑",
+        "characters": 2588
+      },
+      {
+        "title": "第一百五十章 阿兹克的发现",
+        "section": "第一部 小丑",
+        "characters": 2651
+      },
+      {
+        "title": "第一百五十一章 克莱恩的请求",
+        "section": "第一部 小丑",
+        "characters": 2635
+      },
+      {
+        "title": "第一百五十二章 不错的尝试",
+        "section": "第一部 小丑",
+        "characters": 2787
+      },
+      {
+        "title": "第一百五十三章 最后的铺垫",
+        "section": "第一部 小丑",
+        "characters": 2300
+      },
+      {
+        "title": "第一百五十四章 分享“经验”",
+        "section": "第一部 小丑",
+        "characters": 2930
+      },
+      {
+        "title": "第一百五十五章 紧急见面",
+        "section": "第一部 小丑",
+        "characters": 2775
+      },
+      {
+        "title": "第一百五十六章 考虑长远的梅丽莎",
+        "section": "第一部 小丑",
+        "characters": 2680
+      },
+      {
+        "title": "第一百五十七章 梦想的物品",
+        "section": "第一部 小丑",
+        "characters": 2723
+      },
+      {
+        "title": "第一百五十八章 有备无患",
+        "section": "第一部 小丑",
+        "characters": 2664
+      },
+      {
+        "title": "第一百五十九章 “赐予”与“献祭”",
+        "section": "第一部 小丑",
+        "characters": 2858
+      },
+      {
+        "title": "第一百六十章 把握机会",
+        "section": "第一部 小丑",
+        "characters": 2604
+      },
+      {
+        "title": "第一百六十一章 倒立的陵寝",
+        "section": "第一部 小丑",
+        "characters": 3021
+      },
+      {
+        "title": "第一百六十二章 阳光猛烈",
+        "section": "第一部 小丑",
+        "characters": 3137
+      },
+      {
+        "title": "第一百六十三章 种种迹象",
+        "section": "第一部 小丑",
+        "characters": 2653
+      },
+      {
+        "title": "第一百六十四章 可怜虫",
+        "section": "第一部 小丑",
+        "characters": 2653
+      },
+      {
+        "title": "第一百六十五章 墓志铭",
+        "section": "第一部 小丑",
+        "characters": 2202
+      },
+      {
+        "title": "第一百六十六章 考查",
+        "section": "第一部 小丑",
+        "characters": 2698
+      },
+      {
+        "title": "第一百六十七章 圣物",
+        "section": "第一部 小丑",
+        "characters": 2612
+      },
+      {
+        "title": "第一百六十八章 “小丑”魔药",
+        "section": "第一部 小丑",
+        "characters": 2771
+      },
+      {
+        "title": "第一百六十九章 新的能力",
+        "section": "第一部 小丑",
+        "characters": 2615
+      },
+      {
+        "title": "第一百七十章 铜哨",
+        "section": "第一部 小丑",
+        "characters": 2921
+      },
+      {
+        "title": "第一百七十一章 升职加薪",
+        "section": "第一部 小丑",
+        "characters": 2772
+      },
+      {
+        "title": "第一百七十二章 “尸检”",
+        "section": "第一部 小丑",
+        "characters": 2691
+      },
+      {
+        "title": "第一百七十三章 活尸化",
+        "section": "第一部 小丑",
+        "characters": 2706
+      },
+      {
+        "title": "第一百七十四章 雪伦夫人",
+        "section": "第一部 小丑",
+        "characters": 2687
+      },
+      {
+        "title": "第一百七十五章 推测",
+        "section": "第一部 小丑",
+        "characters": 2765
+      },
+      {
+        "title": "第一百七十六章 信",
+        "section": "第一部 小丑",
+        "characters": 2718
+      },
+      {
+        "title": "第一百七十七章 突如其来",
+        "section": "第一部 小丑",
+        "characters": 2772
+      },
+      {
+        "title": "第一百七十八章 后续思路",
+        "section": "第一部 小丑",
+        "characters": 2613
+      },
+      {
+        "title": "第一百七十九章 赞美“愚者”先生",
+        "section": "第一部 小丑",
+        "characters": 2678
+      },
+      {
+        "title": "第一百八十章 聪明人总是想太多",
+        "section": "第一部 小丑",
+        "characters": 2588
+      },
+      {
+        "title": "第一百八十一章 不同的状态",
+        "section": "第一部 小丑",
+        "characters": 2712
+      },
+      {
+        "title": "第一百八十二章 漫游者克莱恩",
+        "section": "第一部 小丑",
+        "characters": 2641
+      },
+      {
+        "title": "第一百八十三章 通灵学“课程”",
+        "section": "第一部 小丑",
+        "characters": 2594
+      },
+      {
+        "title": "第一百八十四章 门后",
+        "section": "第一部 小丑",
+        "characters": 3138
+      },
+      {
+        "title": "第一百八十五章 心灵世界",
+        "section": "第一部 小丑",
+        "characters": 2774
+      },
+      {
+        "title": "第一百八十六章 帅气的队长",
+        "section": "第一部 小丑",
+        "characters": 2786
+      },
+      {
+        "title": "第一百八十七章 阿兹克的告诫",
+        "section": "第一部 小丑",
+        "characters": 2640
+      },
+      {
+        "title": "第一百八十八章 舞会",
+        "section": "第一部 小丑",
+        "characters": 2983
+      },
+      {
+        "title": "第一百八十九章 祈求与回应",
+        "section": "第一部 小丑",
+        "characters": 2770
+      },
+      {
+        "title": "第一百九十章 能力的搭配",
+        "section": "第一部 小丑",
+        "characters": 2829
+      },
+      {
+        "title": "第一百九十一章 动机不明",
+        "section": "第一部 小丑",
+        "characters": 2991
+      },
+      {
+        "title": "第一百九十二章 重视",
+        "section": "第一部 小丑",
+        "characters": 2770
+      },
+      {
+        "title": "第一百九十三章 告一段落",
+        "section": "第一部 小丑",
+        "characters": 2598
+      },
+      {
+        "title": "第一百九十四章 潜入",
+        "section": "第一部 小丑",
+        "characters": 2673
+      },
+      {
+        "title": "第一百九十五章 “开锁专家”克莱恩",
+        "section": "第一部 小丑",
+        "characters": 2911
+      },
+      {
+        "title": "第一百九十六章 通灵者的镜子",
+        "section": "第一部 小丑",
+        "characters": 2624
+      },
+      {
+        "title": "第一百九十七章 行动",
+        "section": "第一部 小丑",
+        "characters": 2909
+      },
+      {
+        "title": "第一百九十八章 擅用特殊",
+        "section": "第一部 小丑",
+        "characters": 2775
+      },
+      {
+        "title": "第一百九十九章 “投骰”成功",
+        "section": "第一部 小丑",
+        "characters": 2877
+      },
+      {
+        "title": "第二百章 欢愉魔女",
+        "section": "第一部 小丑",
+        "characters": 3277
+      },
+      {
+        "title": "第二百零一章 询问",
+        "section": "第一部 小丑",
+        "characters": 2615
+      },
+      {
+        "title": "第二百零二章 确认情况",
+        "section": "第一部 小丑",
+        "characters": 2703
+      },
+      {
+        "title": "第二百零三章 “异种”",
+        "section": "第一部 小丑",
+        "characters": 2619
+      },
+      {
+        "title": "第二百零四章 来访者",
+        "section": "第一部 小丑",
+        "characters": 2842
+      },
+      {
+        "title": "第二百零五章 紧急安排",
+        "section": "第一部 小丑",
+        "characters": 2901
+      },
+      {
+        "title": "第二百零六章 “2”级封印物",
+        "section": "第一部 小丑",
+        "characters": 2353
+      },
+      {
+        "title": "第二百零七章 守护者",
+        "section": "第一部 小丑",
+        "characters": 2943
+      },
+      {
+        "title": "第二百零八章 啼哭",
+        "section": "第一部 小丑",
+        "characters": 2672
+      },
+      {
+        "title": "第二百零九章 光",
+        "section": "第一部 小丑",
+        "characters": 2480
+      },
+      {
+        "title": "第二百一十章 故事",
+        "section": "第一部 小丑",
+        "characters": 3840
+      },
+      {
+        "title": "第二百一十一章 葬礼",
+        "section": "第一部 小丑",
+        "characters": 2855
+      },
+      {
+        "title": "第二百一十二章 复仇者",
+        "section": "第一部 小丑",
+        "characters": 2914
+      },
+      {
+        "title": "第二百一十三章 再看一眼",
+        "section": "第一部 小丑",
+        "characters": 3448
+      },
+      {
+        "title": "第一部总结",
+        "section": "第一部 小丑",
+        "characters": 379
+      },
+      {
+        "title": "第一章 希望之地",
+        "section": "第二部 无面人",
+        "characters": 2749
+      },
+      {
+        "title": "第二章 萨默尔太太",
+        "section": "第二部 无面人",
+        "characters": 3222
+      },
+      {
+        "title": "第三章 未变的聚会",
+        "section": "第二部 无面人",
+        "characters": 2764
+      },
+      {
+        "title": "第四章 “门”先生的描述",
+        "section": "第二部 无面人",
+        "characters": 2625
+      },
+      {
+        "title": "第五章 免费的常识",
+        "section": "第二部 无面人",
+        "characters": 2859
+      },
+      {
+        "title": "第六章 解释",
+        "section": "第二部 无面人",
+        "characters": 2621
+      },
+      {
+        "title": "第七章 克莱恩的献祭仪式",
+        "section": "第二部 无面人",
+        "characters": 2641
+      },
+      {
+        "title": "第八章 高层次的塔罗会",
+        "section": "第二部 无面人",
+        "characters": 2739
+      },
+      {
+        "title": "第九章 第一单委托",
+        "section": "第二部 无面人",
+        "characters": 2611
+      },
+      {
+        "title": "第十章 三件事情",
+        "section": "第二部 无面人",
+        "characters": 2762
+      },
+      {
+        "title": "第十一章 玄学型侦探",
+        "section": "第二部 无面人",
+        "characters": 2659
+      },
+      {
+        "title": "第十二章 不露痕迹地引导",
+        "section": "第二部 无面人",
+        "characters": 2827
+      },
+      {
+        "title": "第十三章 惊恐的休",
+        "section": "第二部 无面人",
+        "characters": 2751
+      },
+      {
+        "title": "第十四章 发明家雷帕德",
+        "section": "第二部 无面人",
+        "characters": 3048
+      },
+      {
+        "title": "第十五章 主使者",
+        "section": "第二部 无面人",
+        "characters": 2686
+      },
+      {
+        "title": "第十六章 两害相权取其轻",
+        "section": "第二部 无面人",
+        "characters": 2894
+      },
+      {
+        "title": "第十七章 审讯",
+        "section": "第二部 无面人",
+        "characters": 2996
+      },
+      {
+        "title": "第十八章 亏损",
+        "section": "第二部 无面人",
+        "characters": 2806
+      },
+      {
+        "title": "第十九章 勇敢者酒吧",
+        "section": "第二部 无面人",
+        "characters": 2817
+      },
+      {
+        "title": "第二十章 人不可貌相",
+        "section": "第二部 无面人",
+        "characters": 2825
+      },
+      {
+        "title": "第二十一章 满月的夜晚",
+        "section": "第二部 无面人",
+        "characters": 2628
+      },
+      {
+        "title": "第二十二章 忙碌的周一",
+        "section": "第二部 无面人",
+        "characters": 2787
+      },
+      {
+        "title": "第二十三章 会内委托",
+        "section": "第二部 无面人",
+        "characters": 2651
+      },
+      {
+        "title": "第二十四章 序列2",
+        "section": "第二部 无面人",
+        "characters": 2630
+      },
+      {
+        "title": "第二十五章 空想之龙",
+        "section": "第二部 无面人",
+        "characters": 2659
+      },
+      {
+        "title": "第二十六章 各自的“聚会”",
+        "section": "第二部 无面人",
+        "characters": 2665
+      },
+      {
+        "title": "第二十七章 赌运气？",
+        "section": "第二部 无面人",
+        "characters": 2684
+      },
+      {
+        "title": "第二十八章 污秽之语",
+        "section": "第二部 无面人",
+        "characters": 2708
+      },
+      {
+        "title": "第二十九章 贝克朗",
+        "section": "第二部 无面人",
+        "characters": 2682
+      },
+      {
+        "title": "第三十章 捉奸",
+        "section": "第二部 无面人",
+        "characters": 2747
+      },
+      {
+        "title": "第三十一章 接受者",
+        "section": "第二部 无面人",
+        "characters": 2823
+      },
+      {
+        "title": "第三十二章 确认",
+        "section": "第二部 无面人",
+        "characters": 2691
+      },
+      {
+        "title": "第三十三章 奇怪的预兆",
+        "section": "第二部 无面人",
+        "characters": 2821
+      },
+      {
+        "title": "第三十四章 事情的原委",
+        "section": "第二部 无面人",
+        "characters": 3542
+      },
+      {
+        "title": "第三十五章 等待的双方",
+        "section": "第二部 无面人",
+        "characters": 2751
+      },
+      {
+        "title": "第三十六章 刺杀",
+        "section": "第二部 无面人",
+        "characters": 2646
+      },
+      {
+        "title": "第三十七章 丰富的作死经验",
+        "section": "第二部 无面人",
+        "characters": 2732
+      },
+      {
+        "title": "第三十八章 收获",
+        "section": "第二部 无面人",
+        "characters": 2985
+      },
+      {
+        "title": "第三十九章 尾声",
+        "section": "第二部 无面人",
+        "characters": 2802
+      },
+      {
+        "title": "第四十章 夜思",
+        "section": "第二部 无面人",
+        "characters": 2733
+      },
+      {
+        "title": "第四十一章 各方",
+        "section": "第二部 无面人",
+        "characters": 2697
+      },
+      {
+        "title": "第四十二章 拍照专家",
+        "section": "第二部 无面人",
+        "characters": 2670
+      },
+      {
+        "title": "第四十三章 再见药师",
+        "section": "第二部 无面人",
+        "characters": 2834
+      },
+      {
+        "title": "第四十四章 “2-081”",
+        "section": "第二部 无面人",
+        "characters": 2719
+      },
+      {
+        "title": "第四十五章 杀人案",
+        "section": "第二部 无面人",
+        "characters": 2937
+      },
+      {
+        "title": "第四十六章 地下建筑",
+        "section": "第二部 无面人",
+        "characters": 2729
+      },
+      {
+        "title": "第四十七章 怪异的雕像",
+        "section": "第二部 无面人",
+        "characters": 2670
+      },
+      {
+        "title": "第四十八章 最里面的房间",
+        "section": "第二部 无面人",
+        "characters": 2722
+      },
+      {
+        "title": "第四十九章 梦",
+        "section": "第二部 无面人",
+        "characters": 2932
+      },
+      {
+        "title": "第五十章 灵感与尝试",
+        "section": "第二部 无面人",
+        "characters": 2912
+      },
+      {
+        "title": "第五十一章 五人聚会",
+        "section": "第二部 无面人",
+        "characters": 2578
+      },
+      {
+        "title": "第五十二章 亵渎之牌",
+        "section": "第二部 无面人",
+        "characters": 2626
+      },
+      {
+        "title": "第五十三章 “世界”的委托",
+        "section": "第二部 无面人",
+        "characters": 2710
+      },
+      {
+        "title": "第五十四章 一唱一和",
+        "section": "第二部 无面人",
+        "characters": 2636
+      },
+      {
+        "title": "第五十五章 墓园和医院",
+        "section": "第二部 无面人",
+        "characters": 2855
+      },
+      {
+        "title": "第五十六章 心理炼金会的线索",
+        "section": "第二部 无面人",
+        "characters": 2688
+      },
+      {
+        "title": "第五十七章 记者",
+        "section": "第二部 无面人",
+        "characters": 2642
+      },
+      {
+        "title": "第五十八章 金玫瑰",
+        "section": "第二部 无面人",
+        "characters": 3014
+      },
+      {
+        "title": "第五十九章 互相观察",
+        "section": "第二部 无面人",
+        "characters": 2629
+      },
+      {
+        "title": "第六十章 出手配方",
+        "section": "第二部 无面人",
+        "characters": 2833
+      },
+      {
+        "title": "第六十一章 非凡武器",
+        "section": "第二部 无面人",
+        "characters": 2754
+      },
+      {
+        "title": "第六十二章 庞德家族",
+        "section": "第二部 无面人",
+        "characters": 2815
+      },
+      {
+        "title": "第六十三章 拉夫特·庞德",
+        "section": "第二部 无面人",
+        "characters": 2685
+      },
+      {
+        "title": "第六十四章 敲定方案",
+        "section": "第二部 无面人",
+        "characters": 2852
+      },
+      {
+        "title": "第六十五章 免费？",
+        "section": "第二部 无面人",
+        "characters": 2752
+      },
+      {
+        "title": "第六十六章 乐极生悲",
+        "section": "第二部 无面人",
+        "characters": 2675
+      },
+      {
+        "title": "第六十七章 第一步",
+        "section": "第二部 无面人",
+        "characters": 2980
+      },
+      {
+        "title": "第六十八章 线索",
+        "section": "第二部 无面人",
+        "characters": 2769
+      },
+      {
+        "title": "第六十九章 这就是东区",
+        "section": "第二部 无面人",
+        "characters": 3099
+      },
+      {
+        "title": "第七十章 码头工会",
+        "section": "第二部 无面人",
+        "characters": 2760
+      },
+      {
+        "title": "第七十一章 本能的颤栗",
+        "section": "第二部 无面人",
+        "characters": 2638
+      },
+      {
+        "title": "第七十二章 午夜钟楼",
+        "section": "第二部 无面人",
+        "characters": 3377
+      },
+      {
+        "title": "第七十三章 嘲讽的笑容",
+        "section": "第二部 无面人",
+        "characters": 2992
+      },
+      {
+        "title": "第七十四章 死战",
+        "section": "第二部 无面人",
+        "characters": 2640
+      },
+      {
+        "title": "第七十五章 充满象征意味的现场",
+        "section": "第二部 无面人",
+        "characters": 2986
+      },
+      {
+        "title": "第七十六章 猜测和调查",
+        "section": "第二部 无面人",
+        "characters": 2629
+      },
+      {
+        "title": "第七十七章 侧面推动",
+        "section": "第二部 无面人",
+        "characters": 2680
+      },
+      {
+        "title": "第七十八章 卖方公证为一人",
+        "section": "第二部 无面人",
+        "characters": 2641
+      },
+      {
+        "title": "第七十九章 交流消息",
+        "section": "第二部 无面人",
+        "characters": 2645
+      },
+      {
+        "title": "第八十章 戴里克的担忧",
+        "section": "第二部 无面人",
+        "characters": 2645
+      },
+      {
+        "title": "第八十一章 星之上将",
+        "section": "第二部 无面人",
+        "characters": 2724
+      },
+      {
+        "title": "第八十二章 材料齐",
+        "section": "第二部 无面人",
+        "characters": 2766
+      },
+      {
+        "title": "第八十三章 魔术师",
+        "section": "第二部 无面人",
+        "characters": 2688
+      },
+      {
+        "title": "第八十四章 满月的呓语",
+        "section": "第二部 无面人",
+        "characters": 2688
+      },
+      {
+        "title": "第八十五章 又一起",
+        "section": "第二部 无面人",
+        "characters": 2666
+      },
+      {
+        "title": "第八十六章 响指",
+        "section": "第二部 无面人",
+        "characters": 2709
+      },
+      {
+        "title": "第八十七章 灵舞",
+        "section": "第二部 无面人",
+        "characters": 2744
+      },
+      {
+        "title": "第八十八章 唤醒",
+        "section": "第二部 无面人",
+        "characters": 2650
+      },
+      {
+        "title": "第八十九章 线索",
+        "section": "第二部 无面人",
+        "characters": 2833
+      },
+      {
+        "title": "第九十章 菜鸟",
+        "section": "第二部 无面人",
+        "characters": 2607
+      },
+      {
+        "title": "第九十一章 羽毛",
+        "section": "第二部 无面人",
+        "characters": 2745
+      },
+      {
+        "title": "第九十二章 侦探交流会",
+        "section": "第二部 无面人",
+        "characters": 2849
+      },
+      {
+        "title": "第九十三章 “巨人”主教",
+        "section": "第二部 无面人",
+        "characters": 2670
+      },
+      {
+        "title": "第九十四章 黎明骑士",
+        "section": "第二部 无面人",
+        "characters": 2817
+      },
+      {
+        "title": "第九十五章 有准备的“魔术师”",
+        "section": "第二部 无面人",
+        "characters": 2778
+      },
+      {
+        "title": "第九十六章 二挑一",
+        "section": "第二部 无面人",
+        "characters": 2790
+      },
+      {
+        "title": "第九十七章 大气污染调查委员会",
+        "section": "第二部 无面人",
+        "characters": 2649
+      },
+      {
+        "title": "第九十八章 互相观察",
+        "section": "第二部 无面人",
+        "characters": 2660
+      },
+      {
+        "title": "第九十九章 不成功的伪装",
+        "section": "第二部 无面人",
+        "characters": 2793
+      },
+      {
+        "title": "第一百章 古老的神灵",
+        "section": "第二部 无面人",
+        "characters": 2728
+      },
+      {
+        "title": "第一百零一章 可能",
+        "section": "第二部 无面人",
+        "characters": 2673
+      },
+      {
+        "title": "第一百零二章 重返丰收教堂",
+        "section": "第二部 无面人",
+        "characters": 2855
+      },
+      {
+        "title": "第一百零三章 不做没准备的表演",
+        "section": "第二部 无面人",
+        "characters": 2722
+      },
+      {
+        "title": "第一百零四章 罗塞尔纪念展",
+        "section": "第二部 无面人",
+        "characters": 2670
+      },
+      {
+        "title": "第一百零五章 验证之法",
+        "section": "第二部 无面人",
+        "characters": 2898
+      },
+      {
+        "title": "第一百零六章 奥黛丽的“冒险”",
+        "section": "第二部 无面人",
+        "characters": 2752
+      },
+      {
+        "title": "第一百零七章 行动",
+        "section": "第二部 无面人",
+        "characters": 2834
+      },
+      {
+        "title": "第一百零八章 大变活人",
+        "section": "第二部 无面人",
+        "characters": 2884
+      },
+      {
+        "title": "第一百零九章 刺激的夜晚",
+        "section": "第二部 无面人",
+        "characters": 2734
+      },
+      {
+        "title": "第一百一十章 开启咒文",
+        "section": "第二部 无面人",
+        "characters": 2625
+      },
+      {
+        "title": "第一百一十一章 想象的和实际的“眷者”",
+        "section": "第二部 无面人",
+        "characters": 2704
+      },
+      {
+        "title": "第一百一十二章 马术教练的问题",
+        "section": "第二部 无面人",
+        "characters": 2766
+      },
+      {
+        "title": "第一百一十三章 “专业”的建议",
+        "section": "第二部 无面人",
+        "characters": 2659
+      },
+      {
+        "title": "第一百一十四章 路遇",
+        "section": "第二部 无面人",
+        "characters": 2952
+      },
+      {
+        "title": "第一百一十五章 常在河边走",
+        "section": "第二部 无面人",
+        "characters": 2811
+      },
+      {
+        "title": "第一百一十六章 爪痕",
+        "section": "第二部 无面人",
+        "characters": 2718
+      },
+      {
+        "title": "第一百一十七章 莎伦和马里奇的理念",
+        "section": "第二部 无面人",
+        "characters": 2661
+      },
+      {
+        "title": "第一百一十八章 被诅咒者",
+        "section": "第二部 无面人",
+        "characters": 2691
+      },
+      {
+        "title": "第一百一十九章 公证书",
+        "section": "第二部 无面人",
+        "characters": 2826
+      },
+      {
+        "title": "第一百二十章 跟踪者",
+        "section": "第二部 无面人",
+        "characters": 2757
+      },
+      {
+        "title": "第一百二十一章 子弹",
+        "section": "第二部 无面人",
+        "characters": 2636
+      },
+      {
+        "title": "第一百二十二章 探索威尔迪街",
+        "section": "第二部 无面人",
+        "characters": 2713
+      },
+      {
+        "title": "第一百二十三章 亚伯拉罕家族",
+        "section": "第二部 无面人",
+        "characters": 2600
+      },
+      {
+        "title": "第一百二十四章 寻人",
+        "section": "第二部 无面人",
+        "characters": 2704
+      },
+      {
+        "title": "第一百二十五章 经验丰富的克莱恩",
+        "section": "第二部 无面人",
+        "characters": 2844
+      },
+      {
+        "title": "第一百二十六章 心理医生",
+        "section": "第二部 无面人",
+        "characters": 2817
+      },
+      {
+        "title": "第一百二十七章 过去",
+        "section": "第二部 无面人",
+        "characters": 2941
+      },
+      {
+        "title": "第一百二十八章 单独的交流",
+        "section": "第二部 无面人",
+        "characters": 2734
+      },
+      {
+        "title": "第一百二十九章 “老油条”阿尔杰",
+        "section": "第二部 无面人",
+        "characters": 2675
+      },
+      {
+        "title": "第一百三十章 各自",
+        "section": "第二部 无面人",
+        "characters": 2691
+      },
+      {
+        "title": "第一百三十一章 一掷千金",
+        "section": "第二部 无面人",
+        "characters": 2613
+      },
+      {
+        "title": "第一百三十二章 太阳胸针",
+        "section": "第二部 无面人",
+        "characters": 2692
+      },
+      {
+        "title": "第一百三十三章 登台前的魔术师",
+        "section": "第二部 无面人",
+        "characters": 2688
+      },
+      {
+        "title": "第一百三十四章 活尸和狼人",
+        "section": "第二部 无面人",
+        "characters": 2899
+      },
+      {
+        "title": "第一百三十五章 可怕的“怨魂”",
+        "section": "第二部 无面人",
+        "characters": 2724
+      },
+      {
+        "title": "第一百三十六章 毒素瓶",
+        "section": "第二部 无面人",
+        "characters": 2864
+      },
+      {
+        "title": "第一百三十七章 灿烂的烟花",
+        "section": "第二部 无面人",
+        "characters": 3205
+      },
+      {
+        "title": "第一百三十八章 问答“游戏”",
+        "section": "第二部 无面人",
+        "characters": 2737
+      },
+      {
+        "title": "第一百三十九章 早餐",
+        "section": "第二部 无面人",
+        "characters": 2689
+      },
+      {
+        "title": "第一百四十章 今时不同往日",
+        "section": "第二部 无面人",
+        "characters": 2598
+      },
+      {
+        "title": "第一百四十一章 东区“冒险”记",
+        "section": "第二部 无面人",
+        "characters": 3003
+      },
+      {
+        "title": "第一百四十二章 外来者",
+        "section": "第二部 无面人",
+        "characters": 2688
+      },
+      {
+        "title": "第一百四十三章 线人费",
+        "section": "第二部 无面人",
+        "characters": 2635
+      },
+      {
+        "title": "第一百四十四章 宴会见闻",
+        "section": "第二部 无面人",
+        "characters": 3200
+      },
+      {
+        "title": "第一百四十五章 “太阳”的担忧",
+        "section": "第二部 无面人",
+        "characters": 2713
+      },
+      {
+        "title": "第一百四十六章 渎神者",
+        "section": "第二部 无面人",
+        "characters": 2661
+      },
+      {
+        "title": "第一百四十七章 一个困难的问题",
+        "section": "第二部 无面人",
+        "characters": 2685
+      },
+      {
+        "title": "第一百四十八章 半透明的小虫",
+        "section": "第二部 无面人",
+        "characters": 2715
+      },
+      {
+        "title": "第一百四十九章 密契仪式",
+        "section": "第二部 无面人",
+        "characters": 2658
+      },
+      {
+        "title": "第一百五十章 高位格",
+        "section": "第二部 无面人",
+        "characters": 2815
+      },
+      {
+        "title": "第一百五十一章 宁静教堂",
+        "section": "第二部 无面人",
+        "characters": 2690
+      },
+      {
+        "title": "第一百五十二章 爱好独特的吸血鬼",
+        "section": "第二部 无面人",
+        "characters": 2759
+      },
+      {
+        "title": "第一百五十三章 “倒吊人”的野心",
+        "section": "第二部 无面人",
+        "characters": 2709
+      },
+      {
+        "title": "第一百五十四章 恐吓信",
+        "section": "第二部 无面人",
+        "characters": 2687
+      },
+      {
+        "title": "第一百五十五章 不按常理出牌",
+        "section": "第二部 无面人",
+        "characters": 2723
+      },
+      {
+        "title": "第一百五十六章 暗示",
+        "section": "第二部 无面人",
+        "characters": 2659
+      },
+      {
+        "title": "第一百五十七章 观众的喝彩",
+        "section": "第二部 无面人",
+        "characters": 2813
+      },
+      {
+        "title": "第一百五十八章 莫里亚蒂侦探的第一个粉丝",
+        "section": "第二部 无面人",
+        "characters": 2805
+      },
+      {
+        "title": "第一百五十九章 失踪事件",
+        "section": "第二部 无面人",
+        "characters": 2747
+      },
+      {
+        "title": "第一百六十章 寻人",
+        "section": "第二部 无面人",
+        "characters": 2794
+      },
+      {
+        "title": "第一百六十一章 人工梦游",
+        "section": "第二部 无面人",
+        "characters": 2743
+      },
+      {
+        "title": "第一百六十二章 “邪神”的骚操作",
+        "section": "第二部 无面人",
+        "characters": 2770
+      },
+      {
+        "title": "第一百六十三章 赫拉斯先生",
+        "section": "第二部 无面人",
+        "characters": 2682
+      },
+      {
+        "title": "第一百六十四章 卡平的晚餐",
+        "section": "第二部 无面人",
+        "characters": 2721
+      },
+      {
+        "title": "第一百六十五章 表演开始",
+        "section": "第二部 无面人",
+        "characters": 2728
+      },
+      {
+        "title": "第一百六十六章 魔术的关键环节",
+        "section": "第二部 无面人",
+        "characters": 3429
+      },
+      {
+        "title": "第一百六十七章 谢幕",
+        "section": "第二部 无面人",
+        "characters": 3006
+      },
+      {
+        "title": "第一百六十八章 猜测",
+        "section": "第二部 无面人",
+        "characters": 2703
+      },
+      {
+        "title": "第一百六十九章 侠盗",
+        "section": "第二部 无面人",
+        "characters": 2730
+      },
+      {
+        "title": "第一百七十章 回家",
+        "section": "第二部 无面人",
+        "characters": 2734
+      },
+      {
+        "title": "第一百七十一章 自己查自己",
+        "section": "第二部 无面人",
+        "characters": 2674
+      },
+      {
+        "title": "第一百七十二章 一个有关爱情的故事",
+        "section": "第二部 无面人",
+        "characters": 2678
+      },
+      {
+        "title": "第一百七十三章 一场噩梦",
+        "section": "第二部 无面人",
+        "characters": 2685
+      },
+      {
+        "title": "第一百七十四章 灵界的特殊",
+        "section": "第二部 无面人",
+        "characters": 3038
+      },
+      {
+        "title": "第一百七十五章 探索梦境",
+        "section": "第二部 无面人",
+        "characters": 2691
+      },
+      {
+        "title": "第一百七十六章 值夜者",
+        "section": "第二部 无面人",
+        "characters": 2777
+      },
+      {
+        "title": "第一百七十七章 期待",
+        "section": "第二部 无面人",
+        "characters": 2672
+      },
+      {
+        "title": "第一百七十八章 大航海家罗塞尔",
+        "section": "第二部 无面人",
+        "characters": 2605
+      },
+      {
+        "title": "第一百七十九章 听小“太阳”讲故事",
+        "section": "第二部 无面人",
+        "characters": 2561
+      },
+      {
+        "title": "第一百八十章 时之虫",
+        "section": "第二部 无面人",
+        "characters": 2815
+      },
+      {
+        "title": "第一百八十一章 《灵界见闻》",
+        "section": "第二部 无面人",
+        "characters": 2627
+      },
+      {
+        "title": "第一百八十二章 “治安官”非凡特性",
+        "section": "第二部 无面人",
+        "characters": 2672
+      },
+      {
+        "title": "第一百八十三章 净光兄弟会",
+        "section": "第二部 无面人",
+        "characters": 2732
+      },
+      {
+        "title": "第一百八十四章 末日预言",
+        "section": "第二部 无面人",
+        "characters": 2827
+      },
+      {
+        "title": "第一百八十五章 诱人的蘑菇",
+        "section": "第二部 无面人",
+        "characters": 2642
+      },
+      {
+        "title": "第一百八十六章 被污染者",
+        "section": "第二部 无面人",
+        "characters": 2865
+      },
+      {
+        "title": "第一百八十七章 “新手”的成长",
+        "section": "第二部 无面人",
+        "characters": 3026
+      },
+      {
+        "title": "第一百八十八章 神启",
+        "section": "第二部 无面人",
+        "characters": 2727
+      },
+      {
+        "title": "第一百八十九章 挖掘",
+        "section": "第二部 无面人",
+        "characters": 2641
+      },
+      {
+        "title": "第一百九十章 私家侦探的宿命",
+        "section": "第二部 无面人",
+        "characters": 2657
+      },
+      {
+        "title": "第一百九十一章 嘱托",
+        "section": "第二部 无面人",
+        "characters": 2758
+      },
+      {
+        "title": "第一百九十二章 “邪教”",
+        "section": "第二部 无面人",
+        "characters": 2716
+      },
+      {
+        "title": "第一百九十三章 一个值得庆幸又非常无奈的事实",
+        "section": "第二部 无面人",
+        "characters": 2672
+      },
+      {
+        "title": "第一百九十四章 真眷者",
+        "section": "第二部 无面人",
+        "characters": 2637
+      },
+      {
+        "title": "第一百九十五章 大胆假设",
+        "section": "第二部 无面人",
+        "characters": 2656
+      },
+      {
+        "title": "第一百九十六章 十二月",
+        "section": "第二部 无面人",
+        "characters": 2761
+      },
+      {
+        "title": "第一百九十七章 弗兰米·凯奇",
+        "section": "第二部 无面人",
+        "characters": 2717
+      },
+      {
+        "title": "第一百九十八章 纷至沓来",
+        "section": "第二部 无面人",
+        "characters": 2757
+      },
+      {
+        "title": "第一百九十九章 信",
+        "section": "第二部 无面人",
+        "characters": 2725
+      },
+      {
+        "title": "第二百章 访客们",
+        "section": "第二部 无面人",
+        "characters": 2821
+      },
+      {
+        "title": "第二百零一章 欲望使徒",
+        "section": "第二部 无面人",
+        "characters": 2658
+      },
+      {
+        "title": "第二百零二章 戒指",
+        "section": "第二部 无面人",
+        "characters": 2650
+      },
+      {
+        "title": "第二百零三章 正正得负",
+        "section": "第二部 无面人",
+        "characters": 2680
+      },
+      {
+        "title": "第二百零四章 阿罗德斯",
+        "section": "第二部 无面人",
+        "characters": 2688
+      },
+      {
+        "title": "第二百零五章 心灵的力量",
+        "section": "第二部 无面人",
+        "characters": 2707
+      },
+      {
+        "title": "第二百零六章 心愿",
+        "section": "第二部 无面人",
+        "characters": 2573
+      },
+      {
+        "title": "第二百零七章 恶魔家族",
+        "section": "第二部 无面人",
+        "characters": 2670
+      },
+      {
+        "title": "第二百零八章 昂贵的材料",
+        "section": "第二部 无面人",
+        "characters": 2735
+      },
+      {
+        "title": "第二百零九章 真正的杰森",
+        "section": "第二部 无面人",
+        "characters": 2711
+      },
+      {
+        "title": "第二百一十章 起风",
+        "section": "第二部 无面人",
+        "characters": 2786
+      },
+      {
+        "title": "第二百一十一章 改变的问题",
+        "section": "第二部 无面人",
+        "characters": 2644
+      },
+      {
+        "title": "第二百一十二章 玫瑰花下",
+        "section": "第二部 无面人",
+        "characters": 2877
+      },
+      {
+        "title": "第二百一十三章 “1-42”",
+        "section": "第二部 无面人",
+        "characters": 2674
+      },
+      {
+        "title": "第二百一十四章 时代的选择",
+        "section": "第二部 无面人",
+        "characters": 2678
+      },
+      {
+        "title": "第二百一十五章 背锅者",
+        "section": "第二部 无面人",
+        "characters": 2862
+      },
+      {
+        "title": "第二百一十六章 各方",
+        "section": "第二部 无面人",
+        "characters": 3017
+      },
+      {
+        "title": "第二百一十七章 新的一天",
+        "section": "第二部 无面人",
+        "characters": 2597
+      },
+      {
+        "title": "第二百一十八章 病急不能乱投医",
+        "section": "第二部 无面人",
+        "characters": 2662
+      },
+      {
+        "title": "第二百一十九章 契约生物",
+        "section": "第二部 无面人",
+        "characters": 2767
+      },
+      {
+        "title": "第二百二十章 情报贩子",
+        "section": "第二部 无面人",
+        "characters": 2652
+      },
+      {
+        "title": "第二百二十一章 陵墓和悬赏",
+        "section": "第二部 无面人",
+        "characters": 2573
+      },
+      {
+        "title": "第二百二十二章 聚合效应",
+        "section": "第二部 无面人",
+        "characters": 2802
+      },
+      {
+        "title": "第二百二十三章 克莱恩的要求",
+        "section": "第二部 无面人",
+        "characters": 2888
+      },
+      {
+        "title": "第二百二十四章 讣告",
+        "section": "第二部 无面人",
+        "characters": 2621
+      },
+      {
+        "title": "第二百二十五章 邀请",
+        "section": "第二部 无面人",
+        "characters": 2628
+      },
+      {
+        "title": "第二百二十六章 慷慨的王子",
+        "section": "第二部 无面人",
+        "characters": 2837
+      },
+      {
+        "title": "第二百二十七章 天使家族",
+        "section": "第二部 无面人",
+        "characters": 2711
+      },
+      {
+        "title": "第二百二十八章 “渠道”增加",
+        "section": "第二部 无面人",
+        "characters": 2588
+      },
+      {
+        "title": "第二百二十九章 探索任务",
+        "section": "第二部 无面人",
+        "characters": 2575
+      },
+      {
+        "title": "第二百三十章 一个人的表演",
+        "section": "第二部 无面人",
+        "characters": 2643
+      },
+      {
+        "title": "第二百三十一章 告解",
+        "section": "第二部 无面人",
+        "characters": 2698
+      },
+      {
+        "title": "第二百三十二章 “直播”",
+        "section": "第二部 无面人",
+        "characters": 2622
+      },
+      {
+        "title": "第二百三十三章 “机械之心”的战斗风格",
+        "section": "第二部 无面人",
+        "characters": 2783
+      },
+      {
+        "title": "第二百三十四章 画像",
+        "section": "第二部 无面人",
+        "characters": 2771
+      },
+      {
+        "title": "第二百三十五章 阿蒙可能的来历",
+        "section": "第二部 无面人",
+        "characters": 2715
+      },
+      {
+        "title": "第二百三十六章 更好的选择",
+        "section": "第二部 无面人",
+        "characters": 2828
+      },
+      {
+        "title": "第二百三十七章 分钱",
+        "section": "第二部 无面人",
+        "characters": 2648
+      },
+      {
+        "title": "第二百三十八章 无面人",
+        "section": "第二部 无面人",
+        "characters": 2825
+      },
+      {
+        "title": "第二百三十九章 班森的打算",
+        "section": "第二部 无面人",
+        "characters": 2671
+      },
+      {
+        "title": "第二百四十章 “阶梯”",
+        "section": "第二部 无面人",
+        "characters": 2757
+      },
+      {
+        "title": "第二百四十一章 我是谁",
+        "section": "第二部 无面人",
+        "characters": 2708
+      },
+      {
+        "title": "第二百四十二章 求救者",
+        "section": "第二部 无面人",
+        "characters": 2732
+      },
+      {
+        "title": "第二百四十三章 扮鬼",
+        "section": "第二部 无面人",
+        "characters": 2599
+      },
+      {
+        "title": "第二百四十四章 恶灵提供的消息",
+        "section": "第二部 无面人",
+        "characters": 2649
+      },
+      {
+        "title": "第二百四十五章 一位古老的血族",
+        "section": "第二部 无面人",
+        "characters": 2858
+      },
+      {
+        "title": "第二百四十六章 错过",
+        "section": "第二部 无面人",
+        "characters": 2599
+      },
+      {
+        "title": "第二百四十七章 循环的探索",
+        "section": "第二部 无面人",
+        "characters": 2680
+      },
+      {
+        "title": "第二百四十八章 好心热情“倒吊人”",
+        "section": "第二部 无面人",
+        "characters": 2732
+      },
+      {
+        "title": "第二百四十九章 什么是奇迹",
+        "section": "第二部 无面人",
+        "characters": 2580
+      },
+      {
+        "title": "第二百五十章 自问自答",
+        "section": "第二部 无面人",
+        "characters": 2828
+      },
+      {
+        "title": "第二百五十一章 咨询",
+        "section": "第二部 无面人",
+        "characters": 2722
+      },
+      {
+        "title": "第二百五十二章 埃姆林的坚持",
+        "section": "第二部 无面人",
+        "characters": 2681
+      },
+      {
+        "title": "第二百五十三章 吞尾者",
+        "section": "第二部 无面人",
+        "characters": 2623
+      },
+      {
+        "title": "第二百五十四章 延迟响应",
+        "section": "第二部 无面人",
+        "characters": 2694
+      },
+      {
+        "title": "第二百五十五章 月亮",
+        "section": "第二部 无面人",
+        "characters": 2660
+      },
+      {
+        "title": "第二百五十六章 吸血鬼女王",
+        "section": "第二部 无面人",
+        "characters": 2687
+      },
+      {
+        "title": "第二百五十七章 名字",
+        "section": "第二部 无面人",
+        "characters": 2613
+      },
+      {
+        "title": "第二百五十八章 克莱恩的准备",
+        "section": "第二部 无面人",
+        "characters": 2607
+      },
+      {
+        "title": "第二百五十九章 隐患",
+        "section": "第二部 无面人",
+        "characters": 2751
+      },
+      {
+        "title": "第二百六十章 无面之人",
+        "section": "第二部 无面人",
+        "characters": 2785
+      },
+      {
+        "title": "第二百六十一章 埃德萨克的“故事”",
+        "section": "第二部 无面人",
+        "characters": 2741
+      },
+      {
+        "title": "第二百六十二章 绝望女士",
+        "section": "第二部 无面人",
+        "characters": 2856
+      },
+      {
+        "title": "第二百六十三章 秸秆们",
+        "section": "第二部 无面人",
+        "characters": 2865
+      },
+      {
+        "title": "第二百六十四章 愚者千虑",
+        "section": "第二部 无面人",
+        "characters": 2694
+      },
+      {
+        "title": "第二百六十五章 “0”级封印物在行动",
+        "section": "第二部 无面人",
+        "characters": 2706
+      },
+      {
+        "title": "第二百六十六章 莫名的微笑",
+        "section": "第二部 无面人",
+        "characters": 2817
+      },
+      {
+        "title": "第二百六十七章 诚实的回报",
+        "section": "第二部 无面人",
+        "characters": 2814
+      },
+      {
+        "title": "第二百六十八章 数字与人",
+        "section": "第二部 无面人",
+        "characters": 2984
+      },
+      {
+        "title": "第二百六十九章 辞旧迎新",
+        "section": "第二部 无面人",
+        "characters": 2897
+      },
+      {
+        "title": "第二部总结",
+        "section": "第二部 无面人",
+        "characters": 1741
+      },
+      {
+        "title": "第一章 新的身份",
+        "section": "第三部 旅行家",
+        "characters": 2677
+      },
+      {
+        "title": "第二章 不对称",
+        "section": "第三部 旅行家",
+        "characters": 2694
+      },
+      {
+        "title": "第三章 丰富的信息",
+        "section": "第三部 旅行家",
+        "characters": 2701
+      },
+      {
+        "title": "第四章 克莱恩的猜测",
+        "section": "第三部 旅行家",
+        "characters": 2824
+      },
+      {
+        "title": "第五章 成长的塔罗会",
+        "section": "第三部 旅行家",
+        "characters": 2940
+      },
+      {
+        "title": "第六章 生活费",
+        "section": "第三部 旅行家",
+        "characters": 2877
+      },
+      {
+        "title": "第七章 搁浅的提议",
+        "section": "第三部 旅行家",
+        "characters": 2651
+      },
+      {
+        "title": "第八章 前水手的忠告",
+        "section": "第三部 旅行家",
+        "characters": 2752
+      },
+      {
+        "title": "第九章 调查报告里的夏洛克·莫里亚蒂",
+        "section": "第三部 旅行家",
+        "characters": 2675
+      },
+      {
+        "title": "第十章 冒险家",
+        "section": "第三部 旅行家",
+        "characters": 2683
+      },
+      {
+        "title": "第十一章 狩猎",
+        "section": "第三部 旅行家",
+        "characters": 2766
+      },
+      {
+        "title": "第十二章 舌尖上的鱼人",
+        "section": "第三部 旅行家",
+        "characters": 2768
+      },
+      {
+        "title": "第十三章 宝藏的传说",
+        "section": "第三部 旅行家",
+        "characters": 2674
+      },
+      {
+        "title": "第十四章 让人向往的大海",
+        "section": "第三部 旅行家",
+        "characters": 2652
+      },
+      {
+        "title": "第十五章 悬赏墙",
+        "section": "第三部 旅行家",
+        "characters": 2691
+      },
+      {
+        "title": "第十六章 人设",
+        "section": "第三部 旅行家",
+        "characters": 2803
+      },
+      {
+        "title": "第十七章 招揽",
+        "section": "第三部 旅行家",
+        "characters": 2887
+      },
+      {
+        "title": "第十八章 审问“白鲨”",
+        "section": "第三部 旅行家",
+        "characters": 2736
+      },
+      {
+        "title": "第十九章 诱饵",
+        "section": "第三部 旅行家",
+        "characters": 2836
+      },
+      {
+        "title": "第二十章 阿兹克回忆里的画面",
+        "section": "第三部 旅行家",
+        "characters": 2790
+      },
+      {
+        "title": "第二十一章 人质",
+        "section": "第三部 旅行家",
+        "characters": 2639
+      },
+      {
+        "title": "第二十二章 红骷髅海盗团",
+        "section": "第三部 旅行家",
+        "characters": 2657
+      },
+      {
+        "title": "第二十三章 价值3000镑的仆人",
+        "section": "第三部 旅行家",
+        "characters": 2719
+      },
+      {
+        "title": "第二十四章 天气博物馆",
+        "section": "第三部 旅行家",
+        "characters": 2773
+      },
+      {
+        "title": "第二十五章 风中的班西港",
+        "section": "第三部 旅行家",
+        "characters": 2871
+      },
+      {
+        "title": "第二十六章 不要外出",
+        "section": "第三部 旅行家",
+        "characters": 2740
+      },
+      {
+        "title": "第二十七章 请求",
+        "section": "第三部 旅行家",
+        "characters": 3213
+      },
+      {
+        "title": "第二十八章 返回的主教",
+        "section": "第三部 旅行家",
+        "characters": 2782
+      },
+      {
+        "title": "第二十九章 “二五仔光环”",
+        "section": "第三部 旅行家",
+        "characters": 2730
+      },
+      {
+        "title": "第三十章 事情结束？",
+        "section": "第三部 旅行家",
+        "characters": 3234
+      },
+      {
+        "title": "第三十一章 吓唬",
+        "section": "第三部 旅行家",
+        "characters": 2849
+      },
+      {
+        "title": "第三十二章 古神的传说",
+        "section": "第三部 旅行家",
+        "characters": 2844
+      },
+      {
+        "title": "第三十三章 各有收获",
+        "section": "第三部 旅行家",
+        "characters": 2829
+      },
+      {
+        "title": "第三十四章 “倒吊人”的猜测",
+        "section": "第三部 旅行家",
+        "characters": 2734
+      },
+      {
+        "title": "第三十五章 慷慨之城",
+        "section": "第三部 旅行家",
+        "characters": 2700
+      },
+      {
+        "title": "第三十六章 人之将死",
+        "section": "第三部 旅行家",
+        "characters": 2740
+      },
+      {
+        "title": "第三十七章 命名",
+        "section": "第三部 旅行家",
+        "characters": 2601
+      },
+      {
+        "title": "第三十八章 血之上将",
+        "section": "第三部 旅行家",
+        "characters": 2569
+      },
+      {
+        "title": "第三十九章 大胆假设",
+        "section": "第三部 旅行家",
+        "characters": 2691
+      },
+      {
+        "title": "第四十章 殖民地",
+        "section": "第三部 旅行家",
+        "characters": 2820
+      },
+      {
+        "title": "第四十一章 协作",
+        "section": "第三部 旅行家",
+        "characters": 2592
+      },
+      {
+        "title": "第四十二章 见面",
+        "section": "第三部 旅行家",
+        "characters": 2731
+      },
+      {
+        "title": "第四十三章 冷静的斯考尔",
+        "section": "第三部 旅行家",
+        "characters": 2629
+      },
+      {
+        "title": "第四十四章 永恒之梦",
+        "section": "第三部 旅行家",
+        "characters": 2759
+      },
+      {
+        "title": "第四十五章 速战",
+        "section": "第三部 旅行家",
+        "characters": 2701
+      },
+      {
+        "title": "第四十六章 放牧",
+        "section": "第三部 旅行家",
+        "characters": 2685
+      },
+      {
+        "title": "第四十七章 默契",
+        "section": "第三部 旅行家",
+        "characters": 2634
+      },
+      {
+        "title": "第四十八章 文献资料",
+        "section": "第三部 旅行家",
+        "characters": 2614
+      },
+      {
+        "title": "第四十九章 演技派",
+        "section": "第三部 旅行家",
+        "characters": 2831
+      },
+      {
+        "title": "第五十章 “洋”大人",
+        "section": "第三部 旅行家",
+        "characters": 2682
+      },
+      {
+        "title": "第五十一章 4200镑先生",
+        "section": "第三部 旅行家",
+        "characters": 2695
+      },
+      {
+        "title": "第五十二章 梦中课堂",
+        "section": "第三部 旅行家",
+        "characters": 2670
+      },
+      {
+        "title": "第五十三章 善为人师",
+        "section": "第三部 旅行家",
+        "characters": 2582
+      },
+      {
+        "title": "第五十四章 本地信仰",
+        "section": "第三部 旅行家",
+        "characters": 2642
+      },
+      {
+        "title": "第五十五章 灵感太高",
+        "section": "第三部 旅行家",
+        "characters": 2695
+      },
+      {
+        "title": "第五十六章 驱散",
+        "section": "第三部 旅行家",
+        "characters": 2746
+      },
+      {
+        "title": "第五十七章 深夜的行动",
+        "section": "第三部 旅行家",
+        "characters": 2739
+      },
+      {
+        "title": "第五十八章 压制",
+        "section": "第三部 旅行家",
+        "characters": 2763
+      },
+      {
+        "title": "第五十九章 访客",
+        "section": "第三部 旅行家",
+        "characters": 2696
+      },
+      {
+        "title": "第六十章 戒严的拜亚姆",
+        "section": "第三部 旅行家",
+        "characters": 2706
+      },
+      {
+        "title": "第六十一章 出乎意料的事实",
+        "section": "第三部 旅行家",
+        "characters": 3098
+      },
+      {
+        "title": "第六十二章 专家级",
+        "section": "第三部 旅行家",
+        "characters": 2838
+      },
+      {
+        "title": "第六十三章 狂怒的卡维图瓦",
+        "section": "第三部 旅行家",
+        "characters": 2872
+      },
+      {
+        "title": "第六十四章 灵界",
+        "section": "第三部 旅行家",
+        "characters": 2803
+      },
+      {
+        "title": "第六十五章 祭司",
+        "section": "第三部 旅行家",
+        "characters": 2730
+      },
+      {
+        "title": "第六十六章 对付巨型生物的技巧",
+        "section": "第三部 旅行家",
+        "characters": 2900
+      },
+      {
+        "title": "第六十七章 上位精灵",
+        "section": "第三部 旅行家",
+        "characters": 2737
+      },
+      {
+        "title": "第六十八章 封印物的负面效果",
+        "section": "第三部 旅行家",
+        "characters": 2685
+      },
+      {
+        "title": "第六十九章 十诫",
+        "section": "第三部 旅行家",
+        "characters": 2606
+      },
+      {
+        "title": "第七十章 大手笔",
+        "section": "第三部 旅行家",
+        "characters": 2748
+      },
+      {
+        "title": "第七十一章 达尼兹的努力",
+        "section": "第三部 旅行家",
+        "characters": 2620
+      },
+      {
+        "title": "第七十二章 扮神",
+        "section": "第三部 旅行家",
+        "characters": 2687
+      },
+      {
+        "title": "第七十三章 深夜来“电”",
+        "section": "第三部 旅行家",
+        "characters": 2617
+      },
+      {
+        "title": "第七十四章 区别待遇",
+        "section": "第三部 旅行家",
+        "characters": 2712
+      },
+      {
+        "title": "第七十五章 自我暗示",
+        "section": "第三部 旅行家",
+        "characters": 3046
+      },
+      {
+        "title": "第七十六章 寻找异常",
+        "section": "第三部 旅行家",
+        "characters": 2733
+      },
+      {
+        "title": "第七十七章 路遇",
+        "section": "第三部 旅行家",
+        "characters": 2797
+      },
+      {
+        "title": "第七十八章 被薅羊毛的“倒吊人”",
+        "section": "第三部 旅行家",
+        "characters": 2746
+      },
+      {
+        "title": "第七十九章 “招聘会”",
+        "section": "第三部 旅行家",
+        "characters": 2969
+      },
+      {
+        "title": "第八十章 伊莲",
+        "section": "第三部 旅行家",
+        "characters": 2639
+      },
+      {
+        "title": "第八十一章 愚者的“眷顾”",
+        "section": "第三部 旅行家",
+        "characters": 2639
+      },
+      {
+        "title": "第八十二章 知识逐人",
+        "section": "第三部 旅行家",
+        "characters": 2754
+      },
+      {
+        "title": "第八十三章 窥秘之眼",
+        "section": "第三部 旅行家",
+        "characters": 2721
+      },
+      {
+        "title": "第八十四章 衣物细节",
+        "section": "第三部 旅行家",
+        "characters": 2595
+      },
+      {
+        "title": "第八十五章 事情的源头",
+        "section": "第三部 旅行家",
+        "characters": 2678
+      },
+      {
+        "title": "第八十六章 附属“神灵”们",
+        "section": "第三部 旅行家",
+        "characters": 2883
+      },
+      {
+        "title": "第八十七章 见微知著",
+        "section": "第三部 旅行家",
+        "characters": 2662
+      },
+      {
+        "title": "第八十八章 不承认不否认",
+        "section": "第三部 旅行家",
+        "characters": 2598
+      },
+      {
+        "title": "第八十九章 压力很大",
+        "section": "第三部 旅行家",
+        "characters": 2687
+      },
+      {
+        "title": "第九十章 诵念我的名",
+        "section": "第三部 旅行家",
+        "characters": 2625
+      },
+      {
+        "title": "第九十一章 现实教做人",
+        "section": "第三部 旅行家",
+        "characters": 2984
+      },
+      {
+        "title": "第九十二章 未遂",
+        "section": "第三部 旅行家",
+        "characters": 2682
+      },
+      {
+        "title": "第九十三章 黄金梦想号",
+        "section": "第三部 旅行家",
+        "characters": 2631
+      },
+      {
+        "title": "第九十四章 “冰山中将”的收藏室",
+        "section": "第三部 旅行家",
+        "characters": 2954
+      },
+      {
+        "title": "第九十五章 三千多年前的书籍",
+        "section": "第三部 旅行家",
+        "characters": 2623
+      },
+      {
+        "title": "第九十六章 “劫持”",
+        "section": "第三部 旅行家",
+        "characters": 2440
+      },
+      {
+        "title": "第九十七章 学术问题",
+        "section": "第三部 旅行家",
+        "characters": 2597
+      },
+      {
+        "title": "第九十八章 巧言者",
+        "section": "第三部 旅行家",
+        "characters": 2958
+      },
+      {
+        "title": "第九十九章 既融合又抽离",
+        "section": "第三部 旅行家",
+        "characters": 2687
+      },
+      {
+        "title": "第一百章 “挑衅”",
+        "section": "第三部 旅行家",
+        "characters": 2797
+      },
+      {
+        "title": "第一百零一章 后手",
+        "section": "第三部 旅行家",
+        "characters": 2714
+      },
+      {
+        "title": "第一百零二章 锅",
+        "section": "第三部 旅行家",
+        "characters": 2734
+      },
+      {
+        "title": "第一百零三章 买药",
+        "section": "第三部 旅行家",
+        "characters": 2651
+      },
+      {
+        "title": "第一百零四章 告别与再会",
+        "section": "第三部 旅行家",
+        "characters": 2915
+      },
+      {
+        "title": "第一百零五章 扑朔迷离",
+        "section": "第三部 旅行家",
+        "characters": 2736
+      },
+      {
+        "title": "第一百零六章 旧相识",
+        "section": "第三部 旅行家",
+        "characters": 2758
+      },
+      {
+        "title": "第一百零七章 “挑拨”",
+        "section": "第三部 旅行家",
+        "characters": 2652
+      },
+      {
+        "title": "第一百零八章 阿罗德斯的下限",
+        "section": "第三部 旅行家",
+        "characters": 2591
+      },
+      {
+        "title": "第一百零九章 善用物品",
+        "section": "第三部 旅行家",
+        "characters": 2660
+      },
+      {
+        "title": "第一百一十章 一周三晋升",
+        "section": "第三部 旅行家",
+        "characters": 2864
+      },
+      {
+        "title": "第一百一十一章 办法",
+        "section": "第三部 旅行家",
+        "characters": 2701
+      },
+      {
+        "title": "第一百一十二章 “世界”的委托",
+        "section": "第三部 旅行家",
+        "characters": 2646
+      },
+      {
+        "title": "第一百一十三章 领域",
+        "section": "第三部 旅行家",
+        "characters": 2698
+      },
+      {
+        "title": "第一百一十四章 线索",
+        "section": "第三部 旅行家",
+        "characters": 2760
+      },
+      {
+        "title": "第一百一十五章 克莱恩的方案",
+        "section": "第三部 旅行家",
+        "characters": 2708
+      },
+      {
+        "title": "第一百一十六章 天降横财",
+        "section": "第三部 旅行家",
+        "characters": 2626
+      },
+      {
+        "title": "第一百一十七章 龙威",
+        "section": "第三部 旅行家",
+        "characters": 2266
+      },
+      {
+        "title": "第一百一十八章 清场",
+        "section": "第三部 旅行家",
+        "characters": 2662
+      },
+      {
+        "title": "第一百一十九章 自己吓自己",
+        "section": "第三部 旅行家",
+        "characters": 2874
+      },
+      {
+        "title": "第一百二十章 声名鹊起",
+        "section": "第三部 旅行家",
+        "characters": 2698
+      },
+      {
+        "title": "第一百二十一章 条件",
+        "section": "第三部 旅行家",
+        "characters": 2703
+      },
+      {
+        "title": "第一百二十二章 不一样的敌人",
+        "section": "第三部 旅行家",
+        "characters": 2725
+      },
+      {
+        "title": "第一百二十三章 “判定”",
+        "section": "第三部 旅行家",
+        "characters": 2659
+      },
+      {
+        "title": "第一百二十四章 恐吓",
+        "section": "第三部 旅行家",
+        "characters": 3238
+      },
+      {
+        "title": "第一百二十五章 发现异常",
+        "section": "第三部 旅行家",
+        "characters": 2903
+      },
+      {
+        "title": "第一百二十六章 专业",
+        "section": "第三部 旅行家",
+        "characters": 2666
+      },
+      {
+        "title": "第一百二十七章 上门拜访",
+        "section": "第三部 旅行家",
+        "characters": 2694
+      },
+      {
+        "title": "第一百二十八章 掷骰",
+        "section": "第三部 旅行家",
+        "characters": 2766
+      },
+      {
+        "title": "第一百二十九章 命运议员",
+        "section": "第三部 旅行家",
+        "characters": 2768
+      },
+      {
+        "title": "第一百三十章 到手",
+        "section": "第三部 旅行家",
+        "characters": 2825
+      },
+      {
+        "title": "第一百三十一章 伦纳德的调查",
+        "section": "第三部 旅行家",
+        "characters": 2949
+      },
+      {
+        "title": "第一百三十二章 冒险家互助会",
+        "section": "第三部 旅行家",
+        "characters": 2222
+      },
+      {
+        "title": "第一百三十三章 灰白的雾气",
+        "section": "第三部 旅行家",
+        "characters": 2663
+      },
+      {
+        "title": "第一百三十四章 坏事也有好的一面",
+        "section": "第三部 旅行家",
+        "characters": 2641
+      },
+      {
+        "title": "第一百三十五章 神秘的亚当",
+        "section": "第三部 旅行家",
+        "characters": 2639
+      },
+      {
+        "title": "第一百三十六章 义工",
+        "section": "第三部 旅行家",
+        "characters": 2719
+      },
+      {
+        "title": "第一百三十七章 开不了口",
+        "section": "第三部 旅行家",
+        "characters": 2714
+      },
+      {
+        "title": "第一百三十八章 替身任务",
+        "section": "第三部 旅行家",
+        "characters": 2664
+      },
+      {
+        "title": "第一百三十九章 总督府晚宴",
+        "section": "第三部 旅行家",
+        "characters": 2957
+      },
+      {
+        "title": "第一百四十章 临时契约",
+        "section": "第三部 旅行家",
+        "characters": 2649
+      },
+      {
+        "title": "第一百四十一章 第一夜",
+        "section": "第三部 旅行家",
+        "characters": 2949
+      },
+      {
+        "title": "第一百四十二章 警告",
+        "section": "第三部 旅行家",
+        "characters": 2688
+      },
+      {
+        "title": "第一百四十三章 顺利的第一天",
+        "section": "第三部 旅行家",
+        "characters": 2606
+      },
+      {
+        "title": "第一百四十四章 “艾弥留斯”的决断",
+        "section": "第三部 旅行家",
+        "characters": 2728
+      },
+      {
+        "title": "第一百四十五章 夜深",
+        "section": "第三部 旅行家",
+        "characters": 2563
+      },
+      {
+        "title": "第一百四十六章 禁止",
+        "section": "第三部 旅行家",
+        "characters": 2251
+      },
+      {
+        "title": "第一百四十七章 天体教派",
+        "section": "第三部 旅行家",
+        "characters": 2803
+      },
+      {
+        "title": "第一百四十八章 时间点",
+        "section": "第三部 旅行家",
+        "characters": 2941
+      },
+      {
+        "title": "第一百四十九章 三天不见",
+        "section": "第三部 旅行家",
+        "characters": 2631
+      },
+      {
+        "title": "第一百五十章 收尾",
+        "section": "第三部 旅行家",
+        "characters": 2767
+      },
+      {
+        "title": "第一百五十一章 两种寄生态",
+        "section": "第三部 旅行家",
+        "characters": 2740
+      },
+      {
+        "title": "第一百五十二章 白色之城",
+        "section": "第三部 旅行家",
+        "characters": 2897
+      },
+      {
+        "title": "第一百五十三章 见面",
+        "section": "第三部 旅行家",
+        "characters": 2754
+      },
+      {
+        "title": "第一百五十四章 “屠杀者”",
+        "section": "第三部 旅行家",
+        "characters": 2701
+      },
+      {
+        "title": "第一百五十五章 未来号",
+        "section": "第三部 旅行家",
+        "characters": 2647
+      },
+      {
+        "title": "第一百五十六章 毒素专家",
+        "section": "第三部 旅行家",
+        "characters": 2669
+      },
+      {
+        "title": "第一百五十七章 名单",
+        "section": "第三部 旅行家",
+        "characters": 2669
+      },
+      {
+        "title": "第一百五十八章 女海盗",
+        "section": "第三部 旅行家",
+        "characters": 2689
+      },
+      {
+        "title": "第一百五十九章 人类无法通过的井口",
+        "section": "第三部 旅行家",
+        "characters": 2791
+      },
+      {
+        "title": "第一百六十章 一举三得",
+        "section": "第三部 旅行家",
+        "characters": 2840
+      },
+      {
+        "title": "第一百六十一章 克莱恩版“魔镜占卜”",
+        "section": "第三部 旅行家",
+        "characters": 2696
+      },
+      {
+        "title": "第一百六十二章 笑声",
+        "section": "第三部 旅行家",
+        "characters": 2829
+      },
+      {
+        "title": "第一百六十三章 平静的办法",
+        "section": "第三部 旅行家",
+        "characters": 2702
+      },
+      {
+        "title": "第一百六十四章 莱曼诺的魔法书",
+        "section": "第三部 旅行家",
+        "characters": 2802
+      },
+      {
+        "title": "第一百六十五章 废墟之海",
+        "section": "第三部 旅行家",
+        "characters": 2664
+      },
+      {
+        "title": "第一百六十六章 正午与夜晚",
+        "section": "第三部 旅行家",
+        "characters": 2763
+      },
+      {
+        "title": "第一百六十七章 黑色修道院",
+        "section": "第三部 旅行家",
+        "characters": 2856
+      },
+      {
+        "title": "第一百六十八章 倒霉的安德森",
+        "section": "第三部 旅行家",
+        "characters": 2828
+      },
+      {
+        "title": "第一百六十九章 再遇",
+        "section": "第三部 旅行家",
+        "characters": 2654
+      },
+      {
+        "title": "第一百七十章 美人鱼的线索",
+        "section": "第三部 旅行家",
+        "characters": 2889
+      },
+      {
+        "title": "第一百七十一章 脸黑手黑",
+        "section": "第三部 旅行家",
+        "characters": 2731
+      },
+      {
+        "title": "第一百七十二章 囚犯与看守",
+        "section": "第三部 旅行家",
+        "characters": 3107
+      },
+      {
+        "title": "第一百七十三章 梦境分析",
+        "section": "第三部 旅行家",
+        "characters": 2666
+      },
+      {
+        "title": "第一百七十四章 疯狂的异变",
+        "section": "第三部 旅行家",
+        "characters": 2872
+      },
+      {
+        "title": "第一百七十五章 恐怖的生命力",
+        "section": "第三部 旅行家",
+        "characters": 2677
+      },
+      {
+        "title": "第一百七十六章 五万五千镑",
+        "section": "第三部 旅行家",
+        "characters": 2721
+      },
+      {
+        "title": "第一百七十七章 这个非凡能力很强",
+        "section": "第三部 旅行家",
+        "characters": 2799
+      },
+      {
+        "title": "第一百七十八章 面具之后",
+        "section": "第三部 旅行家",
+        "characters": 2706
+      },
+      {
+        "title": "第一百七十九章 临近",
+        "section": "第三部 旅行家",
+        "characters": 2654
+      },
+      {
+        "title": "第一百八十章 强大的气场",
+        "section": "第三部 旅行家",
+        "characters": 2582
+      },
+      {
+        "title": "第一百八十一章 虚惊",
+        "section": "第三部 旅行家",
+        "characters": 2741
+      },
+      {
+        "title": "第一百八十二章 争分夺秒",
+        "section": "第三部 旅行家",
+        "characters": 3054
+      },
+      {
+        "title": "第一百八十三章 灵体之线",
+        "section": "第三部 旅行家",
+        "characters": 2696
+      },
+      {
+        "title": "第一百八十四章 下午镇",
+        "section": "第三部 旅行家",
+        "characters": 2594
+      },
+      {
+        "title": "第一百八十五章 祷文",
+        "section": "第三部 旅行家",
+        "characters": 2799
+      },
+      {
+        "title": "第一百八十六章 自信也许是缺点",
+        "section": "第三部 旅行家",
+        "characters": 2724
+      },
+      {
+        "title": "第一百八十七章 交换情报",
+        "section": "第三部 旅行家",
+        "characters": 2596
+      },
+      {
+        "title": "第一百八十八章 忏悔者",
+        "section": "第三部 旅行家",
+        "characters": 2707
+      },
+      {
+        "title": "第一百八十九章 第四个名字",
+        "section": "第三部 旅行家",
+        "characters": 2575
+      },
+      {
+        "title": "第一百九十章 旁观",
+        "section": "第三部 旅行家",
+        "characters": 2764
+      },
+      {
+        "title": "第一百九十一章 血字",
+        "section": "第三部 旅行家",
+        "characters": 2830
+      },
+      {
+        "title": "第一百九十二章 离船",
+        "section": "第三部 旅行家",
+        "characters": 2608
+      },
+      {
+        "title": "第一百九十三章 联络感情",
+        "section": "第三部 旅行家",
+        "characters": 2700
+      },
+      {
+        "title": "第一百九十四章 三方交易",
+        "section": "第三部 旅行家",
+        "characters": 2724
+      },
+      {
+        "title": "第一百九十五章 猛虎落地式",
+        "section": "第三部 旅行家",
+        "characters": 2788
+      },
+      {
+        "title": "第一百九十六章 敲打",
+        "section": "第三部 旅行家",
+        "characters": 2861
+      },
+      {
+        "title": "第一百九十七章 杀人请求",
+        "section": "第三部 旅行家",
+        "characters": 2902
+      },
+      {
+        "title": "第一百九十八章 新的思路",
+        "section": "第三部 旅行家",
+        "characters": 2578
+      },
+      {
+        "title": "第一百九十九章 侧面回答",
+        "section": "第三部 旅行家",
+        "characters": 2593
+      },
+      {
+        "title": "第二百章 觅“食”",
+        "section": "第三部 旅行家",
+        "characters": 2945
+      },
+      {
+        "title": "第二百零一章 原来你也在这里",
+        "section": "第三部 旅行家",
+        "characters": 2827
+      },
+      {
+        "title": "第二百零二章 遭遇战",
+        "section": "第三部 旅行家",
+        "characters": 2724
+      },
+      {
+        "title": "第二百零三章 从延迟到掉线",
+        "section": "第三部 旅行家",
+        "characters": 2758
+      },
+      {
+        "title": "第二百零四章 难以完成的仪式",
+        "section": "第三部 旅行家",
+        "characters": 2850
+      },
+      {
+        "title": "第二百零五章 呓语者",
+        "section": "第三部 旅行家",
+        "characters": 2796
+      },
+      {
+        "title": "第二百零六章 没等到",
+        "section": "第三部 旅行家",
+        "characters": 2717
+      },
+      {
+        "title": "第二百零七章 这就好了？",
+        "section": "第三部 旅行家",
+        "characters": 2608
+      },
+      {
+        "title": "第二百零八章 信使小姐",
+        "section": "第三部 旅行家",
+        "characters": 2680
+      },
+      {
+        "title": "第二百零九章 碰面",
+        "section": "第三部 旅行家",
+        "characters": 2660
+      },
+      {
+        "title": "第二百一十章 嫌疑犯",
+        "section": "第三部 旅行家",
+        "characters": 2657
+      },
+      {
+        "title": "第二百一十一章 尝试",
+        "section": "第三部 旅行家",
+        "characters": 2619
+      },
+      {
+        "title": "第二百一十二章 念后即焚",
+        "section": "第三部 旅行家",
+        "characters": 2711
+      },
+      {
+        "title": "第二百一十三章 鲜明对比",
+        "section": "第三部 旅行家",
+        "characters": 2725
+      },
+      {
+        "title": "第二百一十四章 巨人守护者",
+        "section": "第三部 旅行家",
+        "characters": 2815
+      },
+      {
+        "title": "第二百一十五章 故事的进度",
+        "section": "第三部 旅行家",
+        "characters": 2779
+      },
+      {
+        "title": "第二百一十六章 第五位天使之王",
+        "section": "第三部 旅行家",
+        "characters": 2815
+      },
+      {
+        "title": "第二百一十七章 BOSS战",
+        "section": "第三部 旅行家",
+        "characters": 2595
+      },
+      {
+        "title": "第二百一十八章 默契",
+        "section": "第三部 旅行家",
+        "characters": 2970
+      },
+      {
+        "title": "第二百一十九章 巨人永不退缩",
+        "section": "第三部 旅行家",
+        "characters": 2782
+      },
+      {
+        "title": "第二百二十章 故事尾声",
+        "section": "第三部 旅行家",
+        "characters": 2852
+      },
+      {
+        "title": "第二百二十一章 谢礼",
+        "section": "第三部 旅行家",
+        "characters": 2654
+      },
+      {
+        "title": "第二百二十二章 来历",
+        "section": "第三部 旅行家",
+        "characters": 2634
+      },
+      {
+        "title": "第二百二十三章 神话生物",
+        "section": "第三部 旅行家",
+        "characters": 2622
+      },
+      {
+        "title": "第二百二十四章 那个男人",
+        "section": "第三部 旅行家",
+        "characters": 2695
+      },
+      {
+        "title": "第二百二十五章 达尼兹的请求",
+        "section": "第三部 旅行家",
+        "characters": 2760
+      },
+      {
+        "title": "第二百二十六章 价值9000镑的左轮",
+        "section": "第三部 旅行家",
+        "characters": 2718
+      },
+      {
+        "title": "第二百二十七章 艾尔兰的提醒",
+        "section": "第三部 旅行家",
+        "characters": 2623
+      },
+      {
+        "title": "第二百二十八章 方案",
+        "section": "第三部 旅行家",
+        "characters": 2292
+      },
+      {
+        "title": "第二百二十九章 风暴来袭",
+        "section": "第三部 旅行家",
+        "characters": 2952
+      },
+      {
+        "title": "第二百三十章 忠心耿耿阿尔杰",
+        "section": "第三部 旅行家",
+        "characters": 2664
+      },
+      {
+        "title": "第二百三十章 三个问题",
+        "section": "第三部 旅行家",
+        "characters": 2812
+      },
+      {
+        "title": "第二百三十二章 新的日记",
+        "section": "第三部 旅行家",
+        "characters": 2697
+      },
+      {
+        "title": "第二百三十三章 晚年疯狂",
+        "section": "第三部 旅行家",
+        "characters": 2612
+      },
+      {
+        "title": "第二百三十四章 岛屿与遗迹",
+        "section": "第三部 旅行家",
+        "characters": 2753
+      },
+      {
+        "title": "第二百三十五章 “世界”与侠盗",
+        "section": "第三部 旅行家",
+        "characters": 3004
+      },
+      {
+        "title": "第二百三十六章 书中的角色",
+        "section": "第三部 旅行家",
+        "characters": 2721
+      },
+      {
+        "title": "第二百三十七章 梦境之旅",
+        "section": "第三部 旅行家",
+        "characters": 2649
+      },
+      {
+        "title": "第二百三十八章 哲学家",
+        "section": "第三部 旅行家",
+        "characters": 2767
+      },
+      {
+        "title": "第二百三十九章 克莱恩的引导",
+        "section": "第三部 旅行家",
+        "characters": 2858
+      },
+      {
+        "title": "第二百四十章 不平静的夜晚",
+        "section": "第三部 旅行家",
+        "characters": 2840
+      },
+      {
+        "title": "第二百四十一章 今天又做了件好事",
+        "section": "第三部 旅行家",
+        "characters": 2691
+      },
+      {
+        "title": "第二百四十二章 提醒的真正含义",
+        "section": "第三部 旅行家",
+        "characters": 2624
+      },
+      {
+        "title": "第二百四十三章 清晨",
+        "section": "第三部 旅行家",
+        "characters": 2241
+      },
+      {
+        "title": "第二百四十四章 准备很重要",
+        "section": "第三部 旅行家",
+        "characters": 2804
+      },
+      {
+        "title": "第二百四十五章 幸运儿",
+        "section": "第三部 旅行家",
+        "characters": 2786
+      },
+      {
+        "title": "第二百四十六章 素质三连",
+        "section": "第三部 旅行家",
+        "characters": 2783
+      },
+      {
+        "title": "第二百四十七章 乱",
+        "section": "第三部 旅行家",
+        "characters": 2709
+      },
+      {
+        "title": "第二百四十八章 处理隐患",
+        "section": "第三部 旅行家",
+        "characters": 2696
+      },
+      {
+        "title": "第二百四十九章 收获",
+        "section": "第三部 旅行家",
+        "characters": 2724
+      },
+      {
+        "title": "第二百五十章 终点",
+        "section": "第三部 旅行家",
+        "characters": 2635
+      },
+      {
+        "title": "第三部总结",
+        "section": "第三部 旅行家",
+        "characters": 1730
+      },
+      {
+        "title": "第一章 归来记",
+        "section": "第四部 不死者",
+        "characters": 2741
+      },
+      {
+        "title": "第二章 老朋友们",
+        "section": "第四部 不死者",
+        "characters": 2712
+      },
+      {
+        "title": "第三章 再探",
+        "section": "第四部 不死者",
+        "characters": 2785
+      },
+      {
+        "title": "第四章 三张椅子",
+        "section": "第四部 不死者",
+        "characters": 2690
+      },
+      {
+        "title": "第五章 正式登场",
+        "section": "第四部 不死者",
+        "characters": 2764
+      },
+      {
+        "title": "第六章 富翁的日常",
+        "section": "第四部 不死者",
+        "characters": 2274
+      },
+      {
+        "title": "第七章 遇上的和未遇上的",
+        "section": "第四部 不死者",
+        "characters": 2747
+      },
+      {
+        "title": "第八章 自荐",
+        "section": "第四部 不死者",
+        "characters": 2712
+      },
+      {
+        "title": "第九章 管家",
+        "section": "第四部 不死者",
+        "characters": 2880
+      },
+      {
+        "title": "第十章 敲定",
+        "section": "第四部 不死者",
+        "characters": 2674
+      },
+      {
+        "title": "第十一章 一页日记",
+        "section": "第四部 不死者",
+        "characters": 2592
+      },
+      {
+        "title": "第十二章 卖出",
+        "section": "第四部 不死者",
+        "characters": 2798
+      },
+      {
+        "title": "第十三章 知识等于金钱",
+        "section": "第四部 不死者",
+        "characters": 2582
+      },
+      {
+        "title": "第十四章 同样的夜晚",
+        "section": "第四部 不死者",
+        "characters": 2649
+      },
+      {
+        "title": "第十五章 首杀",
+        "section": "第四部 不死者",
+        "characters": 2789
+      },
+      {
+        "title": "第十六章 一唱一和",
+        "section": "第四部 不死者",
+        "characters": 2815
+      },
+      {
+        "title": "第十七章 “月亮”权柄",
+        "section": "第四部 不死者",
+        "characters": 2806
+      },
+      {
+        "title": "第十八章 吸引？",
+        "section": "第四部 不死者",
+        "characters": 2716
+      },
+      {
+        "title": "第十九章 鲁恩式含蓄",
+        "section": "第四部 不死者",
+        "characters": 2919
+      },
+      {
+        "title": "第二十章 警告",
+        "section": "第四部 不死者",
+        "characters": 2772
+      },
+      {
+        "title": "第二十一章 主教拜访",
+        "section": "第四部 不死者",
+        "characters": 2743
+      },
+      {
+        "title": "第二十二章 邀请",
+        "section": "第四部 不死者",
+        "characters": 2798
+      },
+      {
+        "title": "第二十三章 “接线员”",
+        "section": "第四部 不死者",
+        "characters": 2610
+      },
+      {
+        "title": "第二十四章 大弥撒",
+        "section": "第四部 不死者",
+        "characters": 2791
+      },
+      {
+        "title": "第二十五章 梦遇",
+        "section": "第四部 不死者",
+        "characters": 2722
+      },
+      {
+        "title": "第二十六章 付出总有回报",
+        "section": "第四部 不死者",
+        "characters": 3012
+      },
+      {
+        "title": "第二十七章 第一支舞",
+        "section": "第四部 不死者",
+        "characters": 2785
+      },
+      {
+        "title": "第二十八章 圈子真小",
+        "section": "第四部 不死者",
+        "characters": 2740
+      },
+      {
+        "title": "第二十九章 好人好事",
+        "section": "第四部 不死者",
+        "characters": 2783
+      },
+      {
+        "title": "第三十章 复国会",
+        "section": "第四部 不死者",
+        "characters": 2698
+      },
+      {
+        "title": "第三十一章 X先生",
+        "section": "第四部 不死者",
+        "characters": 2630
+      },
+      {
+        "title": "第三十二章 初次审查",
+        "section": "第四部 不死者",
+        "characters": 2775
+      },
+      {
+        "title": "第三十三章 又是周一",
+        "section": "第四部 不死者",
+        "characters": 2719
+      },
+      {
+        "title": "第三十四章 诸神的“锚”",
+        "section": "第四部 不死者",
+        "characters": 2616
+      },
+      {
+        "title": "第三十五章 转达",
+        "section": "第四部 不死者",
+        "characters": 2599
+      },
+      {
+        "title": "第三十六章 聪明人的“对话”",
+        "section": "第四部 不死者",
+        "characters": 2621
+      },
+      {
+        "title": "第三十七章 献祭自己",
+        "section": "第四部 不死者",
+        "characters": 2693
+      },
+      {
+        "title": "第三十八章 小孩就要有小孩的样子",
+        "section": "第四部 不死者",
+        "characters": 2608
+      },
+      {
+        "title": "第三十九章 窃运者",
+        "section": "第四部 不死者",
+        "characters": 2732
+      },
+      {
+        "title": "第四十章 瓦尔特的异常",
+        "section": "第四部 不死者",
+        "characters": 2722
+      },
+      {
+        "title": "第四十一章 额外的展开",
+        "section": "第四部 不死者",
+        "characters": 2644
+      },
+      {
+        "title": "第四十二章 线索",
+        "section": "第四部 不死者",
+        "characters": 2530
+      },
+      {
+        "title": "第四十三章 利用",
+        "section": "第四部 不死者",
+        "characters": 2706
+      },
+      {
+        "title": "第四十四章 事前的准备",
+        "section": "第四部 不死者",
+        "characters": 2666
+      },
+      {
+        "title": "第四十五章 丧心病狂的配置",
+        "section": "第四部 不死者",
+        "characters": 2674
+      },
+      {
+        "title": "第四十六章 一加一大于二",
+        "section": "第四部 不死者",
+        "characters": 2709
+      },
+      {
+        "title": "第四十七章 一枪",
+        "section": "第四部 不死者",
+        "characters": 2917
+      },
+      {
+        "title": "第四十八章 抽取",
+        "section": "第四部 不死者",
+        "characters": 2641
+      },
+      {
+        "title": "第四十九章 负面效果",
+        "section": "第四部 不死者",
+        "characters": 2710
+      },
+      {
+        "title": "第五十章 周六晚上",
+        "section": "第四部 不死者",
+        "characters": 2739
+      },
+      {
+        "title": "第五十一章 沟通的技巧",
+        "section": "第四部 不死者",
+        "characters": 2879
+      },
+      {
+        "title": "第五十二章 风评被害",
+        "section": "第四部 不死者",
+        "characters": 2682
+      },
+      {
+        "title": "第五十三章 特莉丝的发现",
+        "section": "第四部 不死者",
+        "characters": 2656
+      },
+      {
+        "title": "第五十四章 报假账",
+        "section": "第四部 不死者",
+        "characters": 2690
+      },
+      {
+        "title": "第五十五章 多里安的告诫",
+        "section": "第四部 不死者",
+        "characters": 2696
+      },
+      {
+        "title": "第五十六章 隐秘通道",
+        "section": "第四部 不死者",
+        "characters": 2828
+      },
+      {
+        "title": "第五十七章 各自的周一",
+        "section": "第四部 不死者",
+        "characters": 2647
+      },
+      {
+        "title": "第五十八章 日记的尾声",
+        "section": "第四部 不死者",
+        "characters": 2674
+      },
+      {
+        "title": "第五十九章 新模式",
+        "section": "第四部 不死者",
+        "characters": 2648
+      },
+      {
+        "title": "第六十章 “愚者”的“权柄”",
+        "section": "第四部 不死者",
+        "characters": 2644
+      },
+      {
+        "title": "第六十一章 意外的来访者",
+        "section": "第四部 不死者",
+        "characters": 3003
+      },
+      {
+        "title": "第六十二章 短期投资",
+        "section": "第四部 不死者",
+        "characters": 2868
+      },
+      {
+        "title": "第六十三章 耐心",
+        "section": "第四部 不死者",
+        "characters": 2772
+      },
+      {
+        "title": "第六十四章 逐渐熟练",
+        "section": "第四部 不死者",
+        "characters": 2835
+      },
+      {
+        "title": "第六十五章 奖励",
+        "section": "第四部 不死者",
+        "characters": 2727
+      },
+      {
+        "title": "第六十六章 故地重游",
+        "section": "第四部 不死者",
+        "characters": 2687
+      },
+      {
+        "title": "第六十七章 窥视",
+        "section": "第四部 不死者",
+        "characters": 2260
+      },
+      {
+        "title": "第六十八章 精神变“好”",
+        "section": "第四部 不死者",
+        "characters": 2191
+      },
+      {
+        "title": "第六十九章 哀求",
+        "section": "第四部 不死者",
+        "characters": 2410
+      },
+      {
+        "title": "第七十章 后续的办法",
+        "section": "第四部 不死者",
+        "characters": 2294
+      },
+      {
+        "title": "第七十一章 正名",
+        "section": "第四部 不死者",
+        "characters": 2686
+      },
+      {
+        "title": "第七十二章 考古队",
+        "section": "第四部 不死者",
+        "characters": 2380
+      },
+      {
+        "title": "第七十三章 会合",
+        "section": "第四部 不死者",
+        "characters": 2774
+      },
+      {
+        "title": "第七十四章 夜半入岛",
+        "section": "第四部 不死者",
+        "characters": 2704
+      },
+      {
+        "title": "第七十五章 不怎么样的运气",
+        "section": "第四部 不死者",
+        "characters": 2769
+      },
+      {
+        "title": "第七十六章 要命的歌声",
+        "section": "第四部 不死者",
+        "characters": 2673
+      },
+      {
+        "title": "第七十七章 黑暗里的危机",
+        "section": "第四部 不死者",
+        "characters": 2692
+      },
+      {
+        "title": "第七十八章 谁的教堂",
+        "section": "第四部 不死者",
+        "characters": 2896
+      },
+      {
+        "title": "第七十九章 墓葬厅的画卷",
+        "section": "第四部 不死者",
+        "characters": 2695
+      },
+      {
+        "title": "第八十章 另一个角度的神话",
+        "section": "第四部 不死者",
+        "characters": 2712
+      },
+      {
+        "title": "第八十一章 暴君",
+        "section": "第四部 不死者",
+        "characters": 2797
+      },
+      {
+        "title": "第八十二章 不见了",
+        "section": "第四部 不死者",
+        "characters": 2702
+      },
+      {
+        "title": "第八十三章 复盘",
+        "section": "第四部 不死者",
+        "characters": 2708
+      },
+      {
+        "title": "第八十四章 完成交易",
+        "section": "第四部 不死者",
+        "characters": 2671
+      },
+      {
+        "title": "第八十五章 客人们",
+        "section": "第四部 不死者",
+        "characters": 2702
+      },
+      {
+        "title": "第八十六章 提醒",
+        "section": "第四部 不死者",
+        "characters": 2659
+      },
+      {
+        "title": "第八十七章 馈赠",
+        "section": "第四部 不死者",
+        "characters": 2869
+      },
+      {
+        "title": "第八十八章 两次恍惚",
+        "section": "第四部 不死者",
+        "characters": 2721
+      },
+      {
+        "title": "第八十九章 精神印记",
+        "section": "第四部 不死者",
+        "characters": 2720
+      },
+      {
+        "title": "第九十章 还有",
+        "section": "第四部 不死者",
+        "characters": 2595
+      },
+      {
+        "title": "第九十一章 成长的塔罗会",
+        "section": "第四部 不死者",
+        "characters": 2770
+      },
+      {
+        "title": "第九十二章 冲击",
+        "section": "第四部 不死者",
+        "characters": 2765
+      },
+      {
+        "title": "第九十三章 预约",
+        "section": "第四部 不死者",
+        "characters": 2688
+      },
+      {
+        "title": "第九十四章 遗忘的念头",
+        "section": "第四部 不死者",
+        "characters": 2763
+      },
+      {
+        "title": "第九十五章 人来人往",
+        "section": "第四部 不死者",
+        "characters": 2788
+      },
+      {
+        "title": "第九十六章 夜的乐章",
+        "section": "第四部 不死者",
+        "characters": 3199
+      },
+      {
+        "title": "第九十七章 六月来临",
+        "section": "第四部 不死者",
+        "characters": 2916
+      },
+      {
+        "title": "第九十八章 潜入",
+        "section": "第四部 不死者",
+        "characters": 2781
+      },
+      {
+        "title": "第九十九章 近在咫尺",
+        "section": "第四部 不死者",
+        "characters": 3136
+      },
+      {
+        "title": "第一百章 小镇",
+        "section": "第四部 不死者",
+        "characters": 2694
+      },
+      {
+        "title": "第一百零一章 需要注意的事情",
+        "section": "第四部 不死者",
+        "characters": 2428
+      },
+      {
+        "title": "第一百零二章 好运",
+        "section": "第四部 不死者",
+        "characters": 1883
+      },
+      {
+        "title": "第一百零三章 来来往往的身影",
+        "section": "第四部 不死者",
+        "characters": 2870
+      },
+      {
+        "title": "第一百零四章 “投食”",
+        "section": "第四部 不死者",
+        "characters": 2756
+      },
+      {
+        "title": "第一百零五章 悬挂者",
+        "section": "第四部 不死者",
+        "characters": 2701
+      },
+      {
+        "title": "第一百零六章 历史孔隙里的影像",
+        "section": "第四部 不死者",
+        "characters": 2797
+      },
+      {
+        "title": "第一百零七章 古神的后裔",
+        "section": "第四部 不死者",
+        "characters": 2660
+      },
+      {
+        "title": "第一百零八章 发挥优势",
+        "section": "第四部 不死者",
+        "characters": 2647
+      },
+      {
+        "title": "第一百零九章 互相牵制",
+        "section": "第四部 不死者",
+        "characters": 2708
+      },
+      {
+        "title": "第一百一十章 门后",
+        "section": "第四部 不死者",
+        "characters": 2808
+      },
+      {
+        "title": "第一百一十一章 神奇的蘑菇",
+        "section": "第四部 不死者",
+        "characters": 3163
+      },
+      {
+        "title": "第一百一十二章 哪个符号",
+        "section": "第四部 不死者",
+        "characters": 2713
+      },
+      {
+        "title": "第一百一十三章 回归",
+        "section": "第四部 不死者",
+        "characters": 2669
+      },
+      {
+        "title": "第一百一十四章 搜查目标",
+        "section": "第四部 不死者",
+        "characters": 2658
+      },
+      {
+        "title": "第一百一十五章 卷宗内藏着的那个名字",
+        "section": "第四部 不死者",
+        "characters": 2713
+      },
+      {
+        "title": "第一百一十六章 殃及池鱼",
+        "section": "第四部 不死者",
+        "characters": 2661
+      },
+      {
+        "title": "第一百一十七章 诊金",
+        "section": "第四部 不死者",
+        "characters": 2605
+      },
+      {
+        "title": "第一百一十八章 魔鬼在细节",
+        "section": "第四部 不死者",
+        "characters": 2720
+      },
+      {
+        "title": "第一百一十九章 道恩·唐泰斯的新生意",
+        "section": "第四部 不死者",
+        "characters": 2766
+      },
+      {
+        "title": "第一百二十章 单刀直入",
+        "section": "第四部 不死者",
+        "characters": 2642
+      },
+      {
+        "title": "第一百二十一章 话术经验的对比",
+        "section": "第四部 不死者",
+        "characters": 2673
+      },
+      {
+        "title": "第一百二十二章 告解",
+        "section": "第四部 不死者",
+        "characters": 2669
+      },
+      {
+        "title": "第一百二十三章 新访客",
+        "section": "第四部 不死者",
+        "characters": 2699
+      },
+      {
+        "title": "第一百二十四章 保镖上门",
+        "section": "第四部 不死者",
+        "characters": 2668
+      },
+      {
+        "title": "第一百二十五章 感慨",
+        "section": "第四部 不死者",
+        "characters": 2896
+      },
+      {
+        "title": "第一百二十六章 大手笔",
+        "section": "第四部 不死者",
+        "characters": 2759
+      },
+      {
+        "title": "第一百二十七章 新的蘑菇",
+        "section": "第四部 不死者",
+        "characters": 2634
+      },
+      {
+        "title": "第一百二十八章 惊马",
+        "section": "第四部 不死者",
+        "characters": 2461
+      },
+      {
+        "title": "第一百二十九章 佛尔思的梦",
+        "section": "第四部 不死者",
+        "characters": 2790
+      },
+      {
+        "title": "第一百三十章 好心提醒",
+        "section": "第四部 不死者",
+        "characters": 2917
+      },
+      {
+        "title": "第一百三十一章 慈善晚会",
+        "section": "第四部 不死者",
+        "characters": 2707
+      },
+      {
+        "title": "第一百三十二章 演员与观众",
+        "section": "第四部 不死者",
+        "characters": 2826
+      },
+      {
+        "title": "第一百三十三章 霍尔伯爵的提议",
+        "section": "第四部 不死者",
+        "characters": 2666
+      },
+      {
+        "title": "第一百三十四章 故乡",
+        "section": "第四部 不死者",
+        "characters": 2623
+      },
+      {
+        "title": "第一百三十五章 调查任务",
+        "section": "第四部 不死者",
+        "characters": 2642
+      },
+      {
+        "title": "第一百三十六章 公共马甲",
+        "section": "第四部 不死者",
+        "characters": 2641
+      },
+      {
+        "title": "第一百三十七章 检举他！",
+        "section": "第四部 不死者",
+        "characters": 2556
+      },
+      {
+        "title": "第一百三十八章 直击内心的问题",
+        "section": "第四部 不死者",
+        "characters": 2297
+      },
+      {
+        "title": "第一百三十九章 理事",
+        "section": "第四部 不死者",
+        "characters": 2175
+      },
+      {
+        "title": "第一百四十章 通灵结果",
+        "section": "第四部 不死者",
+        "characters": 2261
+      },
+      {
+        "title": "第一百四十一章 不着痕迹的沟通",
+        "section": "第四部 不死者",
+        "characters": 2792
+      },
+      {
+        "title": "第一百四十二章 什么都没说",
+        "section": "第四部 不死者",
+        "characters": 2610
+      },
+      {
+        "title": "第一百四十三章 木乃伊",
+        "section": "第四部 不死者",
+        "characters": 2728
+      },
+      {
+        "title": "第一百四十四章 移祸之术",
+        "section": "第四部 不死者",
+        "characters": 2679
+      },
+      {
+        "title": "第一百四十五章 谁的陷阱",
+        "section": "第四部 不死者",
+        "characters": 2655
+      },
+      {
+        "title": "第一百四十六章 阿罗德斯的问题",
+        "section": "第四部 不死者",
+        "characters": 2687
+      },
+      {
+        "title": "第一百四十七章 双重目的",
+        "section": "第四部 不死者",
+        "characters": 2755
+      },
+      {
+        "title": "第一百四十八章 沉默者",
+        "section": "第四部 不死者",
+        "characters": 2924
+      },
+      {
+        "title": "第一百四十九章 一出“戏剧",
+        "section": "第四部 不死者",
+        "characters": 2903
+      },
+      {
+        "title": "第一百五十章 核心的诡计",
+        "section": "第四部 不死者",
+        "characters": 2846
+      },
+      {
+        "title": "第一百五十一章 半神的评价",
+        "section": "第四部 不死者",
+        "characters": 2782
+      },
+      {
+        "title": "第一百五十二章 注定的相遇",
+        "section": "第四部 不死者",
+        "characters": 2771
+      },
+      {
+        "title": "第一百五十三章 两封信",
+        "section": "第四部 不死者",
+        "characters": 2719
+      },
+      {
+        "title": "第一百五十四章 走前准备",
+        "section": "第四部 不死者",
+        "characters": 2773
+      },
+      {
+        "title": "第一百五十五章 熟悉的身影",
+        "section": "第四部 不死者",
+        "characters": 2629
+      },
+      {
+        "title": "第一百五十六章 惊魂一瞥",
+        "section": "第四部 不死者",
+        "characters": 2754
+      },
+      {
+        "title": "第一百五十七章 提醒众人",
+        "section": "第四部 不死者",
+        "characters": 2719
+      },
+      {
+        "title": "第一百五十八章 不用管祂",
+        "section": "第四部 不死者",
+        "characters": 2749
+      },
+      {
+        "title": "第一百五十九章 奇怪的小教堂",
+        "section": "第四部 不死者",
+        "characters": 2714
+      },
+      {
+        "title": "第一百六十章 各自的“理解”",
+        "section": "第四部 不死者",
+        "characters": 2587
+      },
+      {
+        "title": "第一百六十一章 头发般的植物",
+        "section": "第四部 不死者",
+        "characters": 2643
+      },
+      {
+        "title": "第一百六十二章 相逢",
+        "section": "第四部 不死者",
+        "characters": 2647
+      },
+      {
+        "title": "第一百六十三章 终于放心",
+        "section": "第四部 不死者",
+        "characters": 2638
+      },
+      {
+        "title": "第一百六十四章 戴莉的试探",
+        "section": "第四部 不死者",
+        "characters": 2586
+      },
+      {
+        "title": "第一百六十五章 首席的暗示",
+        "section": "第四部 不死者",
+        "characters": 2601
+      },
+      {
+        "title": "第一百六十六章 回报",
+        "section": "第四部 不死者",
+        "characters": 2851
+      },
+      {
+        "title": "第一百六十七章 狂暴海的灵界",
+        "section": "第四部 不死者",
+        "characters": 2705
+      },
+      {
+        "title": "第一百六十八章 “自荐”",
+        "section": "第四部 不死者",
+        "characters": 2611
+      },
+      {
+        "title": "第一百六十九章 变异的纸人",
+        "section": "第四部 不死者",
+        "characters": 2698
+      },
+      {
+        "title": "第一百七十章 阴影",
+        "section": "第四部 不死者",
+        "characters": 2704
+      },
+      {
+        "title": "第一百七十一章 学者型主教",
+        "section": "第四部 不死者",
+        "characters": 2632
+      },
+      {
+        "title": "第一百七十二章 分析",
+        "section": "第四部 不死者",
+        "characters": 2645
+      },
+      {
+        "title": "第一百七十三章 思维盲区",
+        "section": "第四部 不死者",
+        "characters": 2668
+      },
+      {
+        "title": "第一百七十四章 伦纳德的提醒",
+        "section": "第四部 不死者",
+        "characters": 2640
+      },
+      {
+        "title": "第一百七十五章 玄学的力量",
+        "section": "第四部 不死者",
+        "characters": 2713
+      },
+      {
+        "title": "第一百七十六章 不留问题",
+        "section": "第四部 不死者",
+        "characters": 2689
+      },
+      {
+        "title": "第一百七十七章 侍奉好运",
+        "section": "第四部 不死者",
+        "characters": 2756
+      },
+      {
+        "title": "第一百七十八章 “怪物”途径",
+        "section": "第四部 不死者",
+        "characters": 2689
+      },
+      {
+        "title": "第一百七十九章 奇异的画面",
+        "section": "第四部 不死者",
+        "characters": 2710
+      },
+      {
+        "title": "第一百八十章 “工匠”的来历",
+        "section": "第四部 不死者",
+        "characters": 2612
+      },
+      {
+        "title": "第一百八十一章 克莱恩的准备工作",
+        "section": "第四部 不死者",
+        "characters": 2201
+      },
+      {
+        "title": "第一百八十二章 陵寝深处的呼喊",
+        "section": "第四部 不死者",
+        "characters": 2241
+      },
+      {
+        "title": "第一百八十三章 另一个“我”",
+        "section": "第四部 不死者",
+        "characters": 2412
+      },
+      {
+        "title": "第一百八十四章 无法阻止的靠近",
+        "section": "第四部 不死者",
+        "characters": 2715
+      },
+      {
+        "title": "第一百八十五章 三个选择",
+        "section": "第四部 不死者",
+        "characters": 2688
+      },
+      {
+        "title": "第一百八十六章 猜测与想法",
+        "section": "第四部 不死者",
+        "characters": 2651
+      },
+      {
+        "title": "第一百八十七章 “完美”的推理",
+        "section": "第四部 不死者",
+        "characters": 2954
+      },
+      {
+        "title": "第一百八十八章 卡尔德隆的来历",
+        "section": "第四部 不死者",
+        "characters": 2631
+      },
+      {
+        "title": "第一百八十九章 礼貌第一",
+        "section": "第四部 不死者",
+        "characters": 2730
+      },
+      {
+        "title": "第一百九十章 菇与鱼",
+        "section": "第四部 不死者",
+        "characters": 2760
+      },
+      {
+        "title": "第一百九十一章 后遗症",
+        "section": "第四部 不死者",
+        "characters": 2641
+      },
+      {
+        "title": "第一百九十二章 冒险行动第一要素",
+        "section": "第四部 不死者",
+        "characters": 2741
+      },
+      {
+        "title": "第一百九十三章 挑“衣服”",
+        "section": "第四部 不死者",
+        "characters": 2792
+      },
+      {
+        "title": "第一百九十四章 往下的城市",
+        "section": "第四部 不死者",
+        "characters": 2652
+      },
+      {
+        "title": "第一百九十五章 “暴君”之威",
+        "section": "第四部 不死者",
+        "characters": 2777
+      },
+      {
+        "title": "第一百九十六章 误导",
+        "section": "第四部 不死者",
+        "characters": 2931
+      },
+      {
+        "title": "第一百九十七章 真实魂体",
+        "section": "第四部 不死者",
+        "characters": 2806
+      },
+      {
+        "title": "第一百九十八章 曾经的组织",
+        "section": "第四部 不死者",
+        "characters": 2649
+      },
+      {
+        "title": "第一百九十九章 获取情报的新方法",
+        "section": "第四部 不死者",
+        "characters": 2658
+      },
+      {
+        "title": "第二百章 脸皮较薄",
+        "section": "第四部 不死者",
+        "characters": 2782
+      },
+      {
+        "title": "第二百零一章 恶灵的共同点",
+        "section": "第四部 不死者",
+        "characters": 2588
+      },
+      {
+        "title": "第二百零二章 一加一大于二",
+        "section": "第四部 不死者",
+        "characters": 2685
+      },
+      {
+        "title": "第二百零三章 “会合”",
+        "section": "第四部 不死者",
+        "characters": 2616
+      },
+      {
+        "title": "第二百零四章 不想错过",
+        "section": "第四部 不死者",
+        "characters": 2731
+      },
+      {
+        "title": "第二百零五章 数天后",
+        "section": "第四部 不死者",
+        "characters": 2612
+      },
+      {
+        "title": "第二百零六章 落笔",
+        "section": "第四部 不死者",
+        "characters": 2623
+      },
+      {
+        "title": "第二百零七章 鱼饵",
+        "section": "第四部 不死者",
+        "characters": 2742
+      },
+      {
+        "title": "第二百零八章 一个故事",
+        "section": "第四部 不死者",
+        "characters": 3258
+      },
+      {
+        "title": "第二百零九章 符合逻辑的发展",
+        "section": "第四部 不死者",
+        "characters": 2824
+      },
+      {
+        "title": "第二百一十章 神之诅咒",
+        "section": "第四部 不死者",
+        "characters": 2866
+      },
+      {
+        "title": "第二百一十一章 第三幕",
+        "section": "第四部 不死者",
+        "characters": 2943
+      },
+      {
+        "title": "第二百一十二章 第四幕",
+        "section": "第四部 不死者",
+        "characters": 2644
+      },
+      {
+        "title": "第二百一十三章 故事的尾声",
+        "section": "第四部 不死者",
+        "characters": 3152
+      },
+      {
+        "title": "第二百一十四章 一个恩赐，或者，一个诅咒",
+        "section": "第四部 不死者",
+        "characters": 3128
+      },
+      {
+        "title": "第四部总结",
+        "section": "第四部 不死者",
+        "characters": 1481
+      },
+      {
+        "title": "第一章 出诊",
+        "section": "第五部 红祭司",
+        "characters": 2673
+      },
+      {
+        "title": "第二章 存在的意义",
+        "section": "第五部 红祭司",
+        "characters": 2748
+      },
+      {
+        "title": "第三章 调查方向",
+        "section": "第五部 红祭司",
+        "characters": 2614
+      },
+      {
+        "title": "第四章 守秘",
+        "section": "第五部 红祭司",
+        "characters": 2738
+      },
+      {
+        "title": "第五章 抽牌",
+        "section": "第五部 红祭司",
+        "characters": 2567
+      },
+      {
+        "title": "第六章 世界真小",
+        "section": "第五部 红祭司",
+        "characters": 2275
+      },
+      {
+        "title": "第七章 预言",
+        "section": "第五部 红祭司",
+        "characters": 2660
+      },
+      {
+        "title": "第八章 奇怪的古堡",
+        "section": "第五部 红祭司",
+        "characters": 2641
+      },
+      {
+        "title": "第九章 古老怨灵",
+        "section": "第五部 红祭司",
+        "characters": 2863
+      },
+      {
+        "title": "第十章 门后的东西",
+        "section": "第五部 红祭司",
+        "characters": 2825
+      },
+      {
+        "title": "第十一章 认识一下",
+        "section": "第五部 红祭司",
+        "characters": 2733
+      },
+      {
+        "title": "第十二章 贴标签",
+        "section": "第五部 红祭司",
+        "characters": 2676
+      },
+      {
+        "title": "第十三章 新人和新人也是不一样的",
+        "section": "第五部 红祭司",
+        "characters": 2623
+      },
+      {
+        "title": "第十四章 “愚者”的叹息",
+        "section": "第五部 红祭司",
+        "characters": 2580
+      },
+      {
+        "title": "第十五章 告知式提醒",
+        "section": "第五部 红祭司",
+        "characters": 2639
+      },
+      {
+        "title": "第十六章 被知道",
+        "section": "第五部 红祭司",
+        "characters": 2748
+      },
+      {
+        "title": "第十七章 情报的问题",
+        "section": "第五部 红祭司",
+        "characters": 2679
+      },
+      {
+        "title": "第十八章 梅迪奇的死因",
+        "section": "第五部 红祭司",
+        "characters": 2539
+      },
+      {
+        "title": "第十九章 短暂的危机",
+        "section": "第五部 红祭司",
+        "characters": 2751
+      },
+      {
+        "title": "第二十章 列车",
+        "section": "第五部 红祭司",
+        "characters": 2700
+      },
+      {
+        "title": "第二十一章 “神谕”",
+        "section": "第五部 红祭司",
+        "characters": 1974
+      },
+      {
+        "title": "第二十二章 “降临”的圣者",
+        "section": "第五部 红祭司",
+        "characters": 2660
+      },
+      {
+        "title": "第二十三章 公爵",
+        "section": "第五部 红祭司",
+        "characters": 2684
+      },
+      {
+        "title": "第二十四章 募捐的天赋",
+        "section": "第五部 红祭司",
+        "characters": 2703
+      },
+      {
+        "title": "第二十五章 克制",
+        "section": "第五部 红祭司",
+        "characters": 2673
+      },
+      {
+        "title": "第二十六章 纳斯特的回忆",
+        "section": "第五部 红祭司",
+        "characters": 2602
+      },
+      {
+        "title": "第二十七章 新的“天使”",
+        "section": "第五部 红祭司",
+        "characters": 2671
+      },
+      {
+        "title": "第二十八章 心灵世界",
+        "section": "第五部 红祭司",
+        "characters": 2720
+      },
+      {
+        "title": "第二十九章 熟悉的味道",
+        "section": "第五部 红祭司",
+        "characters": 2779
+      },
+      {
+        "title": "第三十章 狂信徒",
+        "section": "第五部 红祭司",
+        "characters": 2897
+      },
+      {
+        "title": "第三十一章 初次布道",
+        "section": "第五部 红祭司",
+        "characters": 2612
+      },
+      {
+        "title": "第三十二章 礼物",
+        "section": "第五部 红祭司",
+        "characters": 3056
+      },
+      {
+        "title": "第三十三章 生活的乐趣",
+        "section": "第五部 红祭司",
+        "characters": 2710
+      },
+      {
+        "title": "第三十四章 寄生对象的选择",
+        "section": "第五部 红祭司",
+        "characters": 2586
+      },
+      {
+        "title": "第三十五章 海柔尔的决定",
+        "section": "第五部 红祭司",
+        "characters": 2793
+      },
+      {
+        "title": "第三十六章 “诡法师”VS“寄生者”",
+        "section": "第五部 红祭司",
+        "characters": 2710
+      },
+      {
+        "title": "第三十七章 以你之名",
+        "section": "第五部 红祭司",
+        "characters": 2752
+      },
+      {
+        "title": "第三十八章 积极应对",
+        "section": "第五部 红祭司",
+        "characters": 2649
+      },
+      {
+        "title": "第三十九章 “隐秘”的眷者",
+        "section": "第五部 红祭司",
+        "characters": 2887
+      },
+      {
+        "title": "第四十章 寄生的“感染性”",
+        "section": "第五部 红祭司",
+        "characters": 2670
+      },
+      {
+        "title": "第四十一章 “清仓”",
+        "section": "第五部 红祭司",
+        "characters": 2850
+      },
+      {
+        "title": "第四十二章 共同行动",
+        "section": "第五部 红祭司",
+        "characters": 2704
+      },
+      {
+        "title": "第四十三章 “导师”阿尔杰",
+        "section": "第五部 红祭司",
+        "characters": 2724
+      },
+      {
+        "title": "第四十四章 内心的恐惧",
+        "section": "第五部 红祭司",
+        "characters": 2853
+      },
+      {
+        "title": "第四十五章 没有“回应”的仪式",
+        "section": "第五部 红祭司",
+        "characters": 2558
+      },
+      {
+        "title": "第四十六章 阿罗德斯的恭贺",
+        "section": "第五部 红祭司",
+        "characters": 2659
+      },
+      {
+        "title": "第四十七章 另外一个可能",
+        "section": "第五部 红祭司",
+        "characters": 2836
+      },
+      {
+        "title": "第四十八章 前奏",
+        "section": "第五部 红祭司",
+        "characters": 2727
+      },
+      {
+        "title": "第四十九章 “连体人”",
+        "section": "第五部 红祭司",
+        "characters": 2610
+      },
+      {
+        "title": "第五十章 牌局",
+        "section": "第五部 红祭司",
+        "characters": 2695
+      },
+      {
+        "title": "第五十一章 “赌神”道恩",
+        "section": "第五部 红祭司",
+        "characters": 2735
+      },
+      {
+        "title": "第五十二章 建立联系",
+        "section": "第五部 红祭司",
+        "characters": 2628
+      },
+      {
+        "title": "第五十三章 教唆",
+        "section": "第五部 红祭司",
+        "characters": 2791
+      },
+      {
+        "title": "第五十四章 序曲",
+        "section": "第五部 红祭司",
+        "characters": 2620
+      },
+      {
+        "title": "第五十五章 第一乐章",
+        "section": "第五部 红祭司",
+        "characters": 2773
+      },
+      {
+        "title": "第五十六章 第二乐章",
+        "section": "第五部 红祭司",
+        "characters": 2671
+      },
+      {
+        "title": "第五十七章 间奏",
+        "section": "第五部 红祭司",
+        "characters": 3104
+      },
+      {
+        "title": "第五十八章 第三乐章",
+        "section": "第五部 红祭司",
+        "characters": 2614
+      },
+      {
+        "title": "第五十九章 第四乐章",
+        "section": "第五部 红祭司",
+        "characters": 2748
+      },
+      {
+        "title": "第六十章 终章与尾声",
+        "section": "第五部 红祭司",
+        "characters": 2677
+      },
+      {
+        "title": "第六十一章 善后",
+        "section": "第五部 红祭司",
+        "characters": 2588
+      },
+      {
+        "title": "第六十二章 分配",
+        "section": "第五部 红祭司",
+        "characters": 2674
+      },
+      {
+        "title": "第六十三章 馈赠总是要归还",
+        "section": "第五部 红祭司",
+        "characters": 2587
+      },
+      {
+        "title": "第六十四章 顾问费",
+        "section": "第五部 红祭司",
+        "characters": 2741
+      },
+      {
+        "title": "第六十五章 罗塞尔的另一个提醒",
+        "section": "第五部 红祭司",
+        "characters": 2610
+      },
+      {
+        "title": "第六十六章 九月的一天",
+        "section": "第五部 红祭司",
+        "characters": 2706
+      },
+      {
+        "title": "第六十七章 各自的成长",
+        "section": "第五部 红祭司",
+        "characters": 2608
+      },
+      {
+        "title": "第六十八章 成长的各自",
+        "section": "第五部 红祭司",
+        "characters": 2631
+      },
+      {
+        "title": "第六十九章 战争的脚步",
+        "section": "第五部 红祭司",
+        "characters": 2651
+      },
+      {
+        "title": "第七十章 灵教团的消息",
+        "section": "第五部 红祭司",
+        "characters": 2803
+      },
+      {
+        "title": "第七十一章 玫歌庄园",
+        "section": "第五部 红祭司",
+        "characters": 2809
+      },
+      {
+        "title": "第七十二章 意想不到",
+        "section": "第五部 红祭司",
+        "characters": 2800
+      },
+      {
+        "title": "第七十三章 耐心",
+        "section": "第五部 红祭司",
+        "characters": 2617
+      },
+      {
+        "title": "第七十四章 魔女的手段",
+        "section": "第五部 红祭司",
+        "characters": 2641
+      },
+      {
+        "title": "第七十五章 十字架",
+        "section": "第五部 红祭司",
+        "characters": 2685
+      },
+      {
+        "title": "第七十六章 答案",
+        "section": "第五部 红祭司",
+        "characters": 2894
+      },
+      {
+        "title": "第七十七章 梅森·迪尔之死",
+        "section": "第五部 红祭司",
+        "characters": 2706
+      },
+      {
+        "title": "第七十八章 传统艺能",
+        "section": "第五部 红祭司",
+        "characters": 2640
+      },
+      {
+        "title": "第七十九章 随机性异变",
+        "section": "第五部 红祭司",
+        "characters": 2586
+      },
+      {
+        "title": "第八十章 两次禁止",
+        "section": "第五部 红祭司",
+        "characters": 2632
+      },
+      {
+        "title": "第八十一章 欺瞒",
+        "section": "第五部 红祭司",
+        "characters": 2775
+      },
+      {
+        "title": "第八十二章 自救",
+        "section": "第五部 红祭司",
+        "characters": 2903
+      },
+      {
+        "title": "第八十三章 1号遗迹",
+        "section": "第五部 红祭司",
+        "characters": 2690
+      },
+      {
+        "title": "第八十四章 联合行动",
+        "section": "第五部 红祭司",
+        "characters": 2827
+      },
+      {
+        "title": "第八十五章 可能性",
+        "section": "第五部 红祭司",
+        "characters": 3133
+      },
+      {
+        "title": "第八十六章 强力净化者",
+        "section": "第五部 红祭司",
+        "characters": 2843
+      },
+      {
+        "title": "第八十七章 要有光",
+        "section": "第五部 红祭司",
+        "characters": 2756
+      },
+      {
+        "title": "第八十八章 收获",
+        "section": "第五部 红祭司",
+        "characters": 2624
+      },
+      {
+        "title": "第八十九章 提前的日记",
+        "section": "第五部 红祭司",
+        "characters": 2640
+      },
+      {
+        "title": "第九十章 “预想”的发展",
+        "section": "第五部 红祭司",
+        "characters": 2662
+      },
+      {
+        "title": "第九十一章 格尔曼的问题",
+        "section": "第五部 红祭司",
+        "characters": 2637
+      },
+      {
+        "title": "第九十二章 名单",
+        "section": "第五部 红祭司",
+        "characters": 2628
+      },
+      {
+        "title": "第九十三章 希望",
+        "section": "第五部 红祭司",
+        "characters": 2794
+      },
+      {
+        "title": "第九十四章 宁静的海面",
+        "section": "第五部 红祭司",
+        "characters": 2626
+      },
+      {
+        "title": "第九十五章 王女",
+        "section": "第五部 红祭司",
+        "characters": 2590
+      },
+      {
+        "title": "第九十六章 不同角度的计划",
+        "section": "第五部 红祭司",
+        "characters": 2707
+      },
+      {
+        "title": "第九十七章 各怀心思",
+        "section": "第五部 红祭司",
+        "characters": 2617
+      },
+      {
+        "title": "第九十八章 置身激流",
+        "section": "第五部 红祭司",
+        "characters": 2677
+      },
+      {
+        "title": "第九十九章 梦境行者",
+        "section": "第五部 红祭司",
+        "characters": 2657
+      },
+      {
+        "title": "第一百章 一个“考验”",
+        "section": "第五部 红祭司",
+        "characters": 2726
+      },
+      {
+        "title": "第一百零一章 头脑风暴",
+        "section": "第五部 红祭司",
+        "characters": 2674
+      },
+      {
+        "title": "第一百零二章 真假“间谍”",
+        "section": "第五部 红祭司",
+        "characters": 3002
+      },
+      {
+        "title": "第一百零三章 “观众”的直觉",
+        "section": "第五部 红祭司",
+        "characters": 2883
+      },
+      {
+        "title": "第一百零四章 擅用催眠",
+        "section": "第五部 红祭司",
+        "characters": 2821
+      },
+      {
+        "title": "第一百零五章 不同途径不同风格",
+        "section": "第五部 红祭司",
+        "characters": 2979
+      },
+      {
+        "title": "第一百零六章 三打一",
+        "section": "第五部 红祭司",
+        "characters": 3098
+      },
+      {
+        "title": "第一百零七章 会长",
+        "section": "第五部 红祭司",
+        "characters": 2698
+      },
+      {
+        "title": "第一百零八章 “量身定做”的仪式",
+        "section": "第五部 红祭司",
+        "characters": 2751
+      },
+      {
+        "title": "第一百零九章 思路",
+        "section": "第五部 红祭司",
+        "characters": 2649
+      },
+      {
+        "title": "第一百一十章 真正的“魔鬼”",
+        "section": "第五部 红祭司",
+        "characters": 2604
+      },
+      {
+        "title": "第一百一十一章 超凡的与普通的",
+        "section": "第五部 红祭司",
+        "characters": 2681
+      },
+      {
+        "title": "第一百一十二章 工具人",
+        "section": "第五部 红祭司",
+        "characters": 2665
+      },
+      {
+        "title": "第一百一十三章 “月亮”的权柄",
+        "section": "第五部 红祭司",
+        "characters": 2926
+      },
+      {
+        "title": "第一百一十四章 掩盖的秘密",
+        "section": "第五部 红祭司",
+        "characters": 2742
+      },
+      {
+        "title": "第一百一十五章 谁的梦",
+        "section": "第五部 红祭司",
+        "characters": 2784
+      },
+      {
+        "title": "第一百一十六章 在线“授课”",
+        "section": "第五部 红祭司",
+        "characters": 2742
+      },
+      {
+        "title": "第一百一十七章 主的左手",
+        "section": "第五部 红祭司",
+        "characters": 2780
+      },
+      {
+        "title": "第一百一十八章 拉近关系",
+        "section": "第五部 红祭司",
+        "characters": 2639
+      },
+      {
+        "title": "第一百一十九章 漫游星空者",
+        "section": "第五部 红祭司",
+        "characters": 2868
+      },
+      {
+        "title": "第一百二十章 熟悉的名字",
+        "section": "第五部 红祭司",
+        "characters": 2717
+      },
+      {
+        "title": "第一百二十一章 精灵编年史",
+        "section": "第五部 红祭司",
+        "characters": 3054
+      },
+      {
+        "title": "第一百二十二章 不合理的细节",
+        "section": "第五部 红祭司",
+        "characters": 2731
+      },
+      {
+        "title": "第一百二十三章 “海底”",
+        "section": "第五部 红祭司",
+        "characters": 2741
+      },
+      {
+        "title": "第一百二十四章 也许是真的",
+        "section": "第五部 红祭司",
+        "characters": 2726
+      },
+      {
+        "title": "第一百二十五章 诚实大厅",
+        "section": "第五部 红祭司",
+        "characters": 2653
+      },
+      {
+        "title": "第一百二十六章 门后的呼喊",
+        "section": "第五部 红祭司",
+        "characters": 2696
+      },
+      {
+        "title": "第一百二十七章 三个可能",
+        "section": "第五部 红祭司",
+        "characters": 2726
+      },
+      {
+        "title": "第一百二十八章 问题的答案",
+        "section": "第五部 红祭司",
+        "characters": 2607
+      },
+      {
+        "title": "第一百二十九章 没有回应",
+        "section": "第五部 红祭司",
+        "characters": 2573
+      },
+      {
+        "title": "第一百三十章 多里安的请求",
+        "section": "第五部 红祭司",
+        "characters": 2734
+      },
+      {
+        "title": "第一百三十一章 四个选择",
+        "section": "第五部 红祭司",
+        "characters": 2769
+      },
+      {
+        "title": "第一百三十二章 隐藏的秘密",
+        "section": "第五部 红祭司",
+        "characters": 2609
+      },
+      {
+        "title": "第一百三十三章 辛勤的园丁",
+        "section": "第五部 红祭司",
+        "characters": 2664
+      },
+      {
+        "title": "第一百三十四章 扮演的思路",
+        "section": "第五部 红祭司",
+        "characters": 2652
+      },
+      {
+        "title": "第一百三十五章 归来者",
+        "section": "第五部 红祭司",
+        "characters": 2746
+      },
+      {
+        "title": "第一百三十六章 突如其来",
+        "section": "第五部 红祭司",
+        "characters": 2762
+      },
+      {
+        "title": "第一百三十七章 纷乱的贝克兰德",
+        "section": "第五部 红祭司",
+        "characters": 2916
+      },
+      {
+        "title": "第一百三十八章 战争中的人们",
+        "section": "第五部 红祭司",
+        "characters": 2672
+      },
+      {
+        "title": "第一百三十九章 审视处境",
+        "section": "第五部 红祭司",
+        "characters": 3282
+      },
+      {
+        "title": "第一百四十章 很简单的推理",
+        "section": "第五部 红祭司",
+        "characters": 2971
+      },
+      {
+        "title": "第一百四十一章 神灵的态度",
+        "section": "第五部 红祭司",
+        "characters": 2652
+      },
+      {
+        "title": "第一百四十二章 躲入暗中",
+        "section": "第五部 红祭司",
+        "characters": 2873
+      },
+      {
+        "title": "第一百四十三章 艰难的抉择",
+        "section": "第五部 红祭司",
+        "characters": 2757
+      },
+      {
+        "title": "第一百四十四章 怪谈",
+        "section": "第五部 红祭司",
+        "characters": 2756
+      },
+      {
+        "title": "第一百四十五章 自问",
+        "section": "第五部 红祭司",
+        "characters": 2667
+      },
+      {
+        "title": "第一百四十六章 可笑之人",
+        "section": "第五部 红祭司",
+        "characters": 2672
+      },
+      {
+        "title": "第一百四十七章 “愚者”的天使们",
+        "section": "第五部 红祭司",
+        "characters": 2603
+      },
+      {
+        "title": "第一百四十八章 突破口",
+        "section": "第五部 红祭司",
+        "characters": 2627
+      },
+      {
+        "title": "第一百四十九章 本色演出",
+        "section": "第五部 红祭司",
+        "characters": 2606
+      },
+      {
+        "title": "第一百五十章 协作",
+        "section": "第五部 红祭司",
+        "characters": 2666
+      },
+      {
+        "title": "第一百五十一章 不同的困境",
+        "section": "第五部 红祭司",
+        "characters": 2794
+      },
+      {
+        "title": "第一百五十二章 积累贡献",
+        "section": "第五部 红祭司",
+        "characters": 2940
+      },
+      {
+        "title": "第一百五十三章 1368",
+        "section": "第五部 红祭司",
+        "characters": 2658
+      },
+      {
+        "title": "第一百五十四章 一册",
+        "section": "第五部 红祭司",
+        "characters": 2708
+      },
+      {
+        "title": "第一百五十五章 特别的报酬",
+        "section": "第五部 红祭司",
+        "characters": 2675
+      },
+      {
+        "title": "第一百五十六章 驱虎吞狼",
+        "section": "第五部 红祭司",
+        "characters": 2723
+      },
+      {
+        "title": "第一百五十七章 暗示",
+        "section": "第五部 红祭司",
+        "characters": 2539
+      },
+      {
+        "title": "第一百五十八章 矛盾之处",
+        "section": "第五部 红祭司",
+        "characters": 2635
+      },
+      {
+        "title": "第一百五十九章 关键日记",
+        "section": "第五部 红祭司",
+        "characters": 2807
+      },
+      {
+        "title": "第一百六十章 互动",
+        "section": "第五部 红祭司",
+        "characters": 2680
+      },
+      {
+        "title": "第一百六十一章 轻松",
+        "section": "第五部 红祭司",
+        "characters": 2727
+      },
+      {
+        "title": "第一百六十二章 混乱的家庭",
+        "section": "第五部 红祭司",
+        "characters": 2684
+      },
+      {
+        "title": "第一百六十三章 耐心",
+        "section": "第五部 红祭司",
+        "characters": 2637
+      },
+      {
+        "title": "第一百六十四章 通“灵”",
+        "section": "第五部 红祭司",
+        "characters": 2841
+      },
+      {
+        "title": "第一百六十五章 “扑克高手”",
+        "section": "第五部 红祭司",
+        "characters": 2671
+      },
+      {
+        "title": "第一百六十六章 旅行笔记",
+        "section": "第五部 红祭司",
+        "characters": 2858
+      },
+      {
+        "title": "第一百六十七章 强大的看守者",
+        "section": "第五部 红祭司",
+        "characters": 2812
+      },
+      {
+        "title": "第一百六十八章 残留的意志",
+        "section": "第五部 红祭司",
+        "characters": 2671
+      },
+      {
+        "title": "第一百六十九章 王庭内部",
+        "section": "第五部 红祭司",
+        "characters": 2798
+      },
+      {
+        "title": "第一百七十章 熟悉的注视",
+        "section": "第五部 红祭司",
+        "characters": 3140
+      },
+      {
+        "title": "第一百七十一章 最强组织",
+        "section": "第五部 红祭司",
+        "characters": 2979
+      },
+      {
+        "title": "第一百七十二章 克莱恩的畏惧",
+        "section": "第五部 红祭司",
+        "characters": 2642
+      },
+      {
+        "title": "第一百七十三章 默契的配合",
+        "section": "第五部 红祭司",
+        "characters": 2666
+      },
+      {
+        "title": "第一百七十四章 王庭追猎者",
+        "section": "第五部 红祭司",
+        "characters": 2818
+      },
+      {
+        "title": "第一百七十五章 弱点",
+        "section": "第五部 红祭司",
+        "characters": 2710
+      },
+      {
+        "title": "第一百七十六章 “愚者”的指示",
+        "section": "第五部 红祭司",
+        "characters": 2697
+      },
+      {
+        "title": "第一百七十七章 探索之后",
+        "section": "第五部 红祭司",
+        "characters": 2666
+      },
+      {
+        "title": "第一百七十八章 强化队友",
+        "section": "第五部 红祭司",
+        "characters": 2637
+      },
+      {
+        "title": "第一百七十九章 契机",
+        "section": "第五部 红祭司",
+        "characters": 2616
+      },
+      {
+        "title": "第一百八十章 “出乎意料”",
+        "section": "第五部 红祭司",
+        "characters": 2380
+      },
+      {
+        "title": "第一百八十一章 “源堡”",
+        "section": "第五部 红祭司",
+        "characters": 2635
+      },
+      {
+        "title": "第一百八十二章 终出成果",
+        "section": "第五部 红祭司",
+        "characters": 2578
+      },
+      {
+        "title": "第一百八十三章 压力",
+        "section": "第五部 红祭司",
+        "characters": 2635
+      },
+      {
+        "title": "第一百八十四章 消息风暴",
+        "section": "第五部 红祭司",
+        "characters": 2687
+      },
+      {
+        "title": "第一百八十五章 不可言喻的交易",
+        "section": "第五部 红祭司",
+        "characters": 2574
+      },
+      {
+        "title": "第一百八十六章 幕间",
+        "section": "第五部 红祭司",
+        "characters": 2593
+      },
+      {
+        "title": "第一百八十七章 诵念",
+        "section": "第五部 红祭司",
+        "characters": 2673
+      },
+      {
+        "title": "第一百八十八章 “门”先生",
+        "section": "第五部 红祭司",
+        "characters": 2571
+      },
+      {
+        "title": "第一百八十九章 香味",
+        "section": "第五部 红祭司",
+        "characters": 3021
+      },
+      {
+        "title": "第一百九十章 古老年代里的传闻",
+        "section": "第五部 红祭司",
+        "characters": 2465
+      },
+      {
+        "title": "第一百九十一章 历史中",
+        "section": "第五部 红祭司",
+        "characters": 2961
+      },
+      {
+        "title": "第一百九十二章 “古代学者”",
+        "section": "第五部 红祭司",
+        "characters": 2833
+      },
+      {
+        "title": "第一百九十三章 另一种形式的陪伴",
+        "section": "第五部 红祭司",
+        "characters": 2661
+      },
+      {
+        "title": "第一百九十四章 打算",
+        "section": "第五部 红祭司",
+        "characters": 2916
+      },
+      {
+        "title": "第一百九十五章 深冬",
+        "section": "第五部 红祭司",
+        "characters": 2616
+      },
+      {
+        "title": "第一百九十六章 预警",
+        "section": "第五部 红祭司",
+        "characters": 2617
+      },
+      {
+        "title": "第一百九十七章 合理的发展",
+        "section": "第五部 红祭司",
+        "characters": 2614
+      },
+      {
+        "title": "第一百九十八章 险些",
+        "section": "第五部 红祭司",
+        "characters": 2678
+      },
+      {
+        "title": "第一百九十九章 三箭齐发",
+        "section": "第五部 红祭司",
+        "characters": 2718
+      },
+      {
+        "title": "第二百章 真正的神棍",
+        "section": "第五部 红祭司",
+        "characters": 2684
+      },
+      {
+        "title": "第二百零一章 混乱",
+        "section": "第五部 红祭司",
+        "characters": 2820
+      },
+      {
+        "title": "第二百零二章 没迟到",
+        "section": "第五部 红祭司",
+        "characters": 3017
+      },
+      {
+        "title": "第二百零三章 逃",
+        "section": "第五部 红祭司",
+        "characters": 2701
+      },
+      {
+        "title": "第二百零四章 狂奔",
+        "section": "第五部 红祭司",
+        "characters": 2655
+      },
+      {
+        "title": "第一章 欺诈",
+        "section": "第六部 逐光者",
+        "characters": 2859
+      },
+      {
+        "title": "第二章 “错误”",
+        "section": "第六部 逐光者",
+        "characters": 2713
+      },
+      {
+        "title": "第三章 黄昏通道",
+        "section": "第六部 逐光者",
+        "characters": 2702
+      },
+      {
+        "title": "第四章 给你一个机会",
+        "section": "第六部 逐光者",
+        "characters": 2649
+      },
+      {
+        "title": "第五章 行于黑暗中",
+        "section": "第六部 逐光者",
+        "characters": 2717
+      },
+      {
+        "title": "第六章 思考",
+        "section": "第六部 逐光者",
+        "characters": 2699
+      },
+      {
+        "title": "第七章 风度",
+        "section": "第六部 逐光者",
+        "characters": 2877
+      },
+      {
+        "title": "第八章 觉悟",
+        "section": "第六部 逐光者",
+        "characters": 2767
+      },
+      {
+        "title": "第九章 证实",
+        "section": "第六部 逐光者",
+        "characters": 2653
+      },
+      {
+        "title": "第十章 有进步",
+        "section": "第六部 逐光者",
+        "characters": 2717
+      },
+      {
+        "title": "第十一章 倒数计时",
+        "section": "第六部 逐光者",
+        "characters": 2757
+      },
+      {
+        "title": "第十二章 预言",
+        "section": "第六部 逐光者",
+        "characters": 2715
+      },
+      {
+        "title": "第十三章 迫近",
+        "section": "第六部 逐光者",
+        "characters": 2657
+      },
+      {
+        "title": "第十四章 “作弊”",
+        "section": "第六部 逐光者",
+        "characters": 2831
+      },
+      {
+        "title": "第十五章 豪华阵容",
+        "section": "第六部 逐光者",
+        "characters": 2724
+      },
+      {
+        "title": "第十六章 它的名字",
+        "section": "第六部 逐光者",
+        "characters": 2795
+      },
+      {
+        "title": "第十七章 群星归位时",
+        "section": "第六部 逐光者",
+        "characters": 2666
+      },
+      {
+        "title": "第十八章 我的锚",
+        "section": "第六部 逐光者",
+        "characters": 2655
+      },
+      {
+        "title": "第十九章 克莱恩的打算",
+        "section": "第六部 逐光者",
+        "characters": 2975
+      },
+      {
+        "title": "第二十章 仪式",
+        "section": "第六部 逐光者",
+        "characters": 2792
+      },
+      {
+        "title": "第二十一章 第三位",
+        "section": "第六部 逐光者",
+        "characters": 2884
+      },
+      {
+        "title": "第二十二章 “坦然”",
+        "section": "第六部 逐光者",
+        "characters": 2650
+      },
+      {
+        "title": "第二十三章 建议",
+        "section": "第六部 逐光者",
+        "characters": 2597
+      },
+      {
+        "title": "第二十四章 联合行动",
+        "section": "第六部 逐光者",
+        "characters": 2557
+      },
+      {
+        "title": "第二十五章 思路很重要",
+        "section": "第六部 逐光者",
+        "characters": 2565
+      },
+      {
+        "title": "第二十六章 阳谋",
+        "section": "第六部 逐光者",
+        "characters": 2677
+      },
+      {
+        "title": "第二十七章 代问",
+        "section": "第六部 逐光者",
+        "characters": 2643
+      },
+      {
+        "title": "第二十八章 我有个眷者",
+        "section": "第六部 逐光者",
+        "characters": 2638
+      },
+      {
+        "title": "第二十九章 两手准备",
+        "section": "第六部 逐光者",
+        "characters": 2672
+      },
+      {
+        "title": "第三十章 不同的效果",
+        "section": "第六部 逐光者",
+        "characters": 2681
+      },
+      {
+        "title": "第三十一章 诺斯古城",
+        "section": "第六部 逐光者",
+        "characters": 2681
+      },
+      {
+        "title": "第三十二章 圣言",
+        "section": "第六部 逐光者",
+        "characters": 2766
+      },
+      {
+        "title": "第三十三章 克莱恩的优势",
+        "section": "第六部 逐光者",
+        "characters": 2662
+      },
+      {
+        "title": "第三十四章 “记录”",
+        "section": "第六部 逐光者",
+        "characters": 2671
+      },
+      {
+        "title": "第三十五章 重现",
+        "section": "第六部 逐光者",
+        "characters": 2637
+      },
+      {
+        "title": "第三十六章 机会与风险并存",
+        "section": "第六部 逐光者",
+        "characters": 2671
+      },
+      {
+        "title": "第三十七章 改变",
+        "section": "第六部 逐光者",
+        "characters": 2712
+      },
+      {
+        "title": "第三十八章 厚颜",
+        "section": "第六部 逐光者",
+        "characters": 2676
+      },
+      {
+        "title": "第三十九章 冬礼日",
+        "section": "第六部 逐光者",
+        "characters": 2671
+      },
+      {
+        "title": "第四十章 共鸣",
+        "section": "第六部 逐光者",
+        "characters": 2695
+      },
+      {
+        "title": "第四十一章 把握心理",
+        "section": "第六部 逐光者",
+        "characters": 2583
+      },
+      {
+        "title": "第四十二章 各司其职",
+        "section": "第六部 逐光者",
+        "characters": 2763
+      },
+      {
+        "title": "第四十三章 向东",
+        "section": "第六部 逐光者",
+        "characters": 2677
+      },
+      {
+        "title": "第四十四章 狮子搏兔",
+        "section": "第六部 逐光者",
+        "characters": 2694
+      },
+      {
+        "title": "第四十五章 “0”级",
+        "section": "第六部 逐光者",
+        "characters": 2691
+      },
+      {
+        "title": "第四十六章 “丑小鸭”",
+        "section": "第六部 逐光者",
+        "characters": 2613
+      },
+      {
+        "title": "第四十七章 心灵风暴",
+        "section": "第六部 逐光者",
+        "characters": 2727
+      },
+      {
+        "title": "第四十八章 “狂乱”",
+        "section": "第六部 逐光者",
+        "characters": 2670
+      },
+      {
+        "title": "第四十九章 不祥之盒",
+        "section": "第六部 逐光者",
+        "characters": 2720
+      },
+      {
+        "title": "第五十章 随机性",
+        "section": "第六部 逐光者",
+        "characters": 2654
+      },
+      {
+        "title": "第五十一章 专业",
+        "section": "第六部 逐光者",
+        "characters": 2762
+      },
+      {
+        "title": "第五十二章 塔罗会",
+        "section": "第六部 逐光者",
+        "characters": 2729
+      },
+      {
+        "title": "第五十三章 收获",
+        "section": "第六部 逐光者",
+        "characters": 2750
+      },
+      {
+        "title": "第五十四章 不计生死",
+        "section": "第六部 逐光者",
+        "characters": 2736
+      },
+      {
+        "title": "第五十五章 长达千年的陷阱",
+        "section": "第六部 逐光者",
+        "characters": 2617
+      },
+      {
+        "title": "第五十六章 都是老狐狸",
+        "section": "第六部 逐光者",
+        "characters": 2672
+      },
+      {
+        "title": "第五十七章 多里安的决断",
+        "section": "第六部 逐光者",
+        "characters": 2675
+      },
+      {
+        "title": "第五十八章 久违的宁静",
+        "section": "第六部 逐光者",
+        "characters": 2656
+      },
+      {
+        "title": "第五十九章 两个选择",
+        "section": "第六部 逐光者",
+        "characters": 2597
+      },
+      {
+        "title": "第六十章 月城",
+        "section": "第六部 逐光者",
+        "characters": 2695
+      },
+      {
+        "title": "第六十一章 想象不出",
+        "section": "第六部 逐光者",
+        "characters": 2815
+      },
+      {
+        "title": "第六十二章 传播光辉",
+        "section": "第六部 逐光者",
+        "characters": 2231
+      },
+      {
+        "title": "第六十三章 永恒不变的迷雾",
+        "section": "第六部 逐光者",
+        "characters": 2630
+      },
+      {
+        "title": "第六十四章 声音",
+        "section": "第六部 逐光者",
+        "characters": 2652
+      },
+      {
+        "title": "第六十五章 时间未到",
+        "section": "第六部 逐光者",
+        "characters": 2625
+      },
+      {
+        "title": "第六十六章 耐心终有回报",
+        "section": "第六部 逐光者",
+        "characters": 2630
+      },
+      {
+        "title": "第六十七章 五蘑二菇",
+        "section": "第六部 逐光者",
+        "characters": 2735
+      },
+      {
+        "title": "第六十八章 线索",
+        "section": "第六部 逐光者",
+        "characters": 2731
+      },
+      {
+        "title": "第六十九章 换一个目标",
+        "section": "第六部 逐光者",
+        "characters": 2605
+      },
+      {
+        "title": "第七十章 一块“幕布”",
+        "section": "第六部 逐光者",
+        "characters": 2689
+      },
+      {
+        "title": "第七十一章 留言",
+        "section": "第六部 逐光者",
+        "characters": 2750
+      },
+      {
+        "title": "第七十二章 “研究所”",
+        "section": "第六部 逐光者",
+        "characters": 2711
+      },
+      {
+        "title": "第七十三章 那个层次",
+        "section": "第六部 逐光者",
+        "characters": 2646
+      },
+      {
+        "title": "第七十四章 对末日的猜测",
+        "section": "第六部 逐光者",
+        "characters": 2655
+      },
+      {
+        "title": "第七十五章 开解",
+        "section": "第六部 逐光者",
+        "characters": 2575
+      },
+      {
+        "title": "第七十六章 发放蘑菇",
+        "section": "第六部 逐光者",
+        "characters": 2692
+      },
+      {
+        "title": "第七十七章 召唤仪式",
+        "section": "第六部 逐光者",
+        "characters": 3081
+      },
+      {
+        "title": "第七十八章 祝愿",
+        "section": "第六部 逐光者",
+        "characters": 2669
+      },
+      {
+        "title": "第七十九章 集思广益",
+        "section": "第六部 逐光者",
+        "characters": 2648
+      },
+      {
+        "title": "第八十章 再会",
+        "section": "第六部 逐光者",
+        "characters": 2660
+      },
+      {
+        "title": "第八十一章 到处“拜访”",
+        "section": "第六部 逐光者",
+        "characters": 2696
+      },
+      {
+        "title": "第八十二章 对比实验",
+        "section": "第六部 逐光者",
+        "characters": 2654
+      },
+      {
+        "title": "第八十三章 两处",
+        "section": "第六部 逐光者",
+        "characters": 2681
+      },
+      {
+        "title": "第八十四章 “降临”的投影",
+        "section": "第六部 逐光者",
+        "characters": 2787
+      },
+      {
+        "title": "第八十五章 最佳辅助",
+        "section": "第六部 逐光者",
+        "characters": 2923
+      },
+      {
+        "title": "第八十六章 联动",
+        "section": "第六部 逐光者",
+        "characters": 2922
+      },
+      {
+        "title": "第八十七章 分配",
+        "section": "第六部 逐光者",
+        "characters": 2658
+      },
+      {
+        "title": "第八十八章 推测",
+        "section": "第六部 逐光者",
+        "characters": 2628
+      },
+      {
+        "title": "第八十九章 传承",
+        "section": "第六部 逐光者",
+        "characters": 3019
+      },
+      {
+        "title": "第九十章 “潮水”",
+        "section": "第六部 逐光者",
+        "characters": 2698
+      },
+      {
+        "title": "第九十一章 灯神",
+        "section": "第六部 逐光者",
+        "characters": 2626
+      },
+      {
+        "title": "第九十二章 人类迷惑行为",
+        "section": "第六部 逐光者",
+        "characters": 2772
+      },
+      {
+        "title": "第九十三章 忙而不乱",
+        "section": "第六部 逐光者",
+        "characters": 2675
+      },
+      {
+        "title": "第九十四章 愿望",
+        "section": "第六部 逐光者",
+        "characters": 2637
+      },
+      {
+        "title": "第九十五章 不用召唤也有帮手",
+        "section": "第六部 逐光者",
+        "characters": 2978
+      },
+      {
+        "title": "第九十六章 遵从心的意愿",
+        "section": "第六部 逐光者",
+        "characters": 2871
+      },
+      {
+        "title": "第九十七章 终于",
+        "section": "第六部 逐光者",
+        "characters": 2696
+      },
+      {
+        "title": "第九十八章 千年的等待",
+        "section": "第六部 逐光者",
+        "characters": 2661
+      },
+      {
+        "title": "第九十九章 展现威能",
+        "section": "第六部 逐光者",
+        "characters": 2616
+      },
+      {
+        "title": "第一百章 门后",
+        "section": "第六部 逐光者",
+        "characters": 2850
+      },
+      {
+        "title": "第一百零一章 变化",
+        "section": "第六部 逐光者",
+        "characters": 2680
+      },
+      {
+        "title": "第一百零二章 小丑先生",
+        "section": "第六部 逐光者",
+        "characters": 2784
+      },
+      {
+        "title": "第一百零三章 祝安好",
+        "section": "第六部 逐光者",
+        "characters": 2650
+      },
+      {
+        "title": "第一百零四章 浮夸",
+        "section": "第六部 逐光者",
+        "characters": 2667
+      },
+      {
+        "title": "第一百零五章 嘲讽自己",
+        "section": "第六部 逐光者",
+        "characters": 2637
+      },
+      {
+        "title": "第一百零六章 我有你没有",
+        "section": "第六部 逐光者",
+        "characters": 2950
+      },
+      {
+        "title": "第一百零七章 太弱",
+        "section": "第六部 逐光者",
+        "characters": 2861
+      },
+      {
+        "title": "第一百零八章 天变",
+        "section": "第六部 逐光者",
+        "characters": 2750
+      },
+      {
+        "title": "第一百零九章 沉睡之地",
+        "section": "第六部 逐光者",
+        "characters": 2751
+      },
+      {
+        "title": "第一百一十章 全知",
+        "section": "第六部 逐光者",
+        "characters": 2631
+      },
+      {
+        "title": "第一百一十一章 谁都不会例外",
+        "section": "第六部 逐光者",
+        "characters": 2679
+      },
+      {
+        "title": "第一百一十二章 敌人的本质",
+        "section": "第六部 逐光者",
+        "characters": 2787
+      },
+      {
+        "title": "第一百一十三章 最后的守护",
+        "section": "第六部 逐光者",
+        "characters": 3074
+      },
+      {
+        "title": "第一百一十四章 后继",
+        "section": "第六部 逐光者",
+        "characters": 2757
+      },
+      {
+        "title": "第一百一十五章 战士",
+        "section": "第六部 逐光者",
+        "characters": 2775
+      },
+      {
+        "title": "第一百一十六章 光",
+        "section": "第六部 逐光者",
+        "characters": 3235
+      },
+      {
+        "title": "第一章 欢迎",
+        "section": "第七卷 倒吊人",
+        "characters": 2936
+      },
+      {
+        "title": "第二章 “奇迹师”",
+        "section": "第七卷 倒吊人",
+        "characters": 2954
+      },
+      {
+        "title": "第三章 “愿望”之力",
+        "section": "第七卷 倒吊人",
+        "characters": 2695
+      },
+      {
+        "title": "第四章 “拜访”",
+        "section": "第七卷 倒吊人",
+        "characters": 2713
+      },
+      {
+        "title": "第五章 七光",
+        "section": "第七卷 倒吊人",
+        "characters": 2622
+      },
+      {
+        "title": "第六章 “春天”",
+        "section": "第七卷 倒吊人",
+        "characters": 2590
+      },
+      {
+        "title": "第七章 可怜的阿罗德斯",
+        "section": "第七卷 倒吊人",
+        "characters": 2612
+      },
+      {
+        "title": "第八章 局势的稳定",
+        "section": "第七卷 倒吊人",
+        "characters": 2722
+      },
+      {
+        "title": "第九章 新的旅程",
+        "section": "第七卷 倒吊人",
+        "characters": 2668
+      },
+      {
+        "title": "第十章 流浪魔术师",
+        "section": "第七卷 倒吊人",
+        "characters": 2614
+      },
+      {
+        "title": "第十一章 层次的变化",
+        "section": "第七卷 倒吊人",
+        "characters": 2654
+      },
+      {
+        "title": "第十二章 提醒",
+        "section": "第七卷 倒吊人",
+        "characters": 2589
+      },
+      {
+        "title": "第十三章 迫切感",
+        "section": "第七卷 倒吊人",
+        "characters": 2621
+      },
+      {
+        "title": "第十四章 小城偶遇",
+        "section": "第七卷 倒吊人",
+        "characters": 2691
+      },
+      {
+        "title": "第十五章 异变",
+        "section": "第七卷 倒吊人",
+        "characters": 2720
+      },
+      {
+        "title": "第十六章 罪名",
+        "section": "第七卷 倒吊人",
+        "characters": 2756
+      },
+      {
+        "title": "第十七章 逐渐深化",
+        "section": "第七卷 倒吊人",
+        "characters": 2748
+      },
+      {
+        "title": "第十八章 限制的漏洞",
+        "section": "第七卷 倒吊人",
+        "characters": 2688
+      },
+      {
+        "title": "第十九章 谁也别想离开",
+        "section": "第七卷 倒吊人",
+        "characters": 2967
+      },
+      {
+        "title": "第二十章 老法新用",
+        "section": "第七卷 倒吊人",
+        "characters": 2762
+      },
+      {
+        "title": "第二十一章 诱导",
+        "section": "第七卷 倒吊人",
+        "characters": 2755
+      },
+      {
+        "title": "第二十二章 关键的情报",
+        "section": "第七卷 倒吊人",
+        "characters": 2733
+      },
+      {
+        "title": "第二十三章 “愚弄”",
+        "section": "第七卷 倒吊人",
+        "characters": 2822
+      },
+      {
+        "title": "第二十四章 完成愿望",
+        "section": "第七卷 倒吊人",
+        "characters": 2717
+      },
+      {
+        "title": "第二十五章 两个仪式",
+        "section": "第七卷 倒吊人",
+        "characters": 2793
+      },
+      {
+        "title": "第二十六章 初入拜亚姆",
+        "section": "第七卷 倒吊人",
+        "characters": 2828
+      },
+      {
+        "title": "第二十七章 恶魔油画",
+        "section": "第七卷 倒吊人",
+        "characters": 2724
+      },
+      {
+        "title": "第二十八章 对话",
+        "section": "第七卷 倒吊人",
+        "characters": 2691
+      },
+      {
+        "title": "第二十九章 战争前线的后遗症",
+        "section": "第七卷 倒吊人",
+        "characters": 2643
+      },
+      {
+        "title": "第三十章 天文学爱好者",
+        "section": "第七卷 倒吊人",
+        "characters": 2890
+      },
+      {
+        "title": "第三十一章 奇迹之“森”",
+        "section": "第七卷 倒吊人",
+        "characters": 3108
+      },
+      {
+        "title": "第三十二章 离开",
+        "section": "第七卷 倒吊人",
+        "characters": 2762
+      },
+      {
+        "title": "第三十三章 奶和蜜",
+        "section": "第七卷 倒吊人",
+        "characters": 2881
+      },
+      {
+        "title": "第三十四章 第四个人",
+        "section": "第七卷 倒吊人",
+        "characters": 2705
+      },
+      {
+        "title": "第三十五章 “新生”",
+        "section": "第七卷 倒吊人",
+        "characters": 2727
+      },
+      {
+        "title": "第三十六章 预言中的画面",
+        "section": "第七卷 倒吊人",
+        "characters": 2758
+      },
+      {
+        "title": "第三十七章 活化",
+        "section": "第七卷 倒吊人",
+        "characters": 2731
+      },
+      {
+        "title": "第三十八章 思路的重要性",
+        "section": "第七卷 倒吊人",
+        "characters": 2759
+      },
+      {
+        "title": "第三十九章 那道黑影",
+        "section": "第七卷 倒吊人",
+        "characters": 2789
+      },
+      {
+        "title": "第四十章 封印",
+        "section": "第七卷 倒吊人",
+        "characters": 3035
+      },
+      {
+        "title": "第四十一章 见面",
+        "section": "第七卷 倒吊人",
+        "characters": 2569
+      },
+      {
+        "title": "第四十二章 再见",
+        "section": "第七卷 倒吊人",
+        "characters": 2665
+      },
+      {
+        "title": "第四十三章 上门辅导",
+        "section": "第七卷 倒吊人",
+        "characters": 2688
+      },
+      {
+        "title": "第四十四章 使者",
+        "section": "第七卷 倒吊人",
+        "characters": 2771
+      },
+      {
+        "title": "第四十五章 新的任务",
+        "section": "第七卷 倒吊人",
+        "characters": 2735
+      },
+      {
+        "title": "第四十六章 全自动许愿机",
+        "section": "第七卷 倒吊人",
+        "characters": 2710
+      },
+      {
+        "title": "第四十七章 第三个愿望",
+        "section": "第七卷 倒吊人",
+        "characters": 2868
+      },
+      {
+        "title": "第四十八章 奇迹只能一时",
+        "section": "第七卷 倒吊人",
+        "characters": 3057
+      },
+      {
+        "title": "第四十九章 总结报告",
+        "section": "第七卷 倒吊人",
+        "characters": 2737
+      },
+      {
+        "title": "第五十章 陌生的城市",
+        "section": "第七卷 倒吊人",
+        "characters": 2731
+      },
+      {
+        "title": "第五十一章 “傲慢”",
+        "section": "第七卷 倒吊人",
+        "characters": 2723
+      },
+      {
+        "title": "第五十二章 七位委员",
+        "section": "第七卷 倒吊人",
+        "characters": 2691
+      },
+      {
+        "title": "第五十三章 “保命咒语”",
+        "section": "第七卷 倒吊人",
+        "characters": 2582
+      },
+      {
+        "title": "第五十四章 心灵邮件",
+        "section": "第七卷 倒吊人",
+        "characters": 2688
+      },
+      {
+        "title": "第五十五章 特殊的六条途径",
+        "section": "第七卷 倒吊人",
+        "characters": 2597
+      },
+      {
+        "title": "第五十六章 遇事不决先拖延",
+        "section": "第七卷 倒吊人",
+        "characters": 2657
+      },
+      {
+        "title": "第五十七章 发展大计",
+        "section": "第七卷 倒吊人",
+        "characters": 2675
+      },
+      {
+        "title": "第五十八章 处理",
+        "section": "第七卷 倒吊人",
+        "characters": 2643
+      },
+      {
+        "title": "第五十九章 半年多后",
+        "section": "第七卷 倒吊人",
+        "characters": 2703
+      },
+      {
+        "title": "第六十章 成功的“弥撒”",
+        "section": "第七卷 倒吊人",
+        "characters": 2654
+      },
+      {
+        "title": "第六十一章 三个方案",
+        "section": "第七卷 倒吊人",
+        "characters": 2685
+      },
+      {
+        "title": "第六十二章 台下功夫",
+        "section": "第七卷 倒吊人",
+        "characters": 2654
+      },
+      {
+        "title": "第六十三章 没有异常的夜晚",
+        "section": "第七卷 倒吊人",
+        "characters": 2670
+      },
+      {
+        "title": "第六十四章 入住",
+        "section": "第七卷 倒吊人",
+        "characters": 2749
+      },
+      {
+        "title": "第六十五章 助人为乐",
+        "section": "第七卷 倒吊人",
+        "characters": 2663
+      },
+      {
+        "title": "第六十六章 半夜惊心",
+        "section": "第七卷 倒吊人",
+        "characters": 2769
+      },
+      {
+        "title": "第六十七章 现身说法",
+        "section": "第七卷 倒吊人",
+        "characters": 2856
+      },
+      {
+        "title": "第六十八章 月夜",
+        "section": "第七卷 倒吊人",
+        "characters": 2677
+      },
+      {
+        "title": "第六十九章 “我”",
+        "section": "第七卷 倒吊人",
+        "characters": 2783
+      },
+      {
+        "title": "第七十章 交互",
+        "section": "第七卷 倒吊人",
+        "characters": 2680
+      },
+      {
+        "title": "第七十一章 连锁反应",
+        "section": "第七卷 倒吊人",
+        "characters": 2755
+      },
+      {
+        "title": "第七十二章 探索",
+        "section": "第七卷 倒吊人",
+        "characters": 2876
+      },
+      {
+        "title": "第七十三章 门后",
+        "section": "第七卷 倒吊人",
+        "characters": 2734
+      },
+      {
+        "title": "第七十四章 游记",
+        "section": "第七卷 倒吊人",
+        "characters": 2752
+      },
+      {
+        "title": "第七十五章 梦中",
+        "section": "第七卷 倒吊人",
+        "characters": 2775
+      },
+      {
+        "title": "第七十六章 同时",
+        "section": "第七卷 倒吊人",
+        "characters": 2678
+      },
+      {
+        "title": "第七十七章 编织噩梦",
+        "section": "第七卷 倒吊人",
+        "characters": 2787
+      },
+      {
+        "title": "第七十八章 人性",
+        "section": "第七卷 倒吊人",
+        "characters": 2915
+      },
+      {
+        "title": "第七十九章 又见面了",
+        "section": "第七卷 倒吊人",
+        "characters": 2829
+      },
+      {
+        "title": "第八十章 “空想家”的特殊",
+        "section": "第七卷 倒吊人",
+        "characters": 2538
+      },
+      {
+        "title": "第八十一章 支柱",
+        "section": "第七卷 倒吊人",
+        "characters": 2701
+      },
+      {
+        "title": "第八十二章 仪式的准备",
+        "section": "第七卷 倒吊人",
+        "characters": 2563
+      },
+      {
+        "title": "第八十三章 “门”",
+        "section": "第七卷 倒吊人",
+        "characters": 2743
+      },
+      {
+        "title": "第八十四章 愿望",
+        "section": "第七卷 倒吊人",
+        "characters": 2858
+      },
+      {
+        "title": "第八十五章 抓住机会",
+        "section": "第七卷 倒吊人",
+        "characters": 2728
+      },
+      {
+        "title": "第八十六章 诡秘侍者",
+        "section": "第七卷 倒吊人",
+        "characters": 2783
+      },
+      {
+        "title": "第八十七章 牺牲者",
+        "section": "第七卷 倒吊人",
+        "characters": 3089
+      },
+      {
+        "title": "第七部总结",
+        "section": "第七卷 倒吊人",
+        "characters": 1653
+      },
+      {
+        "title": "第一章 这一晚",
+        "section": "第八部 愚者",
+        "characters": 2758
+      },
+      {
+        "title": "第二章 事情的收尾",
+        "section": "第八部 愚者",
+        "characters": 2713
+      },
+      {
+        "title": "第三章 紧迫",
+        "section": "第八部 愚者",
+        "characters": 2647
+      },
+      {
+        "title": "第四章 见面",
+        "section": "第八部 愚者",
+        "characters": 2640
+      },
+      {
+        "title": "第五章 对话",
+        "section": "第八部 愚者",
+        "characters": 2600
+      },
+      {
+        "title": "第六章 清晨",
+        "section": "第八部 愚者",
+        "characters": 3111
+      },
+      {
+        "title": "第六章 选择",
+        "section": "第八部 愚者",
+        "characters": 2728
+      },
+      {
+        "title": "第八章 联合行动",
+        "section": "第八部 愚者",
+        "characters": 2624
+      },
+      {
+        "title": "第九章 见证",
+        "section": "第八部 愚者",
+        "characters": 2684
+      },
+      {
+        "title": "第十章 治疗方案",
+        "section": "第八部 愚者",
+        "characters": 2656
+      },
+      {
+        "title": "第十一章 行动派",
+        "section": "第八部 愚者",
+        "characters": 3027
+      },
+      {
+        "title": "第十二章 摧毁",
+        "section": "第八部 愚者",
+        "characters": 2782
+      },
+      {
+        "title": "第十三章 布置",
+        "section": "第八部 愚者",
+        "characters": 2556
+      },
+      {
+        "title": "第十四章 支流",
+        "section": "第八部 愚者",
+        "characters": 2855
+      },
+      {
+        "title": "第十五章 死亡烙印",
+        "section": "第八部 愚者",
+        "characters": 2920
+      },
+      {
+        "title": "第十六章 大手笔",
+        "section": "第八部 愚者",
+        "characters": 2609
+      },
+      {
+        "title": "第十七章 决断",
+        "section": "第八部 愚者",
+        "characters": 2629
+      },
+      {
+        "title": "第十八章 谁是朋友谁是敌人",
+        "section": "第八部 愚者",
+        "characters": 2685
+      },
+      {
+        "title": "第十九章 “许愿神灯”另外的用处",
+        "section": "第八部 愚者",
+        "characters": 2621
+      },
+      {
+        "title": "第二十章 面对",
+        "section": "第八部 愚者",
+        "characters": 2841
+      },
+      {
+        "title": "第二十一章 命运木马",
+        "section": "第八部 愚者",
+        "characters": 2966
+      },
+      {
+        "title": "第二十二章 开始容纳",
+        "section": "第八部 愚者",
+        "characters": 3283
+      },
+      {
+        "title": "第二十三章 半个旧日",
+        "section": "第八部 愚者",
+        "characters": 2665
+      },
+      {
+        "title": "第二十四章 疯狂的呓语",
+        "section": "第八部 愚者",
+        "characters": 2771
+      },
+      {
+        "title": "第二十五章 改变计划",
+        "section": "第八部 愚者",
+        "characters": 3236
+      },
+      {
+        "title": "第二十六章 联手",
+        "section": "第八部 愚者",
+        "characters": 2752
+      },
+      {
+        "title": "第二十七章 一个奇迹",
+        "section": "第八部 愚者",
+        "characters": 3675
+      },
+      {
+        "title": "第二十八章 权柄",
+        "section": "第八部 愚者",
+        "characters": 2829
+      },
+      {
+        "title": "第二十九章 主场“优势”",
+        "section": "第八部 愚者",
+        "characters": 2668
+      },
+      {
+        "title": "第三十章 制定规则",
+        "section": "第八部 愚者",
+        "characters": 2638
+      },
+      {
+        "title": "第三十一章 概念化",
+        "section": "第八部 愚者",
+        "characters": 2712
+      },
+      {
+        "title": "第三十二章 “疯”",
+        "section": "第八部 愚者",
+        "characters": 2843
+      },
+      {
+        "title": "第三十三章 狭路",
+        "section": "第八部 愚者",
+        "characters": 3036
+      },
+      {
+        "title": "第三十四章 办法",
+        "section": "第八部 愚者",
+        "characters": 2721
+      },
+      {
+        "title": "第三十五章 临时的聚会",
+        "section": "第八部 愚者",
+        "characters": 2605
+      },
+      {
+        "title": "第三十六章 “愚者”的委托",
+        "section": "第八部 愚者",
+        "characters": 2948
+      },
+      {
+        "title": "第三十七章 问答",
+        "section": "第八部 愚者",
+        "characters": 2855
+      },
+      {
+        "title": "第三十八章 去面对",
+        "section": "第八部 愚者",
+        "characters": 2790
+      },
+      {
+        "title": "第三十九章 昨日不再",
+        "section": "第八部 愚者",
+        "characters": 2620
+      },
+      {
+        "title": "第四十章 梦开始的地方",
+        "section": "第八部 愚者",
+        "characters": 3027
+      },
+      {
+        "title": "第四十一章 新的旅程",
+        "section": "第八部 愚者",
+        "characters": 1454
+      },
+      {
+        "title": "完本感言（上）",
+        "section": "完本感言",
+        "characters": 1939
+      },
+      {
+        "title": "完本感言（下）",
+        "section": "完本感言",
+        "characters": 5920
+      },
+      {
+        "title": "一个普通人的日常（一）",
+        "section": "番外",
+        "characters": 1353
+      },
+      {
+        "title": "一个普通人的日常（二）",
+        "section": "番外",
+        "characters": 2209
+      },
+      {
+        "title": "一个普通人的日常（三）",
+        "section": "番外",
+        "characters": 1949
+      },
+      {
+        "title": "一个普通人的日常（四）",
+        "section": "番外",
+        "characters": 1777
+      },
+      {
+        "title": "一个普通人的日常（五）",
+        "section": "番外",
+        "characters": 1926
+      },
+      {
+        "title": "一个普通人的日常（六）",
+        "section": "番外",
+        "characters": 1757
+      },
+      {
+        "title": "一个普通人的日常（七）",
+        "section": "番外",
+        "characters": 1972
+      },
+      {
+        "title": "一个普通人的日常（八）",
+        "section": "番外",
+        "characters": 1982
+      },
+      {
+        "title": "书籍信息",
+        "section": "附页",
+        "characters": 133
+      }
+    ]
+  },
+  {
+    "id": "novel-7c42a1f1f61a",
+    "series": "马尔克斯长篇小说全集",
+    "title": "迷宫中的将军",
+    "author": "加西亚·马尔克斯",
+    "source": "迷宫中的将军/迷宫中的将军.pdf",
+    "start": 1,
+    "pdfPageOffset": 2,
+    "originalCollection": "合集原件/马尔克斯长篇小说全集.pdf",
+    "chapters": [
+      {
+        "title": "扉页、版权与题记",
+        "section": "卷首",
+        "characters": 428,
+        "pageStart": 1,
+        "pageEnd": 11,
+        "collectionPageStart": 3,
+        "collectionPageEnd": 13
+      },
+      {
+        "title": "第 1 节",
+        "section": "正文",
+        "characters": 13908,
+        "pageStart": 12,
+        "pageEnd": 36,
+        "collectionPageStart": 14,
+        "collectionPageEnd": 38
+      },
+      {
+        "title": "第 2 节",
+        "section": "正文",
+        "characters": 11971,
+        "pageStart": 37,
+        "pageEnd": 59,
+        "collectionPageStart": 39,
+        "collectionPageEnd": 61
+      },
+      {
+        "title": "第 3 节",
+        "section": "正文",
+        "characters": 12517,
+        "pageStart": 60,
+        "pageEnd": 83,
+        "collectionPageStart": 62,
+        "collectionPageEnd": 85
+      },
+      {
+        "title": "第 4 节",
+        "section": "正文",
+        "characters": 12946,
+        "pageStart": 84,
+        "pageEnd": 108,
+        "collectionPageStart": 86,
+        "collectionPageEnd": 110
+      },
+      {
+        "title": "第 5 节",
+        "section": "正文",
+        "characters": 13327,
+        "pageStart": 109,
+        "pageEnd": 134,
+        "collectionPageStart": 111,
+        "collectionPageEnd": 136
+      },
+      {
+        "title": "第 6 节",
+        "section": "正文",
+        "characters": 12257,
+        "pageStart": 135,
+        "pageEnd": 158,
+        "collectionPageStart": 137,
+        "collectionPageEnd": 160
+      },
+      {
+        "title": "第 7 节",
+        "section": "正文",
+        "characters": 13191,
+        "pageStart": 159,
+        "pageEnd": 183,
+        "collectionPageStart": 161,
+        "collectionPageEnd": 185
+      },
+      {
+        "title": "第 8 节",
+        "section": "正文",
+        "characters": 14314,
+        "pageStart": 184,
+        "pageEnd": 210,
+        "collectionPageStart": 186,
+        "collectionPageEnd": 212
+      },
+      {
+        "title": "致谢",
+        "section": "附页",
+        "characters": 1809,
+        "pageStart": 211,
+        "pageEnd": 214,
+        "collectionPageStart": 213,
+        "collectionPageEnd": 216
+      }
+    ]
+  },
+  {
+    "id": "novel-804d144b1ef7",
+    "series": "马尔克斯长篇小说全集",
+    "title": "族长的秋天",
+    "author": "加西亚·马尔克斯",
+    "source": "族长的秋天/族长的秋天.pdf",
+    "start": 1,
+    "pdfPageOffset": 216,
+    "originalCollection": "合集原件/马尔克斯长篇小说全集.pdf",
+    "chapters": [
+      {
+        "title": "扉页、版权与题记",
+        "section": "卷首",
+        "characters": 94,
+        "pageStart": 1,
+        "pageEnd": 5,
+        "collectionPageStart": 217,
+        "collectionPageEnd": 221
+      },
+      {
+        "title": "第 1 节",
+        "section": "正文",
+        "characters": 21591,
+        "pageStart": 6,
+        "pageEnd": 35,
+        "collectionPageStart": 222,
+        "collectionPageEnd": 251
+      },
+      {
+        "title": "第 2 节",
+        "section": "正文",
+        "characters": 21102,
+        "pageStart": 36,
+        "pageEnd": 64,
+        "collectionPageStart": 252,
+        "collectionPageEnd": 280
+      },
+      {
+        "title": "第 3 节",
+        "section": "正文",
+        "characters": 20057,
+        "pageStart": 65,
+        "pageEnd": 92,
+        "collectionPageStart": 281,
+        "collectionPageEnd": 308
+      },
+      {
+        "title": "第 4 节",
+        "section": "正文",
+        "characters": 20910,
+        "pageStart": 93,
+        "pageEnd": 121,
+        "collectionPageStart": 309,
+        "collectionPageEnd": 337
+      },
+      {
+        "title": "第 5 节",
+        "section": "正文",
+        "characters": 25769,
+        "pageStart": 122,
+        "pageEnd": 156,
+        "collectionPageStart": 338,
+        "collectionPageEnd": 372
+      },
+      {
+        "title": "第 6 节",
+        "section": "正文",
+        "characters": 27845,
+        "pageStart": 157,
+        "pageEnd": 194,
+        "collectionPageStart": 373,
+        "collectionPageEnd": 410
+      }
+    ]
+  },
+  {
+    "id": "novel-0d7e9605735f",
+    "series": "马尔克斯长篇小说全集",
+    "title": "爱情和其他魔鬼",
+    "author": "加西亚·马尔克斯",
+    "source": "爱情和其他魔鬼/爱情和其他魔鬼.pdf",
+    "start": 1,
+    "pdfPageOffset": 410,
+    "originalCollection": "合集原件/马尔克斯长篇小说全集.pdf",
+    "chapters": [
+      {
+        "title": "扉页、版权与题记",
+        "section": "卷首",
+        "characters": 229,
+        "pageStart": 1,
+        "pageEnd": 7,
+        "collectionPageStart": 411,
+        "collectionPageEnd": 417
+      },
+      {
+        "title": "卷首文字",
+        "section": "卷首",
+        "characters": 1226,
+        "pageStart": 8,
+        "pageEnd": 10,
+        "collectionPageStart": 418,
+        "collectionPageEnd": 420
+      },
+      {
+        "title": "一",
+        "section": "正文",
+        "characters": 13679,
+        "pageStart": 11,
+        "pageEnd": 38,
+        "collectionPageStart": 421,
+        "collectionPageEnd": 448
+      },
+      {
+        "title": "二",
+        "section": "正文",
+        "characters": 14515,
+        "pageStart": 39,
+        "pageEnd": 66,
+        "collectionPageStart": 449,
+        "collectionPageEnd": 476
+      },
+      {
+        "title": "三",
+        "section": "正文",
+        "characters": 14151,
+        "pageStart": 67,
+        "pageEnd": 95,
+        "collectionPageStart": 477,
+        "collectionPageEnd": 505
+      },
+      {
+        "title": "四",
+        "section": "正文",
+        "characters": 15533,
+        "pageStart": 96,
+        "pageEnd": 129,
+        "collectionPageStart": 506,
+        "collectionPageEnd": 539
+      },
+      {
+        "title": "五",
+        "section": "正文",
+        "characters": 15899,
+        "pageStart": 130,
+        "pageEnd": 161,
+        "collectionPageStart": 540,
+        "collectionPageEnd": 571
+      }
+    ]
+  },
+  {
+    "id": "novel-ceef1cbf4cef",
+    "series": "马尔克斯长篇小说全集",
+    "title": "恶时辰",
+    "author": "加西亚·马尔克斯",
+    "source": "恶时辰/恶时辰.pdf",
+    "start": 1,
+    "pdfPageOffset": 571,
+    "originalCollection": "合集原件/马尔克斯长篇小说全集.pdf",
+    "chapters": [
+      {
+        "title": "扉页、版权与题记",
+        "section": "卷首",
+        "characters": 269,
+        "pageStart": 1,
+        "pageEnd": 7,
+        "collectionPageStart": 572,
+        "collectionPageEnd": 578
+      },
+      {
+        "title": "第 1 节",
+        "section": "正文",
+        "characters": 8528,
+        "pageStart": 8,
+        "pageEnd": 28,
+        "collectionPageStart": 579,
+        "collectionPageEnd": 599
+      },
+      {
+        "title": "第 2 节",
+        "section": "正文",
+        "characters": 9219,
+        "pageStart": 29,
+        "pageEnd": 51,
+        "collectionPageStart": 600,
+        "collectionPageEnd": 622
+      },
+      {
+        "title": "第 3 节",
+        "section": "正文",
+        "characters": 8598,
+        "pageStart": 52,
+        "pageEnd": 72,
+        "collectionPageStart": 623,
+        "collectionPageEnd": 643
+      },
+      {
+        "title": "第 4 节",
+        "section": "正文",
+        "characters": 6614,
+        "pageStart": 73,
+        "pageEnd": 89,
+        "collectionPageStart": 644,
+        "collectionPageEnd": 660
+      },
+      {
+        "title": "第 5 节",
+        "section": "正文",
+        "characters": 8615,
+        "pageStart": 90,
+        "pageEnd": 112,
+        "collectionPageStart": 661,
+        "collectionPageEnd": 683
+      },
+      {
+        "title": "第 6 节",
+        "section": "正文",
+        "characters": 8048,
+        "pageStart": 113,
+        "pageEnd": 135,
+        "collectionPageStart": 684,
+        "collectionPageEnd": 706
+      },
+      {
+        "title": "第 7 节",
+        "section": "正文",
+        "characters": 7575,
+        "pageStart": 136,
+        "pageEnd": 155,
+        "collectionPageStart": 707,
+        "collectionPageEnd": 726
+      },
+      {
+        "title": "第 8 节",
+        "section": "正文",
+        "characters": 7222,
+        "pageStart": 156,
+        "pageEnd": 174,
+        "collectionPageStart": 727,
+        "collectionPageEnd": 745
+      },
+      {
+        "title": "第 9 节",
+        "section": "正文",
+        "characters": 6558,
+        "pageStart": 175,
+        "pageEnd": 192,
+        "collectionPageStart": 746,
+        "collectionPageEnd": 763
+      },
+      {
+        "title": "第 10 节",
+        "section": "正文",
+        "characters": 7383,
+        "pageStart": 193,
+        "pageEnd": 211,
+        "collectionPageStart": 764,
+        "collectionPageEnd": 782
+      }
+    ]
+  },
+  {
+    "id": "novel-8df00e752d99",
+    "series": "马尔克斯长篇小说全集",
+    "title": "霍乱时期的爱情",
+    "author": "加西亚·马尔克斯",
+    "source": "霍乱时期的爱情/霍乱时期的爱情.pdf",
+    "start": 1,
+    "pdfPageOffset": 782,
+    "originalCollection": "合集原件/马尔克斯长篇小说全集.pdf",
+    "chapters": [
+      {
+        "title": "扉页、版权与题记",
+        "section": "卷首",
+        "characters": 172,
+        "pageStart": 1,
+        "pageEnd": 7,
+        "collectionPageStart": 783,
+        "collectionPageEnd": 789
+      },
+      {
+        "title": "第 1 节",
+        "section": "正文",
+        "characters": 34811,
+        "pageStart": 8,
+        "pageEnd": 62,
+        "collectionPageStart": 790,
+        "collectionPageEnd": 844
+      },
+      {
+        "title": "第 2 节",
+        "section": "正文",
+        "characters": 36062,
+        "pageStart": 63,
+        "pageEnd": 119,
+        "collectionPageStart": 845,
+        "collectionPageEnd": 901
+      },
+      {
+        "title": "第 3 节",
+        "section": "正文",
+        "characters": 40953,
+        "pageStart": 120,
+        "pageEnd": 185,
+        "collectionPageStart": 902,
+        "collectionPageEnd": 967
+      },
+      {
+        "title": "第 4 节",
+        "section": "正文",
+        "characters": 42197,
+        "pageStart": 186,
+        "pageEnd": 252,
+        "collectionPageStart": 968,
+        "collectionPageEnd": 1034
+      },
+      {
+        "title": "第 5 节",
+        "section": "正文",
+        "characters": 36904,
+        "pageStart": 253,
+        "pageEnd": 311,
+        "collectionPageStart": 1035,
+        "collectionPageEnd": 1093
+      },
+      {
+        "title": "第 6 节",
+        "section": "正文",
+        "characters": 48820,
+        "pageStart": 312,
+        "pageEnd": 391,
+        "collectionPageStart": 1094,
+        "collectionPageEnd": 1173
+      }
+    ]
+  },
+  {
+    "id": "novel-bdcd20771f67",
+    "series": "马尔克斯长篇小说全集",
+    "title": "百年孤独",
+    "author": "加西亚·马尔克斯",
+    "source": "百年孤独/百年孤独.pdf",
+    "start": 1,
+    "pdfPageOffset": 1173,
+    "originalCollection": "合集原件/马尔克斯长篇小说全集.pdf",
+    "nameEdition": true,
+    "nameEditionVersion": 1,
+    "chapters": [
+      {
+        "title": "扉页、版权与题记",
+        "section": "卷首",
+        "characters": 96,
+        "pageStart": 1,
+        "pageEnd": 2,
+        "collectionPageStart": 1174,
+        "collectionPageEnd": 1175
+      },
+      {
+        "title": "一",
+        "section": "正文",
+        "characters": 9064,
+        "pageStart": 3,
+        "pageEnd": 15,
+        "collectionPageStart": 1176,
+        "collectionPageEnd": 1188
+      },
+      {
+        "title": "二",
+        "section": "正文",
+        "characters": 9158,
+        "pageStart": 16,
+        "pageEnd": 29,
+        "collectionPageStart": 1189,
+        "collectionPageEnd": 1202
+      },
+      {
+        "title": "三",
+        "section": "正文",
+        "characters": 11280,
+        "pageStart": 30,
+        "pageEnd": 45,
+        "collectionPageStart": 1203,
+        "collectionPageEnd": 1218
+      },
+      {
+        "title": "四",
+        "section": "正文",
+        "characters": 10863,
+        "pageStart": 46,
+        "pageEnd": 61,
+        "collectionPageStart": 1219,
+        "collectionPageEnd": 1234
+      },
+      {
+        "title": "五",
+        "section": "正文",
+        "characters": 12065,
+        "pageStart": 62,
+        "pageEnd": 79,
+        "collectionPageStart": 1235,
+        "collectionPageEnd": 1252
+      },
+      {
+        "title": "六",
+        "section": "正文",
+        "characters": 9149,
+        "pageStart": 80,
+        "pageEnd": 92,
+        "collectionPageStart": 1253,
+        "collectionPageEnd": 1265
+      },
+      {
+        "title": "七",
+        "section": "正文",
+        "characters": 10039,
+        "pageStart": 93,
+        "pageEnd": 107,
+        "collectionPageStart": 1266,
+        "collectionPageEnd": 1280
+      },
+      {
+        "title": "八",
+        "section": "正文",
+        "characters": 9554,
+        "pageStart": 108,
+        "pageEnd": 122,
+        "collectionPageStart": 1281,
+        "collectionPageEnd": 1295
+      },
+      {
+        "title": "九",
+        "section": "正文",
+        "characters": 9795,
+        "pageStart": 123,
+        "pageEnd": 137,
+        "collectionPageStart": 1296,
+        "collectionPageEnd": 1310
+      },
+      {
+        "title": "十",
+        "section": "正文",
+        "characters": 10861,
+        "pageStart": 138,
+        "pageEnd": 153,
+        "collectionPageStart": 1311,
+        "collectionPageEnd": 1326
+      },
+      {
+        "title": "十一",
+        "section": "正文",
+        "characters": 10218,
+        "pageStart": 154,
+        "pageEnd": 168,
+        "collectionPageStart": 1327,
+        "collectionPageEnd": 1341
+      },
+      {
+        "title": "十二",
+        "section": "正文",
+        "characters": 10341,
+        "pageStart": 169,
+        "pageEnd": 183,
+        "collectionPageStart": 1342,
+        "collectionPageEnd": 1356
+      },
+      {
+        "title": "十三",
+        "section": "正文",
+        "characters": 11259,
+        "pageStart": 184,
+        "pageEnd": 199,
+        "collectionPageStart": 1357,
+        "collectionPageEnd": 1372
+      },
+      {
+        "title": "十四",
+        "section": "正文",
+        "characters": 11768,
+        "pageStart": 200,
+        "pageEnd": 216,
+        "collectionPageStart": 1373,
+        "collectionPageEnd": 1389
+      },
+      {
+        "title": "十五",
+        "section": "正文",
+        "characters": 10454,
+        "pageStart": 217,
+        "pageEnd": 231,
+        "collectionPageStart": 1390,
+        "collectionPageEnd": 1404
+      },
+      {
+        "title": "十六",
+        "section": "正文",
+        "characters": 9218,
+        "pageStart": 232,
+        "pageEnd": 244,
+        "collectionPageStart": 1405,
+        "collectionPageEnd": 1417
+      },
+      {
+        "title": "十七",
+        "section": "正文",
+        "characters": 10613,
+        "pageStart": 245,
+        "pageEnd": 259,
+        "collectionPageStart": 1418,
+        "collectionPageEnd": 1432
+      },
+      {
+        "title": "十八",
+        "section": "正文",
+        "characters": 10423,
+        "pageStart": 260,
+        "pageEnd": 274,
+        "collectionPageStart": 1433,
+        "collectionPageEnd": 1447
+      },
+      {
+        "title": "十九",
+        "section": "正文",
+        "characters": 10974,
+        "pageStart": 275,
+        "pageEnd": 290,
+        "collectionPageStart": 1448,
+        "collectionPageEnd": 1463
+      },
+      {
+        "title": "二十",
+        "section": "正文",
+        "characters": 9608,
+        "pageStart": 291,
+        "pageEnd": 304,
+        "collectionPageStart": 1464,
+        "collectionPageEnd": 1477
       }
     ]
   }

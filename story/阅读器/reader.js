@@ -111,6 +111,7 @@
       offset: rect ? Math.max(0, Math.min(1, (32 - rect.top) / Math.max(1, rect.height))) : 0,
     });
     writeSaved('last-book', bookName(activeBook));
+    writeSaved('series:' + encodeURIComponent(activeBook.series), bookName(activeBook));
   }
 
   function flushProgress() {
@@ -180,14 +181,63 @@
     return chapter.section ? `${chapter.section} · ${chapter.title}` : chapter.title;
   }
 
+  function nameMode(book) {
+    return readSaved('name-mode:' + encodeURIComponent(bookName(book))) === 'original' ? 'original' : 'simple';
+  }
+
+  function renderNamedText(element, block, simple) {
+    if (!simple || !block.names?.length) {
+      element.textContent = block.text;
+      return;
+    }
+    // Annotation positions are Unicode code points, not JavaScript UTF-16 units.
+    const characters = Array.from(block.text);
+    let cursor = 0;
+    for (const name of block.names) {
+      element.append(document.createTextNode(characters.slice(cursor, name.start).join('')));
+      const label = document.createElement('abbr');
+      label.className = 'simplified-name';
+      label.title = name.original;
+      label.textContent = name.alias;
+      element.append(label);
+      cursor = name.end;
+    }
+    element.append(document.createTextNode(characters.slice(cursor).join('')));
+  }
+
+  function updateNameGuide(chapter) {
+    const names = new Map();
+    for (const block of chapter.blocks) {
+      for (const name of block.names || []) names.set(name.alias + '\u0000' + name.original, name);
+    }
+    const fragment = document.createDocumentFragment();
+    for (const name of names.values()) {
+      const alias = document.createElement('dt');
+      const original = document.createElement('dd');
+      alias.textContent = name.alias;
+      original.textContent = name.original;
+      fragment.append(alias, original);
+    }
+    $('name-list').replaceChildren(fragment);
+    $('name-guide').hidden = names.size === 0;
+  }
+
   function renderToc(book) {
     if (tocBook === book.id) return;
     tocBook = book.id;
+    $('chapter-search').value = '';
+    $('search-empty').hidden = true;
+    $('section-select').replaceChildren(new Option('跳转分部', ''));
+    const sections = new Set();
     const fragment = document.createDocumentFragment();
     let section = '';
     book.chapters.forEach((chapter, index) => {
       if (chapter.section && chapter.section !== section) {
         section = chapter.section;
+        if (!sections.has(section)) {
+          sections.add(section);
+          $('section-select').append(new Option(section, String(index)));
+        }
         const heading = document.createElement('h3');
         heading.className = 'toc-group';
         heading.textContent = section;
@@ -195,6 +245,7 @@
       }
       const button = document.createElement('button');
       button.dataset.chapter = index;
+      button.dataset.search = `${index + 1} ${chapterLabel(chapter)}`.toLocaleLowerCase();
       button.title = chapterLabel(chapter);
       const number = document.createElement('span');
       number.className = 'number';
@@ -207,6 +258,26 @@
     });
     $('toc').replaceChildren(fragment);
     $('chapter-total').textContent = `${book.chapters.length} 章 / 节`;
+    $('section-select').hidden = sections.size === 0;
+  }
+
+  function filterChapters() {
+    const query = $('chapter-search').value.trim().toLocaleLowerCase();
+    let matches = 0;
+    let group = null;
+    for (const item of $('toc').children) {
+      if (item.tagName === 'H3') {
+        group = item;
+        group.hidden = true;
+      } else {
+        item.hidden = !!query && !item.dataset.search.includes(query);
+        if (!item.hidden) {
+          matches++;
+          if (group) group.hidden = false;
+        }
+      }
+    }
+    $('search-empty').hidden = matches > 0;
   }
 
   function updateNavigation() {
@@ -235,14 +306,31 @@
     const chapter = book.chapters[chapterIndex];
     $('book').value = book.id;
     $('book-title').textContent = book.title;
-    $('book-meta').textContent = `${book.author} 著 · ${book.source.endsWith('.epub') ? '原书目录' : 'TXT 分章'}`;
+    const format = book.sourceKind === 'extracted' ? '原书文本' : book.source.endsWith('.pdf') ? 'PDF 分节' : book.source.endsWith('.epub') ? '原书目录' : 'TXT 分章';
+    $('book-meta').textContent = `${book.author} 著 · ${format}`;
     $('chapter-kicker').textContent = chapter.section || book.title;
     $('chapter-title').textContent = chapter.section && /^[一二三四五六七八九十百]+$/.test(chapter.title) ? `第${chapter.title}节` : chapter.title;
     $('chapter-count').textContent = `${chapterIndex + 1} / ${book.chapters.length}`;
     $('word-count').textContent = `约 ${chapter.characters.toLocaleString('zh-CN')} 字`;
+    $('name-tools').hidden = !book.nameEdition;
+    $('name-mode').value = nameMode(book);
+    $('name-list').replaceChildren();
     $('source').textContent = `原文件：${book.source}`;
+    if (chapter.pageStart) {
+      const original = document.createElement('a');
+      original.href = `../${encodeURI(book.source)}#page=${chapter.pageStart}`;
+      original.target = '_blank';
+      original.rel = 'noopener';
+      original.textContent = `查看原 PDF，第 ${chapter.pageStart}–${chapter.pageEnd} 页`;
+      $('source').append(document.createElement('br'), original);
+    }
     document.title = `${chapterLabel(chapter)} — ${book.title} · 书间`;
     renderToc(book);
+    // A selected chapter should always remain reachable in the table of contents.
+    $('chapter-search').value = '';
+    filterChapters();
+    const sectionStart = book.chapters.findIndex(item => item.section && item.section === chapter.section);
+    $('section-select').value = sectionStart >= 0 ? String(sectionStart) : '';
     $('toc').querySelectorAll('button').forEach(button => {
       if (Number(button.dataset.chapter) === chapterIndex) button.setAttribute('aria-current', 'page');
       else button.removeAttribute('aria-current');
@@ -259,6 +347,7 @@
     try {
       const data = await loadBook(book.id);
       if (token !== requestNumber) return;
+      if (book.nameEdition) updateNameGuide(data.chapters[chapterIndex]);
       const fragment = document.createDocumentFragment();
       for (const block of data.chapters[chapterIndex].blocks) {
         const element = document.createElement(block.type === 'image' ? 'img' : block.type === 'heading' ? 'h2' : 'p');
@@ -266,7 +355,10 @@
           element.src = block.src;
           element.alt = block.alt;
           element.loading = 'lazy';
-        } else element.textContent = block.text;
+        } else {
+          renderNamedText(element, block, book.nameEdition && nameMode(book) === 'simple');
+          if (block.type === 'note') element.className = 'source-note';
+        }
         fragment.append(element);
       }
       content.replaceChildren(fragment);
@@ -312,7 +404,13 @@
       showChapter(match[1], Number(match[2]) - 1, resume);
     } else {
       const lastBook = readSaved('last-book');
-      const book = library.find(book => bookName(book) === lastBook) || library[0];
+      const requestedBook = new URLSearchParams(location.search).get('book');
+      const requestedSeries = new URLSearchParams(location.search).get('series');
+      const seriesBooks = library.filter(book => book.series === requestedSeries);
+      const seriesLastBook = readSaved('series:' + encodeURIComponent(requestedSeries || ''));
+      const book = library.find(book => book.id === requestedBook || book.title === requestedBook)
+        || seriesBooks.find(book => bookName(book) === (seriesLastBook || lastBook)) || seriesBooks[0]
+        || library.find(book => bookName(book) === lastBook) || library[0];
       const saved = book && savedPosition(book);
       showChapter(book?.id, saved?.chapter ?? book?.start ?? 0, true);
     }
@@ -338,6 +436,16 @@
     groups.get(book.series).append(option);
   }
   $('library-count').textContent = `${library.length} 册藏书`;
+  $('name-mode').addEventListener('change', () => {
+    if (!activeBook?.nameEdition || loading) return;
+    flushProgress();
+    writeSaved('name-mode:' + encodeURIComponent(bookName(activeBook)), $('name-mode').value);
+    showChapter(activeBook.id, chapterIndex, true);
+  });
+  $('chapter-search').addEventListener('input', filterChapters);
+  $('section-select').addEventListener('change', () => {
+    if (activeBook && $('section-select').value !== '') navigate(activeBook.id, Number($('section-select').value));
+  });
   document.querySelector('.skip').onclick = event => {
     event.preventDefault();
     $('reading').focus();
@@ -354,6 +462,8 @@
   $('close-menu').onclick = $('scrim').onclick = () => { setMenu(false); $('open-menu').focus(); };
   $('current-chapter').onclick = () => {
     if (mobile.matches) setMenu(true);
+    $('chapter-search').value = '';
+    filterChapters();
     const current = $('toc').querySelector('[aria-current="page"]');
     current?.focus();
   };
@@ -362,7 +472,7 @@
       setMenu(false); $('open-menu').focus(); return;
     }
     if (event.key === 'Tab' && mobile.matches && sidebar.classList.contains('open')) {
-      const targets = [...sidebar.querySelectorAll('button, select')];
+      const targets = [...sidebar.querySelectorAll('button, select, input')].filter(element => !element.hidden && element.getClientRects().length);
       const first = targets[0], last = targets.at(-1);
       if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
       if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }

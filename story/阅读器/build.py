@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-"""Build an offline reader from the EPUB / TXT books already in ../.
+"""Build an offline reader from the EPUB / TXT / PDF books already in ../.
 
-No downloads or third-party dependencies. Source books are never modified.
+EPUB / TXT use the standard library; PDF import needs pdfplumber.
+Source books are never modified or uploaded.
 """
 from __future__ import annotations
 
 import hashlib
+import argparse
 import json
+import os
 import posixpath
 import re
 import xml.etree.ElementTree as ET
@@ -211,16 +214,137 @@ def read_dragon_five(path):
     return book
 
 
+def read_text_novel(path):
+    """Import Chinese TXT chapters, volumes, afterwords and numbered extras."""
+    raw = path.read_bytes()
+    if raw.startswith((b'\xff\xfe', b'\xfe\xff')):
+        text = raw.decode('utf-16')
+    else:
+        try:
+            text = raw.decode('utf-8-sig')
+        except UnicodeDecodeError:
+            text = raw.decode('gb18030')
+    lines = text.splitlines()
+    title = path.stem
+    author = next((m[1].strip() for line in lines[:80]
+                   if (m := re.match(r'^作者[：:]\s*(.+)$', line.strip()))), '作者未注明')
+    numbers = '零〇一二三四五六七八九十百千万两0-9'
+    chapter_pattern = re.compile(rf'^第[{numbers}]+章\s+\S.{{0,70}}$')
+    volume_pattern = re.compile(rf'^第[{numbers}]+[部卷]\s+\S.{{0,60}}$')
+    note_pattern = re.compile(rf'^(?:第[{numbers}]+部总结|完本感言[（(][上下][）)])$')
+    extra_pattern = re.compile(rf'^[^。！？]{{1,40}}[（(][{numbers}]+[）)]$')
+    markers = []
+    for i, line in enumerate(lines):
+        # Body paragraphs are indented. Do not mistake discussion of a volume for a heading.
+        if not line or line[0].isspace():
+            continue
+        line = line.strip()
+        kind = ('volume' if volume_pattern.fullmatch(line) or line == '番外' else
+                'chapter' if chapter_pattern.fullmatch(line) else
+                'note' if note_pattern.fullmatch(line) else
+                'extra' if extra_pattern.fullmatch(line) else None)
+        if kind:
+            markers.append((i, line, kind))
+    if not any(kind == 'chapter' for _, _, kind in markers):
+        raise ValueError(f'No chapter headings found in {path.name}')
+    book = {'id': 'novel-' + hashlib.sha256(title.encode('utf-8')).hexdigest()[:12],
+            'series': title, 'title': title, 'author': author,
+            'source': os.path.relpath(path, STORY), 'chapters': []}
+    section = ''
+    chapter_one_seen = False
+    volume_count = 0
+    for n, (start, label, kind) in enumerate(markers):
+        end = markers[n + 1][0] if n + 1 < len(markers) else len(lines)
+        blocks = [{'type': 'p', 'text': line.strip()} for line in lines[start + 1:end] if line.strip()]
+        if kind == 'volume':
+            section = label
+            chapter_one_seen = False
+            if label != '番外':
+                volume_count += 1
+            if blocks:
+                book['chapters'].append(chapter('卷首语', blocks, f'line:{start + 1}', section))
+            continue
+        if kind == 'chapter' and re.match(r'^第[一1]章\s', label):
+            if chapter_one_seen:
+                volume_count += 1
+                # This source omits the eighth heading. Its preceding author note names it explicitly.
+                if title == '诡秘之主' and volume_count == 8 and '第八部的名字很好猜，“愚者”' in text:
+                    section = '第八部 愚者'
+                else:
+                    section = f'第 {volume_count} 部（原文未标卷名）'
+            chapter_one_seen = True
+        if kind == 'note' and label.startswith('完本感言'):
+            section = '完本感言'
+        if blocks:
+            book['chapters'].append(chapter(label, blocks, f'line:{start + 1}', section))
+    front_matter = [{'type': 'p', 'text': line.strip()} for line in lines[:markers[0][0]] if line.strip()]
+    if front_matter:
+        book['chapters'].append(chapter('书籍信息', front_matter, 'line:1', '附页'))
+    return book
+
+
 def main():
+    parser = argparse.ArgumentParser(description='Rebuild available books or add TXT / PDF novels to the offline reader.')
+    parser.add_argument('--add', nargs='+', type=Path, help='TXT / PDF files to add; existing books and progress identifiers are kept.')
+    args = parser.parse_args()
     DATA.mkdir(exist_ok=True)
     IMAGES.mkdir(exist_ok=True)
-    epubs = sorted(STORY.rglob('*.epub'))
-    jiuzhou = next(p for p in epubs if '九州缥缈录' in p.name)
-    dragon = next(p for p in epubs if '龙族' in p.name)
-    five = next(p for p in sorted(STORY.rglob('*.txt')) if '龙族V' in p.name and '龙5' in p.name)
-    books = read_jiuzhou(jiuzhou) + read_dragon(dragon) + [read_dragon_five(five)]
-    library = []
+    catalog_path = HERE / 'catalog.json'
+    existing = json.loads(catalog_path.read_text(encoding='utf-8')) if catalog_path.exists() else []
+    library = {book['id']: book for book in existing}
+    books = []
+    if args.add:
+        for path in args.add:
+            path = path.resolve()
+            if path.suffix.lower() == '.pdf':
+                from pdf_import import read_marquez
+                books.extend(read_marquez(path, chapter, STORY))
+            elif path.suffix.lower() == '.txt':
+                books.append(read_text_novel(path))
+            else:
+                parser.error('--add 当前支持 TXT 和已适配的 PDF。')
+    else:
+        epubs = sorted(STORY.rglob('*.epub'))
+        jiuzhou = next((p for p in epubs if '九州缥缈录' in p.name), None)
+        dragon = next((p for p in epubs if '龙族' in p.name), None)
+        five = next((p for p in sorted(STORY.rglob('*.txt')) if '龙族V' in p.name and '龙5' in p.name), None)
+        if jiuzhou:
+            books.extend(read_jiuzhou(jiuzhou))
+        if dragon:
+            books.extend(read_dragon(dragon))
+        if five:
+            books.append(read_dragon_five(five))
+        # Generated plain-text exports are not import sources: their original
+        # chapter structure and images remain in the existing reading data.
+        text_sources = {STORY / book['source'] for book in existing
+                        if book['source'].endswith('.txt') and book.get('sourceKind') != 'extracted'}
+        text_sources.update(STORY.glob('*.txt'))
+        books.extend(read_text_novel(path) for path in sorted(text_sources) if path.exists() and path != five)
+        collection = STORY / '合集原件' / '马尔克斯长篇小说全集.pdf'
+        if collection.exists():
+            from pdf_import import read_marquez
+            books.extend(read_marquez(collection, chapter, STORY))
     for book in books:
+        previous = next((old for old in library.values() if old['title'] == book['title']), None)
+        if previous:
+            book['id'] = previous['id']
+            if 'pdfPageOffset' in previous:
+                # The importer reads the aggregate; the reader links the split PDF.
+                offset = previous['pdfPageOffset']
+                book.update({key: previous[key] for key in ('source', 'pdfPageOffset', 'originalCollection')})
+                for item in book['chapters']:
+                    item['collectionPageStart'], item['collectionPageEnd'] = item['pageStart'], item['pageEnd']
+                    item['pageStart'] -= offset
+                    item['pageEnd'] -= offset
+                    item['source'] = f"pdf:{item['pageStart']}-{item['pageEnd']}"
+        from name_edition import annotate, export_text
+        folder = STORY / book['title']
+        folder.mkdir(exist_ok=True)
+        annotate(book, folder)
+        if book['source'].endswith('.pdf') or book.get('sourceKind') == 'extracted':
+            export_text(book, folder / (book['title'] + ('（原名）' if book.get('nameEdition') else '') + '.txt'))
+        if book.get('nameEdition'):
+            export_text(book, folder / (book['title'] + '（简名版）.txt'), simple=True)
         assert book['chapters'], f"No chapters in {book['title']}"
         assert all(c['blocks'] for c in book['chapters']), f"Empty chapter in {book['title']}"
         encoded = json.dumps(book, ensure_ascii=False, separators=(',', ':'))
@@ -228,11 +352,12 @@ def main():
             f'window.STORY_BOOKS = window.STORY_BOOKS || {{}};\nwindow.STORY_BOOKS[{json.dumps(book["id"])}] = {encoded};\n', encoding='utf-8')
         metadata = {k: v for k, v in book.items() if k != 'chapters'}
         metadata['chapters'] = [{k: v for k, v in c.items() if k not in {'blocks', 'source'}} for c in book['chapters']]
-        library.append(metadata)
+        library[book['id']] = metadata
         print(f"{book['title']}: {len(book['chapters'])} chapters / sections")
+    library = list(library.values())
     (HERE / 'library.js').write_text('window.STORY_LIBRARY = ' + json.dumps(library, ensure_ascii=False, separators=(',', ':')) + ';\n', encoding='utf-8')
     (HERE / 'catalog.json').write_text(json.dumps(library, ensure_ascii=False, indent=2), encoding='utf-8')
-    print(f"Ready: {len(books)} books, {sum(len(b['chapters']) for b in books)} chapters / sections")
+    print(f"Ready: {len(library)} books, {sum(len(b['chapters']) for b in library)} chapters / sections")
 
 
 if __name__ == '__main__':
