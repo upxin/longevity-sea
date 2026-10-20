@@ -307,13 +307,14 @@
     $('book').value = book.id;
     $('book-title').textContent = book.title;
     const format = book.sourceKind === 'extracted' ? '原书文本' : book.source.endsWith('.pdf') ? 'PDF 分节' : book.source.endsWith('.epub') ? '原书目录' : 'TXT 分章';
-    $('book-meta').textContent = `${book.author} 著 · ${format}`;
+    $('book-meta').textContent = `${book.author} 著 · ${format}${book.sourceTitle ? ` · 原书译名《${book.sourceTitle}》` : ''}`;
     $('chapter-kicker').textContent = chapter.section || book.title;
     $('chapter-title').textContent = chapter.section && /^[一二三四五六七八九十百]+$/.test(chapter.title) ? `第${chapter.title}节` : chapter.title;
     $('chapter-count').textContent = `${chapterIndex + 1} / ${book.chapters.length}`;
     $('word-count').textContent = `约 ${chapter.characters.toLocaleString('zh-CN')} 字`;
     $('name-tools').hidden = !book.nameEdition;
     $('name-mode').value = nameMode(book);
+    $('name-note').textContent = (book.nameEditionNote || '保留重名与称谓的联系；大、小何塞按上下文区分。') + ' 只列本章出现的人名。';
     $('name-list').replaceChildren();
     $('source').textContent = `原文件：${book.source}`;
     if (chapter.pageStart) {

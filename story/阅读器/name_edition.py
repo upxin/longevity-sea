@@ -71,6 +71,8 @@ def simplified_text(block):
 
 def annotate(book, folder):
     if book['title'] != '百年孤独':
+        from novel_names import annotate_novel
+        annotate_novel(book, folder)
         return
     # Context-sensitive rules must not silently apply to a different translation.
     source_hash = hashlib.sha256(''.join(b.get('text', '') for c in book['chapters'] for b in c['blocks']).encode()).hexdigest()
@@ -112,7 +114,7 @@ def export_text(book, path, simple=False):
     lines = [heading, f"作者：{book['author']}", '']
     if simple:
         lines += ['仅简化人名，正文其他文字不改。原名和简名可在阅读器中切换；人名对照见同目录 JSON。',
-                  '保留重复命名、第二等区别；何塞族长、大何塞、小何塞是辅助辨认的称呼。', '']
+                  book.get('nameEditionNote', '保留重复命名、第二等区别；何塞族长、大何塞、小何塞是辅助辨认的称呼。'), '']
     for chapter in book['chapters']:
         lines.extend([chapter['section'] + ' · ' + chapter['title'] if chapter['section'] else chapter['title'], ''])
         for block in chapter['blocks']:

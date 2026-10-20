@@ -284,8 +284,8 @@ def read_text_novel(path):
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Rebuild available books or add TXT / PDF novels to the offline reader.')
-    parser.add_argument('--add', nargs='+', type=Path, help='TXT / PDF files to add; existing books and progress identifiers are kept.')
+    parser = argparse.ArgumentParser(description='Rebuild available books or add TXT / EPUB / PDF novels to the offline reader.')
+    parser.add_argument('--add', nargs='+', type=Path, help='TXT / EPUB / PDF files to add; existing books and progress identifiers are kept.')
     args = parser.parse_args()
     DATA.mkdir(exist_ok=True)
     IMAGES.mkdir(exist_ok=True)
@@ -301,8 +301,11 @@ def main():
                 books.extend(read_marquez(path, chapter, STORY))
             elif path.suffix.lower() == '.txt':
                 books.append(read_text_novel(path))
+            elif path.suffix.lower() == '.epub':
+                from epub_import import read_epub_novels
+                books.extend(read_epub_novels(path, chapter, STORY, Page))
             else:
-                parser.error('--add 当前支持 TXT 和已适配的 PDF。')
+                parser.error('--add 当前支持 TXT 和已适配的 EPUB / PDF。')
     else:
         epubs = sorted(STORY.rglob('*.epub'))
         jiuzhou = next((p for p in epubs if '九州缥缈录' in p.name), None)
@@ -314,6 +317,11 @@ def main():
             books.extend(read_dragon(dragon))
         if five:
             books.append(read_dragon_five(five))
+        from epub_import import read_epub_novels
+        for title in ('静静的顿河', '别让我走'):
+            source = STORY / title / (title + '.epub')
+            if source.exists():
+                books.extend(read_epub_novels(source, chapter, STORY, Page))
         # Generated plain-text exports are not import sources: their original
         # chapter structure and images remain in the existing reading data.
         text_sources = {STORY / book['source'] for book in existing
@@ -341,7 +349,7 @@ def main():
         folder = STORY / book['title']
         folder.mkdir(exist_ok=True)
         annotate(book, folder)
-        if book['source'].endswith('.pdf') or book.get('sourceKind') == 'extracted':
+        if book['source'].endswith(('.pdf', '.epub')) or book.get('sourceKind') == 'extracted':
             export_text(book, folder / (book['title'] + ('（原名）' if book.get('nameEdition') else '') + '.txt'))
         if book.get('nameEdition'):
             export_text(book, folder / (book['title'] + '（简名版）.txt'), simple=True)

@@ -1,0 +1,306 @@
+{
+  "说明": "长名使用统一简称，如葛利、阿克西、潘苔莱。原有的小名和共用姓氏仍保留，不据此强行合并人物；卷首和附页保持原名。 简名只影响阅读显示和简名 TXT；原文及 EPUB 保留。",
+  "原文校验": "42ca85f59c16a78a5dae47a9d360f2a91c0e9fcfae5241cf7b527466c91ecc70",
+  "人名": [
+    {
+      "alias": "潘苔莱",
+      "original": "潘苔莱·普罗珂菲耶维奇",
+      "occurrences": 427
+    },
+    {
+      "alias": "葛利",
+      "original": "葛利高里",
+      "occurrences": 3155
+    },
+    {
+      "alias": "杜妮亚",
+      "original": "杜妮亚什卡",
+      "occurrences": 338
+    },
+    {
+      "alias": "潘苔莱",
+      "original": "潘苔莱·普罗河菲耶维奇",
+      "occurrences": 36
+    },
+    {
+      "alias": "潘苔莱",
+      "original": "潘苦菜·普罗珂菲耶维奇",
+      "occurrences": 13
+    },
+    {
+      "alias": "阿克西",
+      "original": "阿克西妮亚·阿司塔霍娃",
+      "occurrences": 6
+    },
+    {
+      "alias": "米吉卡",
+      "original": "米吉卡·科尔舒诺夫",
+      "occurrences": 34
+    },
+    {
+      "alias": "莫霍夫",
+      "original": "谢尔盖·普拉托诺维奇·莫霍夫",
+      "occurrences": 5
+    },
+    {
+      "alias": "阿克西",
+      "original": "阿克西妮亚",
+      "occurrences": 795
+    },
+    {
+      "alias": "彼得罗",
+      "original": "彼得罗·麦列霍夫",
+      "occurrences": 29
+    },
+    {
+      "alias": "司捷潘",
+      "original": "阿司塔霍夫·司捷潘",
+      "occurrences": 1
+    },
+    {
+      "alias": "赫里斯托",
+      "original": "赫里斯托尼亚",
+      "occurrences": 176
+    },
+    {
+      "alias": "司捷潘",
+      "original": "司捷潘·阿司塔霍夫",
+      "occurrences": 27
+    },
+    {
+      "alias": "伊莉妮",
+      "original": "伊莉妮奇娜",
+      "occurrences": 333
+    },
+    {
+      "alias": "莫霍夫",
+      "original": "谢尔盖·普拉托诺维奇",
+      "occurrences": 88
+    },
+    {
+      "alias": "葛利",
+      "original": "葛利高里·麦列霍夫",
+      "occurrences": 41
+    },
+    {
+      "alias": "潘苔莱",
+      "original": "潘苦莱·普罗河菲耶维奇",
+      "occurrences": 1
+    },
+    {
+      "alias": "米伦",
+      "original": "米伦·格里戈里耶维奇",
+      "occurrences": 108
+    },
+    {
+      "alias": "潘苔莱",
+      "original": "潘苦菜·普罗河菲耶维奇",
+      "occurrences": 3
+    },
+    {
+      "alias": "潘苔莱",
+      "original": "潘苔莱·普罗贝菲耶维奇",
+      "occurrences": 3
+    },
+    {
+      "alias": "莫霍夫",
+      "original": "谢尔盖·吉拉托诺维奇",
+      "occurrences": 1
+    },
+    {
+      "alias": "叶甫盖尼",
+      "original": "叶甫盖尼·利斯特尼茨基",
+      "occurrences": 10
+    },
+    {
+      "alias": "阿捷平",
+      "original": "叶梅利扬·康斯坦丁诺维奇·阿捷平",
+      "occurrences": 1
+    },
+    {
+      "alias": "阿捷平",
+      "original": "叶梅利扬·康斯坦丁诺维奇",
+      "occurrences": 6
+    },
+    {
+      "alias": "潘苔莱",
+      "original": "潘苔莱·普罗柯耶维奇",
+      "occurrences": 1
+    },
+    {
+      "alias": "潘苔莱",
+      "original": "潘苔莱·普罗柯菲耶维奇",
+      "occurrences": 1
+    },
+    {
+      "alias": "施托克曼",
+      "original": "约瑟夫·达维多维奇·施托克曼",
+      "occurrences": 1
+    },
+    {
+      "alias": "潘苔莱",
+      "original": "潘苔莱·普罗珂非耶维奇",
+      "occurrences": 4
+    },
+    {
+      "alias": "葛利",
+      "original": "葛利高里·潘苔莱耶维奇",
+      "occurrences": 15
+    },
+    {
+      "alias": "科特利",
+      "original": "科特利亚罗夫伊万·阿列克谢耶维奇",
+      "occurrences": 1
+    },
+    {
+      "alias": "科特利",
+      "original": "伊万·阿列克谢耶维奇",
+      "occurrences": 243
+    },
+    {
+      "alias": "米吉卡",
+      "original": "科尔舒诺夫·米吉卡",
+      "occurrences": 1
+    },
+    {
+      "alias": "潘苔莱",
+      "original": "潘苔莱·普罗阿菲耶维奇",
+      "occurrences": 5
+    },
+    {
+      "alias": "科舍沃伊",
+      "original": "米哈伊尔·科舍沃伊",
+      "occurrences": 15
+    },
+    {
+      "alias": "叶甫盖尼",
+      "original": "叶甫盖尼·尼古拉耶维奇",
+      "occurrences": 12
+    },
+    {
+      "alias": "施托克曼",
+      "original": "奥西普·达维多维奇",
+      "occurrences": 9
+    },
+    {
+      "alias": "葛利",
+      "original": "葛利高里·潘苔莱维奇",
+      "occurrences": 58
+    },
+    {
+      "alias": "伊莉妮",
+      "original": "瓦西丽萨·伊莉妮奇娜",
+      "occurrences": 1
+    },
+    {
+      "alias": "彼得罗",
+      "original": "彼得罗·潘苔莱耶维奇",
+      "occurrences": 5
+    },
+    {
+      "alias": "科舍沃伊",
+      "original": "科舍沃伊·米哈伊尔",
+      "occurrences": 5
+    },
+    {
+      "alias": "普罗霍尔",
+      "original": "普罗霍尔·济科夫",
+      "occurrences": 49
+    },
+    {
+      "alias": "葛利",
+      "original": "葛利高里·潘苔莱耶维奇·麦列霍夫",
+      "occurrences": 1
+    },
+    {
+      "alias": "潘苔莱",
+      "original": "潘苔莱·普罗列非耶维奇",
+      "occurrences": 1
+    },
+    {
+      "alias": "潘苔莱",
+      "original": "潘苦莱·普罗珂菲耶维奇",
+      "occurrences": 7
+    },
+    {
+      "alias": "科特利",
+      "original": "伊万·阿列是谢耶维奇",
+      "occurrences": 1
+    },
+    {
+      "alias": "潘苔莱",
+      "original": "潘苔莱·普罗可菲耶维奇",
+      "occurrences": 2
+    },
+    {
+      "alias": "葛利",
+      "original": "葛利高里·潘苔莱耶夫",
+      "occurrences": 4
+    },
+    {
+      "alias": "米伦",
+      "original": "米伦·格里戈甲耶维奇",
+      "occurrences": 1
+    },
+    {
+      "alias": "葛利",
+      "original": "葛利高里·潘苦莱耶维奇",
+      "occurrences": 1
+    },
+    {
+      "alias": "米伦",
+      "original": "米伦·格平戈里耶维奇",
+      "occurrences": 1
+    },
+    {
+      "alias": "彼得罗",
+      "original": "彼得罗·潘苔莱耶夫",
+      "occurrences": 1
+    },
+    {
+      "alias": "潘苔莱",
+      "original": "潘苦莱·普罗珂非耶维奇",
+      "occurrences": 1
+    },
+    {
+      "alias": "科特利",
+      "original": "科特利亚罗夫",
+      "occurrences": 4
+    },
+    {
+      "alias": "杜妮亚",
+      "original": "杜妮亚什卡·麦列霍娃",
+      "occurrences": 1
+    },
+    {
+      "alias": "潘苔莱",
+      "original": "潘苔莱·普罗坷菲耶维奇",
+      "occurrences": 1
+    },
+    {
+      "alias": "潘苔莱",
+      "original": "潘苔菜·普罗珂菲耶维奇",
+      "occurrences": 1
+    },
+    {
+      "alias": "彼得罗",
+      "original": "彼得罗·潘苔莱维奇",
+      "occurrences": 2
+    },
+    {
+      "alias": "潘苔莱",
+      "original": "潘苔莱·普罗马菲耶维奇",
+      "occurrences": 1
+    },
+    {
+      "alias": "潘苔莱",
+      "original": "潘苔莱·普罗月菲耶维奇",
+      "occurrences": 1
+    },
+    {
+      "alias": "葛利",
+      "original": "葛利高里·潘苦莱维奇",
+      "occurrences": 1
+    }
+  ]
+}
