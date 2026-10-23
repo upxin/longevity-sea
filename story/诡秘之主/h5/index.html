@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="诡秘之主：按章阅读，自动记住阅读位置。">
+  <title>诡秘之主 · 阅读</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23233543'/%3E%3Cpath d='M7 8h8v17H7zm10 0h8v17h-8z' fill='%23faf9f6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="reader.9c4ef7f4bcbe.css">
+  <script defer src="library.5c7bcb2fb184.js"></script>
+  <script defer src="reader.b36ae1aefaf6.js"></script>
+</head>
+<body>
+  <a class="skip" href="#reading">跳到正文</a>
+  <button class="scrim" id="scrim" aria-label="关闭目录" hidden></button>
+  <aside class="sidebar" id="sidebar" aria-label="书籍与目录">
+    <div class="brand"><span class="book-mark" aria-hidden="true">册</span><span>诡秘之主<small>章节阅读</small></span><button id="close-menu" class="icon-button mobile-only" aria-label="关闭目录">×</button></div>
+    <div class="book-picker"><label for="book">正在阅读</label><select id="book" aria-label="选择书籍"></select><p id="book-meta"></p></div>
+    <div class="toc-label"><h2>目录</h2><span id="chapter-total"></span></div>
+    <div class="toc-tools"><label for="section-select" class="sr-only">跳转分部</label><select id="section-select"><option value="">跳转分部</option></select><label for="chapter-search" class="sr-only">搜索章节</label><input id="chapter-search" type="search" placeholder="搜索章名或目录序号" autocomplete="off"><p id="search-empty" hidden>没有匹配的章节</p></div>
+    <nav id="toc" class="toc" aria-label="章节目录"></nav>
+    <div class="sidebar-foot"><span id="save-status" title="每本书分别记住章节和阅读位置">进度自动保存</span><span id="library-count"></span></div>
+  </aside>
+  <div class="workspace">
+    <header class="toolbar"><div class="current-book"><button id="open-menu" class="icon-button mobile-only" aria-label="打开目录" aria-expanded="false" aria-controls="sidebar">☰</button><span id="book-title">书间</span></div></header>
+    <main id="reading" tabindex="-1">
+      <div class="chapter-head"><p id="chapter-kicker" class="eyebrow"></p><h1 id="chapter-title">正在打开书籍</h1><div class="chapter-meta"><span id="chapter-count"></span><span class="meta-dot">·</span><span id="word-count"></span></div></div>
+      <div class="name-tools" id="name-tools" hidden>
+        <div class="name-mode-row"><label for="name-mode">人名显示</label><select id="name-mode"><option value="simple">简名</option><option value="original">原名</option></select><span>简名上悬停可看原名</span></div>
+        <details id="name-guide"><summary>本章人名对照</summary><p id="name-note">只列本章出现的人名。</p><dl id="name-list"></dl></details>
+      </div>
+      <div id="status" role="status" hidden></div>
+      <article id="content" class="prose" aria-labelledby="chapter-title"></article>
+      <nav class="chapter-navigation" aria-label="正文底部翻章"><button id="bottom-prev" class="page-button"><span>← 上一章</span><small id="prev-title"></small></button><button id="bottom-next" class="page-button"><span>下一章 →</span><small id="next-title"></small></button></nav>
+      <footer class="reading-foot" id="source"></footer>
+    </main>
+    <nav class="bottom-bar" aria-label="阅读控制">
+      <div class="page-controls"><button id="prev">← <span>上一章</span></button><button id="current-chapter" aria-label="在目录中查看当前章节"><span id="page-position">—</span><small>目录</small></button><button id="next"><span>下一章</span> →</button></div>
+    </nav>
+  </div>
+  <noscript>请启用浏览器的 JavaScript 后阅读。</noscript>
+</body>
+</html>

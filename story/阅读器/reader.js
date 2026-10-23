@@ -6,6 +6,8 @@
   const sidebar = $('sidebar');
   const mobile = window.matchMedia('(max-width: 760px)');
   const bookLoads = new Map();
+  const chapterLoads = new Map();
+  const chapterCache = new Map();
   let activeBook = null;
   let chapterIndex = 0;
   let requestNumber = 0;
@@ -13,10 +15,22 @@
   let loading = false;
   let positionReady = false;
   let saveTimer = null;
+  let saveIdle = null;
   let pendingResume = null;
   const progressPrefix = 'shujian:reading:v2:';
   const legacyPrefix = 'shujian:reading:v1:';
   const memoryProgress = new Map();
+  const scrollSpeeds = [5, 10, 15, 20, 25, 30, 40, 55, 75, 100];
+  const pageIntervals = [90, 75, 60, 50, 40, 30, 25, 20, 15, 10];
+  let readingMode = 'page';
+  let pageTimer = null;
+  let pageStartedAt = 0;
+  let scrollSpeed = 3;
+  let autoScrolling = false;
+  let scrollFrame = null;
+  let scrollTimestamp = null;
+  let scrollPosition = 0;
+  let scrollSaveTimestamp = null;
 
   // Let the reader restore its own paragraph position instead of racing the browser.
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
@@ -99,8 +113,19 @@
 
   function saveProgress() {
     if (!activeBook || loading || !positionReady) return;
-    const blocks = [...content.children];
-    const anchor = scrollY > 0 ? blocks.findIndex(block => block.getBoundingClientRect().bottom > 32) : -1;
+    const blocks = content.children;
+    let anchor = -1;
+    if (scrollY > 0) {
+      // Blocks follow document order. Find the visible paragraph without
+      // measuring every paragraph above it on each progress save.
+      let low = 0, high = blocks.length;
+      while (low < high) {
+        const middle = Math.floor((low + high) / 2);
+        if (blocks[middle].getBoundingClientRect().bottom > 32) high = middle;
+        else low = middle + 1;
+      }
+      if (low < blocks.length) anchor = low;
+    }
     const rect = anchor >= 0 ? blocks[anchor].getBoundingClientRect() : null;
     writeSaved(bookKey(activeBook), {
       bookTitle: activeBook.title,
@@ -110,13 +135,141 @@
       anchor,
       offset: rect ? Math.max(0, Math.min(1, (32 - rect.top) / Math.max(1, rect.height))) : 0,
     });
-    writeSaved('last-book', bookName(activeBook));
-    writeSaved('series:' + encodeURIComponent(activeBook.series), bookName(activeBook));
+    const name = bookName(activeBook);
+    const seriesKey = 'series:' + encodeURIComponent(activeBook.series);
+    if (memoryProgress.get('last-book') !== name) writeSaved('last-book', name);
+    if (memoryProgress.get(seriesKey) !== name) writeSaved(seriesKey, name);
   }
 
   function flushProgress() {
     clearTimeout(saveTimer);
+    saveTimer = null;
+    if (saveIdle !== null) {
+      window.cancelIdleCallback(saveIdle);
+      saveIdle = null;
+    }
     saveProgress();
+  }
+
+  function scheduleProgressSave() {
+    if (saveIdle !== null || saveTimer !== null) return;
+    // Storage writes are synchronous. Keep them out of the animation callback.
+    if (window.requestIdleCallback && window.cancelIdleCallback) {
+      saveIdle = window.requestIdleCallback(() => {
+        saveIdle = null;
+        saveProgress();
+      }, {timeout: 1500});
+    } else {
+      saveTimer = setTimeout(() => {
+        saveTimer = null;
+        saveProgress();
+      }, 0);
+    }
+  }
+
+  function setScrollSpeed(value, persist = false) {
+    const level = Number(value);
+    scrollSpeed = Number.isInteger(level) && level >= 1 && level <= scrollSpeeds.length ? level : 3;
+    $('scroll-speed').value = String(scrollSpeed);
+    $('scroll-speed').setAttribute('aria-valuetext', `${scrollSpeed} 档，共 10 档`);
+    $('scroll-speed-value').textContent = `${scrollSpeed} 档`;
+    updateAutoControls();
+    if (autoScrolling && readingMode === 'page') scheduleNextScreen(false);
+    if (persist) writeSaved('auto-scroll-speed', scrollSpeed);
+  }
+
+  function updateAutoControls() {
+    if (!$('auto-scroll')) return;
+    const label = readingMode === 'page' ? '翻屏' : '滚动';
+    $('auto-scroll').textContent = autoScrolling ? `Ⅱ 暂停${label}` : `▶ 自动${label}`;
+    $('auto-scroll').setAttribute('aria-pressed', String(autoScrolling));
+    $('auto-scroll').title = '空格暂停 / 继续；到章末自动暂停';
+    $('auto-reading-note').textContent = readingMode === 'page'
+      ? `文字保持静止，每 ${pageIntervals[scrollSpeed - 1]} 秒翻一屏`
+      : '文字持续向上滚动';
+  }
+
+  function setReadingMode(value, persist = false) {
+    stopAutoScroll();
+    readingMode = value === 'scroll' ? 'scroll' : 'page';
+    $('reading-mode').value = readingMode;
+    updateAutoControls();
+    if (persist) writeSaved('auto-reading-mode', readingMode);
+  }
+
+  function scheduleNextScreen(reset = true) {
+    clearTimeout(pageTimer);
+    if (reset) pageStartedAt = performance.now();
+    const remaining = Math.max(0, pageIntervals[scrollSpeed - 1] * 1000 - (performance.now() - pageStartedAt));
+    pageTimer = setTimeout(advanceScreen, remaining);
+  }
+
+  function advanceScreen() {
+    pageTimer = null;
+    if (!autoScrolling || readingMode !== 'page') return;
+    if (loading || !positionReady || document.hidden || sidebar.classList.contains('open')) {
+      stopAutoScroll();
+      return;
+    }
+    const limit = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    const controlHeight = document.querySelector('.bottom-bar').getBoundingClientRect().height;
+    const lineHeight = parseFloat(window.getComputedStyle(content).lineHeight) || 40;
+    const visibleHeight = Math.max(1, window.innerHeight - controlHeight - 32);
+    // Retain up to two lines of context; do not animate the transition.
+    const overlap = Math.min(lineHeight * 2, visibleHeight / 3);
+    scrollPosition = Math.min(limit, Math.max(0, window.scrollY) + visibleHeight - overlap);
+    window.scrollTo({top: scrollPosition, left: window.scrollX, behavior: 'instant'});
+    scheduleProgressSave();
+    if (scrollPosition >= limit) stopAutoScroll();
+    else scheduleNextScreen();
+  }
+
+  function stopAutoScroll() {
+    if (scrollFrame !== null) cancelAnimationFrame(scrollFrame);
+    clearTimeout(pageTimer);
+    pageTimer = null;
+    scrollFrame = null;
+    scrollTimestamp = null;
+    const wasScrolling = autoScrolling;
+    autoScrolling = false;
+    updateAutoControls();
+    if (wasScrolling) flushProgress();
+  }
+
+  function advanceAutoScroll(timestamp) {
+    scrollFrame = null;
+    if (!autoScrolling || readingMode !== 'scroll') return;
+    if (loading || !positionReady || document.hidden || sidebar.classList.contains('open')) {
+      stopAutoScroll();
+      return;
+    }
+    const limit = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    // Keep fractional pixels: rounding every frame would stall at low speeds.
+    const elapsed = scrollTimestamp === null ? 0 : Math.min(100, Math.max(0, timestamp - scrollTimestamp));
+    scrollTimestamp = timestamp;
+    scrollPosition = Math.min(limit, scrollPosition + scrollSpeeds[scrollSpeed - 1] * elapsed / 1000);
+    window.scrollTo({top: scrollPosition, left: window.scrollX, behavior: 'instant'});
+    // Continuous scrolling never reaches the ordinary scroll debounce.
+    if (scrollSaveTimestamp === null || timestamp - scrollSaveTimestamp >= 2000) {
+      scheduleProgressSave();
+      scrollSaveTimestamp = timestamp;
+    }
+    if (scrollPosition >= limit) stopAutoScroll();
+    else scrollFrame = requestAnimationFrame(advanceAutoScroll);
+  }
+
+  function toggleAutoScroll() {
+    if (!$('auto-scroll')) return;
+    if (autoScrolling) { stopAutoScroll(); return; }
+    if (loading || !positionReady || document.hidden || sidebar.classList.contains('open')) return;
+    if (window.scrollY >= document.documentElement.scrollHeight - window.innerHeight) return;
+    autoScrolling = true;
+    scrollPosition = Math.max(0, window.scrollY);
+    scrollTimestamp = null;
+    scrollSaveTimestamp = null;
+    updateAutoControls();
+    if (readingMode === 'page') scheduleNextScreen();
+    else scrollFrame = requestAnimationFrame(advanceAutoScroll);
   }
 
   async function restorePosition(saved, token) {
@@ -138,6 +291,7 @@
   }
 
   function setMenu(open) {
+    if (open) stopAutoScroll();
     sidebar.classList.toggle('open', open);
     $('scrim').hidden = !open;
     $('open-menu').setAttribute('aria-expanded', String(open));
@@ -174,6 +328,50 @@
       document.head.append(script);
     });
     bookLoads.set(id, promise);
+    return promise;
+  }
+
+  function loadChapter(book, index) {
+    const file = book.chapters[index].dataFile;
+    if (!file) return loadBook(book.id).then(data => data.chapters[index]);
+    const key = `${book.id}/${index + 1}`;
+    if (chapterCache.has(key)) {
+      const chapter = chapterCache.get(key);
+      chapterCache.delete(key);
+      chapterCache.set(key, chapter);
+      return Promise.resolve(chapter);
+    }
+    if (chapterLoads.has(key)) return chapterLoads.get(key);
+    const promise = new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = file;
+      const cleanup = () => {
+        clearTimeout(timer);
+        chapterLoads.delete(key);
+        script.remove();
+        script.onload = script.onerror = null;
+      };
+      const fail = () => {
+        cleanup();
+        if (window.STORY_CHAPTERS) delete window.STORY_CHAPTERS[key];
+        reject(new Error('章节加载失败，请检查网络后重试。'));
+      };
+      const timer = setTimeout(fail, 15000);
+      script.onerror = fail;
+      script.onload = () => {
+        const chapter = window.STORY_CHAPTERS?.[key];
+        if (!chapter || !Array.isArray(chapter.blocks)) { fail(); return; }
+        cleanup();
+        delete window.STORY_CHAPTERS[key];
+        chapterCache.set(key, chapter);
+        // A static deployment loads only the requested chapter and keeps a
+        // small recent cache, even after reading hundreds of chapters.
+        while (chapterCache.size > 8) chapterCache.delete(chapterCache.keys().next().value);
+        resolve(chapter);
+      };
+      document.head.append(script);
+    });
+    chapterLoads.set(key, promise);
     return promise;
   }
 
@@ -282,6 +480,7 @@
 
   function updateNavigation() {
     const count = activeBook?.chapters.length || 0;
+    if ($('auto-scroll')) $('auto-scroll').disabled = loading || !positionReady;
     for (const id of ['prev', 'bottom-prev']) $(id).disabled = loading || chapterIndex <= 0;
     for (const id of ['next', 'bottom-next']) $(id).disabled = loading || chapterIndex >= count - 1;
     $('prev-title').textContent = chapterIndex > 0 ? chapterLabel(activeBook.chapters[chapterIndex - 1]) : '已是本书开篇';
@@ -290,6 +489,7 @@
   }
 
   async function showChapter(id, index, resume = false) {
+    stopAutoScroll();
     const book = library.find(b => b.id === id) || library[0];
     if (!book) {
       $('chapter-title').textContent = '还没有可读的书籍';
@@ -346,11 +546,11 @@
     updateNavigation();
     window.scrollTo(0, 0);
     try {
-      const data = await loadBook(book.id);
+      const data = await loadChapter(book, chapterIndex);
       if (token !== requestNumber) return;
-      if (book.nameEdition) updateNameGuide(data.chapters[chapterIndex]);
+      if (book.nameEdition) updateNameGuide(data);
       const fragment = document.createDocumentFragment();
-      for (const block of data.chapters[chapterIndex].blocks) {
+      for (const block of data.blocks) {
         const element = document.createElement(block.type === 'image' ? 'img' : block.type === 'heading' ? 'h2' : 'p');
         if (block.type === 'image') {
           element.src = block.src;
@@ -389,6 +589,7 @@
   }
 
   function navigate(id, index, resume = false) {
+    stopAutoScroll();
     const hash = `#${id}/${index + 1}`;
     if (location.hash === hash) showChapter(id, index, resume);
     else {
@@ -437,6 +638,20 @@
     groups.get(book.series).append(option);
   }
   $('library-count').textContent = `${library.length} 册藏书`;
+  if ($('auto-scroll')) {
+    setScrollSpeed(readSaved('auto-scroll-speed'));
+    setReadingMode(readSaved('auto-reading-mode'));
+    $('auto-scroll').addEventListener('click', toggleAutoScroll);
+    $('reading-mode').addEventListener('change', () => {
+      setReadingMode($('reading-mode').value, true);
+      $('reading').focus({preventScroll: true});
+    });
+    $('scroll-speed').addEventListener('input', () => setScrollSpeed($('scroll-speed').value, true));
+  }
+  window.addEventListener('wheel', stopAutoScroll, {passive: true});
+  document.addEventListener('pointerdown', event => {
+    if (!event.target.closest('.auto-scroll-controls')) stopAutoScroll();
+  }, {passive: true});
   $('name-mode').addEventListener('change', () => {
     if (!activeBook?.nameEdition || loading) return;
     flushProgress();
@@ -469,6 +684,15 @@
     current?.focus();
   };
   document.addEventListener('keydown', event => {
+    const typing = event.target.isContentEditable || event.target.matches('textarea, select, input:not([type="range"])');
+    if ($('auto-scroll') && event.key === ' ' && !typing && !event.altKey && !event.ctrlKey && !event.metaKey && !event.shiftKey &&
+        (autoScrolling || !event.target.closest('button, a') || event.target.id === 'auto-scroll')) {
+      event.preventDefault();
+      if (!event.repeat) toggleAutoScroll();
+      return;
+    }
+    if (event.key === 'Escape' || (!event.target.closest('.auto-scroll-controls') &&
+        ['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(event.key))) stopAutoScroll();
     if (event.key === 'Escape' && sidebar.classList.contains('open')) {
       setMenu(false); $('open-menu').focus(); return;
     }
@@ -478,19 +702,28 @@
       if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
       if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
     }
-    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || sidebar.classList.contains('open') ||
-        event.target.matches('input, select, textarea, [contenteditable="true"]')) return;
-    if (event.key === 'ArrowLeft') { event.preventDefault(); turnPage(-1); }
-    if (event.key === 'ArrowRight') { event.preventDefault(); turnPage(1); }
+    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || sidebar.classList.contains('open') || typing) return;
+    if ($('auto-scroll') && (event.key === 'ArrowLeft' || event.key === 'ArrowRight')) {
+      event.preventDefault();
+      const direction = event.key === 'ArrowLeft' ? -1 : 1;
+      const nextSpeed = Math.max(1, Math.min(scrollSpeeds.length, scrollSpeed + direction));
+      if (nextSpeed !== scrollSpeed) setScrollSpeed(nextSpeed, true);
+    }
   });
   window.addEventListener('hashchange', readRoute);
   window.addEventListener('scroll', () => {
+    // Pause on wheel / pointer / keyboard input, not small discrepancies in
+    // asynchronously reported scroll positions. Automatic frames save on a timer.
+    if (autoScrolling) return;
     clearTimeout(saveTimer);
-    saveTimer = setTimeout(saveProgress, 200);
+    saveTimer = setTimeout(() => {
+      saveTimer = null;
+      scheduleProgressSave();
+    }, 200);
   }, {passive: true});
-  window.addEventListener('pagehide', flushProgress);
+  window.addEventListener('pagehide', () => { stopAutoScroll(); flushProgress(); });
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'hidden') flushProgress();
+    if (document.visibilityState === 'hidden') { stopAutoScroll(); flushProgress(); }
   });
   mobile.addEventListener('change', syncLayout);
   syncLayout();

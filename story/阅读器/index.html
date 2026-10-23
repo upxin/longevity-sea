@@ -22,7 +22,7 @@
     <div class="sidebar-foot"><span id="save-status" title="每本书分别记住章节和阅读位置">进度自动保存</span><span id="library-count"></span></div>
   </aside>
   <div class="workspace">
-    <header class="toolbar"><div class="current-book"><button id="open-menu" class="icon-button mobile-only" aria-label="打开目录" aria-expanded="false" aria-controls="sidebar">☰</button><span id="book-title">书间</span></div><span class="keyboard-hint">← 上一章<span> / </span>下一章 →</span></header>
+    <header class="toolbar"><div class="current-book"><button id="open-menu" class="icon-button mobile-only" aria-label="打开目录" aria-expanded="false" aria-controls="sidebar">☰</button><span id="book-title">书间</span></div><span class="keyboard-hint">← 减速<span> / </span>加速 →</span></header>
     <main id="reading" tabindex="-1">
       <div class="chapter-head"><p id="chapter-kicker" class="eyebrow"></p><h1 id="chapter-title">正在打开书籍</h1><div class="chapter-meta"><span id="chapter-count"></span><span class="meta-dot">·</span><span id="word-count"></span></div></div>
       <div class="name-tools" id="name-tools" hidden>
@@ -34,7 +34,15 @@
       <nav class="chapter-navigation" aria-label="正文底部翻章"><button id="bottom-prev" class="page-button"><span>← 上一章</span><small id="prev-title"></small></button><button id="bottom-next" class="page-button"><span>下一章 →</span><small id="next-title"></small></button></nav>
       <footer class="reading-foot" id="source"></footer>
     </main>
-    <nav class="bottom-bar" aria-label="翻章"><button id="prev" aria-keyshortcuts="ArrowLeft">← <span>上一章</span></button><button id="current-chapter" aria-label="在目录中查看当前章节"><span id="page-position">—</span><small>章节 / 小节</small></button><button id="next" aria-keyshortcuts="ArrowRight"><span>下一章</span> →</button></nav>
+    <nav class="bottom-bar" aria-label="阅读控制">
+      <div class="auto-scroll-controls">
+        <button id="auto-scroll" type="button" aria-pressed="false" aria-keyshortcuts="Space" aria-describedby="auto-reading-note" title="空格暂停 / 继续；到章末自动暂停" disabled>▶ 自动翻屏</button>
+        <label class="sr-only" for="reading-mode">阅读方式</label><select id="reading-mode" title="翻屏时文字静止，滚动时文字连续移动"><option value="page">翻屏</option><option value="scroll">滚动</option></select>
+        <label class="sr-only" for="scroll-speed">速度</label><input id="scroll-speed" type="range" min="1" max="10" step="1" value="3" aria-valuetext="3 档，共 10 档" aria-keyshortcuts="ArrowLeft ArrowRight" aria-describedby="auto-reading-note" title="左方向键减速，右方向键加速"><output id="scroll-speed-value" for="scroll-speed">3 档</output>
+        <span id="auto-reading-note">文字保持静止，每 60 秒翻一屏</span>
+      </div>
+      <div class="page-controls"><button id="prev">← <span>上一章</span></button><button id="current-chapter" aria-label="在目录中查看当前章节"><span id="page-position">—</span><small>章节 / 小节</small></button><button id="next"><span>下一章</span> →</button></div>
+    </nav>
   </div>
   <noscript>请启用浏览器的 JavaScript 后阅读。</noscript>
 </body>
